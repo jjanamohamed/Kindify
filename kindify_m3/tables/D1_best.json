@@ -1,0 +1,12 @@
+{
+ "LR": {
+  "config": "combined (LR)",
+  "word": "{\"ngram_range\": [1, 3]}",
+  "char": "{\"analyzer\": \"char_wb\", \"max_features\": 50000, \"ngram_range\": [1, 6]}"
+ },
+ "SVM": {
+  "config": "combined (SVM)",
+  "word": "{\"ngram_range\": [1, 3]}",
+  "char": "{\"analyzer\": \"char_wb\", \"max_features\": 50000, \"ngram_range\": [1, 6]}"
+ }
+}

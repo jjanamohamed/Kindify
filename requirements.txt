@@ -1,0 +1,20 @@
+# Versions used for Milestone 3 (Python 3.14). scikit-learn must match: the saved model was pickled with 1.9.1.
+scikit-learn==1.9.1
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+pyarrow==26.0.1
+joblib==1.6.0
+torch==2.15.0
+transformers==5.24.0
+sentencepiece==0.2.3
+accelerate==1.16.0
+datasets==5.2.0
+gradio==6.33.0
+matplotlib==3.11.2
+seaborn==0.13.2
+# Only for Milestone3_AraVec_local.py (run with Python 3.12; gensim 4.4.0 has no 3.14 wheel)
+# gensim==4.4.0
+
+# English OPUS weights download locally on first use. Franco has an offline fallback.
+

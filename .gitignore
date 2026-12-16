@@ -1,0 +1,17 @@
+# Local application history may contain submitted text.
+kindify_history.sqlite3
+kindify_history.sqlite3-*
+
+# Fine-tuned model weights and downloaded caches.
+kindify_m3/models/marbert_S4/
+models/marbert_S4/
+marbert_S4/
+*.safetensors
+pytorch_model.bin
+kindify_cache/
+
+# Python and notebook-generated files.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
