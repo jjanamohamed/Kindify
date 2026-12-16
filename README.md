@@ -1,7 +1,5 @@
 # Kindify: Arabic Toxic Content Detection
 
-Course project for NLP C-AI424 by Jana Mohamed Abdelhafeez and Icel Tamer Hassan.
-
 Kindify studies Arabic dialect toxicity detection. The research task labels comments **Safe (0)** or **Toxic (1)**. The Gradio demo compares Logistic Regression, Linear SVM, and fine-tuned MARBERTv2 side by side. Borderline results may appear as **Context-dependent**.
 
 ## Dataset
