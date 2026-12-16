@@ -1,17 +1,19 @@
-# Local application history may contain submitted text.
-kindify_history.sqlite3
-kindify_history.sqlite3-*
-
-# Fine-tuned model weights and downloaded caches.
-kindify_m3/models/marbert_S4/
-models/marbert_S4/
-marbert_S4/
-*.safetensors
-pytorch_model.bin
-kindify_cache/
-
-# Python and notebook-generated files.
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+# Local run history may contain submitted text.
+database/kindify_history.sqlite3*
+
+# Fine-tuned MARBERTv2 weights (~326 MB): see README for setup.
+results/kindify_results_m3/models/marbert_S4/
+results/kindify_results_m3/models/marbert_S4_adapted/
+
+# Cached embeddings, downloaded data, and row-level review files.
+kindify_cache/
+*.npy
+*.parquet
+results/**/tables/error_review*.csv
+results/**/tables/manual_check_variants.csv
+results/**/models/demo_check_texts.csv
+kindify_results_m2.zip
 

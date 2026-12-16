@@ -13,9 +13,9 @@ import gradio as gr
 
 from kindify_predict import Kindify
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[1]
 LOGO = BASE / "assets" / "kindify_logo.png"
-HISTORY_DB = BASE / "kindify_history.sqlite3"
+HISTORY_DB = BASE / "database" / "kindify_history.sqlite3"
 
 MODELS = {
     "MARBERTv2": ("MARBERTv2", "Primary fine-tuned transformer", 0.764),
@@ -67,6 +67,7 @@ footer{display:none!important}
 
 
 def db():
+    HISTORY_DB.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(HISTORY_DB)
     conn.execute("""CREATE TABLE IF NOT EXISTS runs (
         id INTEGER PRIMARY KEY AUTOINCREMENT, created_at TEXT NOT NULL,

@@ -1,0 +1,106 @@
+{
+ "CFG": {
+  "version": 1,
+  "dataset": "youssefreda9/HAYAA",
+  "model": "UBC-NLP/MARBERTv2",
+  "seed": 42,
+  "extra_seeds": [
+   52,
+   62
+  ],
+  "base_rows": 40000,
+  "val_rows": 20000,
+  "test_rows": null,
+  "toxic_share": 0.4,
+  "share_grid": [
+   0.3,
+   0.4,
+   0.5
+  ],
+  "max_variants": 3,
+  "word_features": 150000,
+  "char_features": 100000,
+  "C_grid": [
+   0.1,
+   1.0,
+   3.0
+  ],
+  "max_length": 128,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "epochs": 2,
+  "warmup": 0.1,
+  "marbert_rows": null,
+  "bootstrap": 2000
+ },
+ "smoke": false,
+ "run_resampled": true,
+ "device": "Tesla T4",
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.0",
+  "sklearn": "1.6.1"
+ },
+ "filter_used": {
+  "S2": true,
+  "S3": true
+ },
+ "best_aug": {
+  "LR": "S2",
+  "SVM": "S2",
+  "MARBERTv2": "S3"
+ },
+ "best_setup": {
+  "LR": "S4",
+  "SVM": "S4",
+  "MARBERTv2": "S4"
+ },
+ "s5_method": "S3",
+ "selected": [
+  "MARBERTv2",
+  "S4"
+ ],
+ "thresholds": {
+  "LR|S0|42": 0.28924865143773604,
+  "SVM|S0|42": -0.3368488479407249,
+  "MARBERTv2|S0|42": 0.3176378905773163,
+  "LR|S2_nofilter|42": 0.3447040564157011,
+  "LR|S2_filter|42": 0.35087854028724186,
+  "LR|S3_nofilter|42": 0.37778578287629594,
+  "LR|S3_filter|42": 0.3920746248113422,
+  "LR|S1|42": 0.3585056496307613,
+  "SVM|S1|42": -0.21681915196356827,
+  "MARBERTv2|S1|42": 0.6255238652229309,
+  "LR|S2|42": 0.35087854028724186,
+  "SVM|S2|42": -0.20114783160863292,
+  "MARBERTv2|S2|42": 0.44500941038131714,
+  "LR|S3|42": 0.3920746248113422,
+  "SVM|S3|42": -0.19739799807147085,
+  "MARBERTv2|S3|42": 0.6637779474258423,
+  "LR|S0_weights|42": 0.5267708021239966,
+  "SVM|S0_weights|42": 0.058324664791702396,
+  "LR|S4|42": 0.5036098468292288,
+  "SVM|S4|42": 0.024732113285603097,
+  "MARBERTv2|S4|42": 0.7778909802436829,
+  "LR|S5|42": 0.424936379927255,
+  "SVM|S5|42": -0.10929767803049262,
+  "MARBERTv2|S5|42": 0.6722241044044495,
+  "MARBERTv2|S0|52": 0.4818338453769684,
+  "MARBERTv2|S0|62": 0.3721913695335388,
+  "MARBERTv2|S3|52": 0.4961548447608948,
+  "MARBERTv2|S3|62": 0.6615949869155884,
+  "MARBERTv2|S4|52": 0.7819139957427979,
+  "MARBERTv2|S4|62": 0.6883112788200378,
+  "LR|share30_synthetic|42": 0.31995836673228545,
+  "LR|share40_synthetic|42": 0.35087854028724186,
+  "LR|share50_synthetic|42": 0.3868754092712553,
+  "LR|share30_resampled|42": 0.40671070536273113,
+  "LR|share40_resampled|42": 0.5036098468292288,
+  "LR|share50_resampled|42": 0.6240787691765217,
+  "LR|prep_ya1_punct1|42": 0.28924865143773604,
+  "LR|prep_ya1_punct0|42": 0.2905664971022007,
+  "LR|prep_ya0_punct1|42": 0.2985853795379,
+  "LR|prep_ya0_punct0|42": 0.28604136824765775
+ }
+}

@@ -10,8 +10,9 @@ import numpy as np
 import torch
 from scipy import sparse
 
-HERE = Path(__file__).resolve().parent
-MODEL_FILE = HERE / "kindify_m3" / "models" / "kindify_hybrid.joblib"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+MODEL_DIR = PROJECT_ROOT / "results" / "kindify_results_m3" / "models"
+MODEL_FILE = MODEL_DIR / "kindify_hybrid.joblib"
 MARBERT_FT_THRESHOLD = 0.7778909802436829
 
 
@@ -22,10 +23,10 @@ def find_finetuned_dir():
     if env_path:
         candidates.append(Path(env_path).expanduser())
     candidates.extend([
-        HERE / "kindify_m3" / "models" / "marbert_S4_adapted",
-        HERE / "kindify_m3" / "models" / "marbert_S4",
-        HERE / "models" / "marbert_S4",
-        HERE / "marbert_S4",
+        MODEL_DIR / "marbert_S4_adapted",
+        MODEL_DIR / "marbert_S4",
+        PROJECT_ROOT / "models" / "marbert_S4",
+        PROJECT_ROOT / "marbert_S4",
         Path.home() / "kindify_cache" / "marbert_S4",
     ])
     for candidate in candidates:
