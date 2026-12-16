@@ -1,39 +1,37 @@
-# Kindify
+# Kindify: Arabic Dialect Toxicity Detection
 
-Kindify is an Arabic dialect toxicity detection project. It combines the milestone research notebooks with a local Gradio prototype that classifies supported Arabic text as **Safe** or **Toxic** and can transliterate Franco-Arabic input before classification.
+Kindify is a Gradio app that classifies Arabic dialect comments as **Safe**, **Toxic**, or **Context-dependent**. It compares fine-tuned MARBERTv2 with Logistic Regression and Linear SVM.
 
-## Repository contents
+## Run locally
 
-- `notebooks/`: Milestone 1, 2, and 3 research and training notebooks. Notebook outputs and personal notebook metadata have been cleared; run the cells to recreate results.
-- `docs/combined_milestone_report.md`: Combined summary of the Milestone 1 and Milestone 2 reports.
-- `app.py`, `kindify_predict.py`, `kindify_translation.py`: Local prototype and inference code.
-- `kindify_m3/models/kindify_hybrid.joblib`: Saved hybrid baseline model for the Logistic Regression and Linear SVM comparisons.
-- `requirements.txt`: Project dependencies used for the Milestone 3 app.
-
-## Run the prototype
-
-Use Python 3.14 and install the listed dependencies:
+Use Python 3.14, then run:
 
 ```bash
 python -m pip install -r requirements.txt
 python app.py
 ```
 
-Open `http://127.0.0.1:7860` in a browser. The app loads prediction models when the first classification is requested. The first Franco-Arabic request may download the transliteration model from Hugging Face.
+Open `http://127.0.0.1:7860` in your browser. The models load when you first classify a comment.
 
-### Fine-tuned MARBERTv2 checkpoint
+## Arabic, English, and Franco-Arabic
 
-The fine-tuned MARBERTv2 checkpoint is not stored in this repository because its weights exceed GitHub's standard file-size limit. Recreate it with [`notebooks/Milestone3_Colab_MARBERT_finetune.ipynb`](notebooks/Milestone3_Colab_MARBERT_finetune.ipynb), then place the resulting `marbert_S4` directory at `kindify_m3/models/marbert_S4/` or set `KINDIFY_MARBERT_DIR` to the checkpoint directory. The app can use the included hybrid model for its Logistic Regression and Linear SVM results without that checkpoint.
+- Arabic is classified directly.
+- English is translated to Arabic locally with OPUS-MT. Its model downloads on first use.
+- Franco-Arabic uses the Qwen transliterator when its model is already cached. Otherwise, Kindify uses its built-in offline fallback.
 
-## Research data
+Kindify shows the Arabic text used for classification. User text is not sent to an inference API.
 
-The research notebooks use the HAYAA Arabic toxicity dataset. Obtain it from the [HAYAA dataset page](https://huggingface.co/datasets/youssefreda9/HAYAA) and follow the dataset card's access conditions, citations, and source dataset licenses. Dataset files and comment-level research examples are not included here.
+## Models
 
-## Model limitations
+The repository includes the saved Logistic Regression and Linear SVM model. The fine-tuned MARBERTv2 checkpoint from the supplied ZIP is too large for a regular GitHub file, so it is not included here. Recreate it with [`notebooks/Milestone3_Colab_MARBERT_finetune.ipynb`](notebooks/Milestone3_Colab_MARBERT_finetune.ipynb), then place it in `kindify_m3/models/marbert_S4/` or set `KINDIFY_MARBERT_DIR` to its folder.
 
-The classifier reflects the HAYAA labels and its source mix. The milestone evaluation found label disagreements, dialect variation, sarcasm, and missing conversational context among common error sources. A **Safe** result does not guarantee that a comment is harmless. Review the displayed transliteration and output, especially for slang, sarcasm, names, and code-switching. The per-model explanations describe threshold decisions; they do not identify causal words.
+The supplied adapted checkpoint was trained with 84 labeled challenge examples. Results on those same examples are not an independent accuracy estimate.
 
-## Privacy and generated files
+## Data and limitations
 
-The app creates `kindify_history.sqlite3` beside `app.py` to store local runs. Do not publish this database. Model checkpoints, caches, and notebook outputs are also excluded by `.gitignore`.
+The research uses the [HAYAA dataset](https://huggingface.co/datasets/youssefreda9/HAYAA). The dataset is not included; follow its dataset card for access, licensing, and citations. See the [combined milestone report](docs/combined_milestone_report.md) for the research summary.
+
+Results reflect HAYAA's labels and source mix. Dialect, sarcasm, and missing context can affect predictions. A **Safe** result is not a guarantee that a comment is harmless. Review the converted Arabic text before relying on a result.
+
+The app stores run history, including original input, in a local SQLite file named `kindify_history.sqlite3`. Keep that file private.
 
