@@ -79,6 +79,11 @@ Open the local link printed by Gradio.
 
 The app stores run history, including original input, in a local SQLite file named `kindify_history.sqlite3`. Keep that file private. Dataset files and row-level review examples are not included in this public repository.
 
+## Authors
+
+- Jana Mohamed Abdelhafeez — 23-101097
+- Icel Tamer Hassan — 23-101104
+
 ## References
 
 - HAYAA dataset: [`youssefreda9/HAYAA`](https://huggingface.co/datasets/youssefreda9/HAYAA). See its dataset card for access, license, and original sources.
