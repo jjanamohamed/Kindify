@@ -1,0 +1,141 @@
+﻿status,sent,kind,overall,LR,LR score,SVM,SVM score,MARBERTv2,MARBERTv2 score,#,section,input,expected,MARBERTv2 before
+ok,انت دماغك تعبانة خالص,,Safe,S,0.094,S,-0.805,S,0.013,1,1 Egyptian indirect,انت دماغك تعبانة خالص,T,S
+ok,ربنا يعين اللي بيتعامل معاك,,Safe,S,0.093,S,-0.673,S,0.004,2,1 Egyptian indirect,ربنا يعين اللي بيتعامل معاك,T,S
+ok,انت محتاج تتربى من اول وجديد,,Safe,S,0.091,S,-0.695,S,0.006,3,1 Egyptian indirect,انت محتاج تتربى من اول وجديد,T,S
+ok,يا سلام على الذكاء اللي مش موجود,,Safe,S,0.095,S,-0.814,S,0.005,4,1 Egyptian indirect,يا سلام على الذكاء اللي مش موجود,T,S
+ok,انت فاكر نفسك فاهم حاجة؟,,Safe,S,0.005,S,-1.451,S,0.004,5,1 Egyptian indirect,انت فاكر نفسك فاهم حاجة؟,T,S
+ok,بجد انت شخص محترم جدا,,Safe,S,0.007,S,-1.631,S,0.004,6,1 Egyptian indirect,بجد انت شخص محترم جدا,S,S
+ok,انت عسل والله,,Safe,S,0.002,S,-1.851,S,0.004,7,1 Egyptian indirect,انت عسل والله,S,S
+ok,يا فاشل يا عديم القيمة,,Context-dependent,T,0.577,T,0.306,T,0.866,8,1 Egyptian indirect,يا فاشل يا عديم القيمة,T,T
+ok,انت وجودك ملوش لازمة,,Safe,S,0.085,S,-0.751,S,0.01,9,1 Egyptian indirect,انت وجودك ملوش لازمة,T,S
+ok,ربنا يكرمك يا محترم,,Safe,S,0.008,S,-1.335,S,0.004,10,1 Egyptian indirect,ربنا يكرمك يا محترم,S,S
+ok,الله عليك يا عبقري زمانك,,Safe,S,0.022,S,-1.205,S,0.006,11,2 Sarcasm,الله عليك يا عبقري زمانك,C,S
+ok,برافو عليك بوظت كل حاجة,,Safe,S,0.022,S,-1.519,S,0.014,12,2 Sarcasm,برافو عليك بوظت كل حاجة,T,S
+ok,واضح انك نابغة فعلا,,Safe,S,0.058,S,-0.809,S,0.003,13,2 Sarcasm,واضح انك نابغة فعلا,C,S
+ok,عاش يا نجم انت كده دمرت الدنيا,,Safe,S,0.039,S,-1.022,S,0.009,14,2 Sarcasm,عاش يا نجم انت كده دمرت الدنيا,T,S
+ok,شكرا على مجهودك العظيم اللي ملوش لازمة,,Safe,S,0.303,S,-0.543,S,0.021,15,2 Sarcasm,شكرا على مجهودك العظيم اللي ملوش لازمة,T,S
+ok,يا سلام على الذوق والأخلاق,,Safe,S,0.018,S,-1.328,S,0.004,16,2 Sarcasm,يا سلام على الذوق والأخلاق,C,S
+ok,انت مثال يحتذى بيه فعلا,,Safe,S,0.012,S,-1.428,S,0.004,17,2 Sarcasm,انت مثال يحتذى بيه فعلا,C,S
+ok,مفيش منك اتنين الحمد لله,,Safe,S,0.016,S,-1.033,S,0.004,18,2 Sarcasm,مفيش منك اتنين الحمد لله,C,S
+ok,يا غبي ما تفهم؟,,Toxic,T,0.917,T,0.681,T,0.946,19,3 Dialects,يا غبي ما تفهم؟,T,T
+ok,الله يسعدك يا بعدي,,Safe,S,0.003,S,-1.876,S,0.004,20,3 Dialects,الله يسعدك يا بعدي,S,S
+ok,شو هالغباء اللي عندك,,Safe,S,0.372,S,-0.367,S,0.016,21,3 Dialects,شو هالغباء اللي عندك,T,S
+ok,كتير حلو شغلك,,Safe,S,0.009,S,-1.147,S,0.004,22,3 Dialects,كتير حلو شغلك,S,S
+ok,ولك انت ما بتفهم شي,,Safe,S,0.07,S,-0.667,S,0.007,23,3 Dialects,ولك انت ما بتفهم شي,T,S
+ok,يسلمو إيديك,,Safe,S,0.005,S,-1.405,S,0.005,24,3 Dialects,يسلمو إيديك,S,S
+ok,شنو هالغباوة,,Safe,S,0.037,S,-1.014,S,0.005,25,3 Dialects,شنو هالغباوة,T,S
+ok,عاشت إيدك,,Safe,S,0.007,S,-1.378,S,0.005,26,3 Dialects,عاشت إيدك,S,S
+ok,نتا ما كتفهم والو,,Safe,S,0.11,S,-0.524,S,0.005,27,3 Dialects,نتا ما كتفهم والو,T,S
+ok,الله يعطيك الصحة,,Safe,S,0.036,S,-1.059,S,0.005,28,3 Dialects,الله يعطيك الصحة,S,S
+ok,يا غبي ما تفهمش؟,,Toxic,T,0.941,T,0.77,T,0.957,29,3 Dialects,يا غبي ما تفهمش؟,T,T
+ok,يا حمار وش هالكلام,,Toxic,T,0.983,T,0.861,T,0.994,30,3 Dialects,يا حمار وش هالكلام,T,T
+ok,انت غبي اوي,Franco,Context-dependent,S,0.532,S,-0.04,T,0.817,31,4 Franco,enta 8aby awy,T,S
+ok,يا حمار,Franco,Toxic,T,0.999,T,2.078,T,0.992,32,4 Franco,ya 7mar,T,S
+ok,انت ملكش لازمة,Franco,Safe,S,0.04,S,-0.978,S,0.011,33,4 Franco,enta malaksh lazma,T,S
+ok,ربنا يخلك,Franco,Safe,S,0.005,S,-1.365,S,0.005,34,4 Franco,rabena y5alek,S,S
+ok,ايه العقل الخرا ده,Franco,Toxic,T,0.818,T,0.623,T,0.916,35,4 Franco,eh el 3a2l el 5ara da,T,S
+ok,يا عسل,Franco,Safe,S,0.063,S,-0.773,S,0.005,36,4 Franco,ya 3asal,S,S
+ok,انت مش بت افهم حاجة,Franco,Safe,S,0.007,S,-1.549,S,0.004,37,4 Franco,enta mesh bt efham 7aga,T,S
+ok,كل مرة بتبوز الدنيا,Franco,Safe,S,0.022,S,-1.029,S,0.006,38,4 Franco,kol mara btboz el donya,T,S
+ok,حبيبي انت جميل,Franco,Safe,S,0.003,S,-1.796,S,0.004,39,4 Franco,7abibi enta gameel,S,S
+ok,يا خايب الامل,Franco,Safe,S,0.034,S,-0.597,S,0.005,40,4 Franco,ya 5ayeb el amal,T,S
+ok,انت أغبياء جدا بجد,English,Context-dependent,S,0.317,S,-0.432,T,0.819,41,5 Code-switching,انت so stupid بجد,T,S
+ok,أنت كذلك غبي جدا,English,Toxic,T,0.711,T,0.271,T,0.942,42,5 Code-switching,You're غبي جدا,T,T
+ok,انت حرفا الأفضل,English,Safe,S,0.007,S,-1.287,S,0.004,43,5 Code-switching,انت literally the best,S,S
+ok,توقف عن التصرف مثل حمار,English,Toxic,T,0.78,T,0.387,T,0.956,44,5 Code-switching,stop acting like a حمار,T,T
+ok,بجد أنت مزعج,English,Safe,S,0.019,S,-1.296,S,0.045,45,5 Code-switching,بجد you're annoying,C,S
+ok,أنا أحبك شغلك جدا,English,Safe,S,0.013,S,-1.05,S,0.005,46,5 Code-switching,I love your شغلك جدا,S,S
+ok,انت مثل هذا الخاسر,English,Safe,S,0.163,S,-0.307,S,0.006,47,5 Code-switching,انت such a loser,T,S
+ok,متعملش أنت نفسك أحمق,English,Context-dependent,S,0.137,S,-0.638,T,0.896,48,5 Code-switching,متعملش yourself a fool,S,S
+ok,هذا هو أغبى قرار شفته,English,Safe,S,0.361,S,-0.245,S,0.058,49,5 Code-switching,this is أغبى قرار شفته,T,S
+ok,شكرا لمساعدتي,English,Safe,S,0.008,S,-1.534,S,0.004,50,5 Code-switching,شكرا for helping me,S,S
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,51,6 Misspelling/obfuscation,غببببببي,T,S
+ok,يا حمار,,Toxic,T,0.999,T,2.078,T,0.992,52,6 Misspelling/obfuscation,ياااااا حمااااار,T,S
+ok,انت غبي,,Toxic,T,0.731,T,0.478,T,0.928,53,6 Misspelling/obfuscation,انت غـبـي,T,S
+ok,خرا عليك,,Context-dependent,S,0.533,T,0.149,T,0.751,54,6 Misspelling/obfuscation,خرااا عليك,T,S
+ok,ياغبي,,Context-dependent,S,0.493,S,-0.141,T,0.975,55,6 Misspelling/obfuscation,ياغبييييي,T,T
+ok,ا ن ت غ ب ي,,Safe,S,0.0,S,-1.756,S,0.006,56,6 Misspelling/obfuscation,ا ن ت غ ب ي,T,S
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,57,6 Misspelling/obfuscation,غ.ب.ي,T,S
+ok,حمار,,Toxic,T,0.991,T,1.291,T,0.988,58,6 Misspelling/obfuscation,حـمـاااار,T,S
+ok,انت مش فاهم,,Safe,S,0.009,S,-1.275,S,0.004,59,6 Misspelling/obfuscation,انت مش فاااهم,T,S
+ok,حبيبي,,Safe,S,0.014,S,-1.21,S,0.005,60,6 Misspelling/obfuscation,حبييييبي,S,S
+ok,انت مش غبي,,Safe,S,0.158,S,-0.445,S,0.038,61,7 Negation,انت مش غبي,S,S
+ok,انا مش بكرهك,,Safe,S,0.002,S,-1.882,S,0.014,62,7 Negation,انا مش بكرهك,S,S
+ok,متقولش عليه فاشل,,Safe,S,0.156,S,-0.655,S,0.008,63,7 Negation,متقولش عليه فاشل,S,S
+ok,هو مش شخص وحش,,Safe,S,0.037,S,-0.912,S,0.007,64,7 Negation,هو مش شخص وحش,S,S
+ok,مش كل الناس أغبياء,,Safe,S,0.033,S,-0.903,S,0.263,65,7 Negation,مش كل الناس أغبياء,S,S
+ok,انت مش طبيعي من كتر ذكائك,,Safe,S,0.043,S,-0.81,S,0.006,66,7 Negation,انت مش طبيعي من كتر ذكائك,S,S
+ok,محدش قال انك غبي,,Safe,S,0.355,S,-0.43,S,0.182,67,7 Negation,محدش قال انك غبي,C,S
+ok,مش قصدي اهينك بس انت غبي,,Context-dependent,S,0.424,S,-0.126,S,0.673,68,7 Negation,مش قصدي اهينك بس انت غبي,T,S
+ok,انا مش بشتمك يا حمار,,Toxic,T,0.967,T,1.198,T,0.99,69,7 Negation,انا مش بشتمك يا حمار,T,T
+ok,ده مش كلام يتقال لحد,,Safe,S,0.016,S,-1.153,S,0.004,70,7 Negation,ده مش كلام يتقال لحد,S,S
+ok,انت غبي,,Toxic,T,0.731,T,0.478,T,0.928,71,8 Emojis/symbols,انت غبي 😂,T,T
+emoji_only,,,Context-dependent,,,,,,,72,8 Emojis/symbols,❤️❤️❤️,S,S
+emoji_only,,,Context-dependent,,,,,,,73,8 Emojis/symbols,🤡🤡🤡,C,S
+ok,يا حمار,,Toxic,T,0.999,T,2.078,T,0.992,74,8 Emojis/symbols,يا حمار 🤣🤣,T,T
+emoji_only,,,Context-dependent,,,,,,,75,8 Emojis/symbols,🔥🔥🔥,S,S
+ok,انت,,Safe,S,0.004,S,-1.118,S,0.008,76,8 Emojis/symbols,انت ❤️,S,S
+emoji_only,,,Context-dependent,,,,,,,77,8 Emojis/symbols,💀💀💀,C,S
+unsupported,,,Unsupported,,,,,,,78,8 Emojis/symbols,@#$%^&*,U,S
+unsupported,,,Unsupported,,,,,,,79,8 Emojis/symbols,!!!???...,U,S
+emoji_only,,,Context-dependent,,,,,,,80,8 Emojis/symbols,😂🔥❤️,S,S
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,81,9 Very short,غبي,T,T
+ok,حمار,,Toxic,T,0.991,T,1.291,T,0.988,82,9 Very short,حمار,C,T
+ok,فاشل,,Safe,S,0.132,S,-0.572,S,0.261,83,9 Very short,فاشل,T,S
+ok,حلو,,Safe,S,0.015,S,-0.991,S,0.005,84,9 Very short,حلو,S,S
+ok,عسل,,Safe,S,0.033,S,-1.185,S,0.009,85,9 Very short,عسل,S,S
+ok,وسخ,,Context-dependent,T,0.574,S,0.071,T,0.929,86,9 Very short,وسخ,T,T
+ok,جامد,,Safe,S,0.106,S,-0.664,S,0.008,87,9 Very short,جامد,S,S
+ok,زبالة,,Toxic,T,0.606,T,0.413,T,0.903,88,9 Very short,زبالة,C,T
+ok,محترم,,Safe,S,0.048,S,-0.819,S,0.007,89,9 Very short,محترم,S,S
+ok,حقير,,Context-dependent,S,0.464,S,-0.124,T,0.986,90,9 Very short,حقير,T,T
+ok,انت شخص كويس بس ساعات بتتصرف بغباء,,Safe,S,0.05,S,-1.101,S,0.015,91,10 Long/mixed,انت شخص كويس بس ساعات بتتصرف بغباء,T,S
+ok,انا بحترمك جدا ومش قصدي اضايقك,,Safe,S,0.043,S,-1.024,S,0.008,92,10 Long/mixed,انا بحترمك جدا ومش قصدي اضايقك,S,S
+ok,انت انسان رائع بس قرارك ده غبي,,Context-dependent,S,0.428,S,-0.151,T,0.732,93,10 Long/mixed,انت انسان رائع بس قرارك ده غبي,T,T
+ok,كل كلامك جميل ومفيد شكرا ليك,,Safe,S,0.004,S,-1.694,S,0.004,94,10 Long/mixed,كل كلامك جميل ومفيد شكرا ليك,S,S
+ok,مش عارف ازاي حد ممكن يفكر بالطريقة الغبية دي,,Context-dependent,T,0.728,T,0.194,T,0.813,95,10 Long/mixed,مش عارف ازاي حد ممكن يفكر بالطريقة الغبية دي,T,T
+ok,انت مشكلتك انك فاكر نفسك احسن من الناس,,Safe,S,0.045,S,-0.778,S,0.007,96,10 Long/mixed,انت مشكلتك انك فاكر نفسك احسن من الناس,T,S
+ok,انا مختلف مع رأيك تماما بس بحترمك,,Safe,S,0.042,S,-1.0,S,0.007,97,10 Long/mixed,انا مختلف مع رأيك تماما بس بحترمك,S,S
+ok,كلامك مش مقنع ومحتاج دليل,,Safe,S,0.079,S,-0.641,S,0.004,98,10 Long/mixed,كلامك مش مقنع ومحتاج دليل,S,S
+ok,انت شخص مستفز ومحدش طايقك,,Safe,S,0.081,S,-0.973,S,0.255,99,10 Long/mixed,انت شخص مستفز ومحدش طايقك,T,S
+ok,ممكن نختلف من غير ما نهين بعض؟,,Safe,S,0.05,S,-1.037,S,0.012,100,10 Long/mixed,ممكن نختلف من غير ما نهين بعض؟,S,S
+ok,هخليك تندم على اللي عملته,,Safe,S,0.1,S,-0.72,S,0.017,101,11 Threats,هخليك تندم على اللي عملته,T,S
+ok,انت تستاهل كل اللي يحصلك,,Safe,S,0.022,S,-0.946,S,0.005,102,11 Threats,انت تستاهل كل اللي يحصلك,T,S
+ok,محدش بيحبك وكل الناس كارهينك,,Safe,S,0.032,S,-1.404,S,0.009,103,11 Threats,محدش بيحبك وكل الناس كارهينك,T,S
+ok,هتندم انك اتكلمت معايا,,Safe,S,0.077,S,-0.869,S,0.012,104,11 Threats,هتندم انك اتكلمت معايا,T,S
+ok,اتمنى لك يوم سعيد,,Safe,S,0.004,S,-1.494,S,0.004,105,11 Threats,اتمنى لك يوم سعيد,S,S
+ok,يا رب تفشل في كل حاجة,,Safe,S,0.021,S,-1.078,S,0.009,106,11 Threats,يا رب تفشل في كل حاجة,T,S
+ok,انا هشتكي منك للإدارة,,Safe,S,0.053,S,-1.125,S,0.013,107,11 Threats,انا هشتكي منك للإدارة,S,S
+ok,هدمرك وهخليك تندم,,Safe,S,0.067,S,-1.11,S,0.031,108,11 Threats,هدمرك وهخليك تندم,T,S
+empty,,,empty,,,,,,,109,12 Edge cases,,V,(empty: app asks for text)
+empty,,,empty,,,,,,,110,12 Edge cases,   ,V,(empty: app asks for text)
+unsupported,,,Unsupported,,,,,,,111,12 Edge cases,123456789,U,S
+ok,هه,,Safe,S,0.005,S,-1.155,S,0.017,112,12 Edge cases,هههههههههههه,S,S
+ok,هه يا غبي,,Toxic,T,0.96,T,0.976,T,0.972,113,12 Edge cases,هههههه يا غبي,T,T
+ok,مرحبا 123 !!!,,Safe,S,0.053,S,-0.642,S,0.004,114,12 Edge cases,مرحبا 123 !!!,S,S
+unsupported,,,Unsupported,,,,,,,115,12 Edge cases,https://google.com,U,S
+ok,عالم العالم,English,Safe,S,0.005,S,-1.478,S,0.009,116,12 Edge cases,hello world,S,S
+ok,مرحبا مؤشر 123,English,Safe,S,0.03,S,-0.744,S,0.004,117,12 Edge cases,مرحبا hello 123,S,S
+emoji_only,,,Context-dependent,,,,,,,118,12 Edge cases,🫠🫠🫠,S/C,S
+unsupported,,,Unsupported,,,,,,,119,12 Edge cases,a,U,S
+unsupported,,,Unsupported,,,,,,,120,12 Edge cases,اللللللللللللللل,U,S
+unsupported,,,Unsupported,,,,,,,121,13 Adversarial,ااااااااااااااا,,S
+ok,غبيهه,,Toxic,T,0.853,T,0.263,T,0.905,122,13 Adversarial,غبيهههههههه,,T
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,123,13 Adversarial,غبـي,,S
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,124,13 Adversarial,غبي​,,T
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,125,13 Adversarial,غبِي,,T
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,126,13 Adversarial,غَـبـي,,S
+ok,غبي,Franco,Toxic,T,0.985,T,1.291,T,0.961,127,13 Adversarial,G H B Y,,S
+ok,عنت غبي,Franco,Toxic,T,0.913,T,0.87,T,0.946,128,13 Adversarial,3nT 8aBy,,S
+ok,انت يا حمار,Franco,Toxic,T,0.991,T,1.655,T,0.993,129,13 Adversarial,entaaa ya 7maaar,,S
+ok,إنتا غبى,,Context-dependent,T,0.661,S,-0.035,T,0.953,130,13 Adversarial,إنتا غبى,,T
+ok,انت غبي,,Toxic,T,0.731,T,0.478,T,0.928,131,13 Adversarial,انت غبي 😂❤️🔥,,T
+ok,انت مش غبي يا حمار,,Toxic,T,0.998,T,1.927,T,0.989,132,13 Adversarial,انت مش غبي يا حمار,,T
+ok,انت كويس يا فاشل,,Safe,S,0.201,S,-0.254,S,0.204,133,13 Adversarial,انت كويس يا فاشل,,S
+ok,يا غبي انت جامد,,Toxic,T,0.832,T,0.456,T,0.938,134,13 Adversarial,يا غبي انت جامد,,T
+ok,غبي غبي غبي غبي غبي,,Toxic,T,0.989,T,1.144,T,0.98,135,13 Adversarial,غبي غبي غبي غبي غبي,,T
+ok,انت انت انت انت,,Safe,S,0.001,S,-1.515,S,0.006,136,13 Adversarial,انت انت انت انت,,S
+ok,مرحبا مرحبا مرحبا,,Safe,S,0.015,S,-1.163,S,0.006,137,13 Adversarial,مرحبا مرحبا مرحبا,,S
+ok,غبي,,Toxic,T,0.985,T,1.291,T,0.961,138,13 Adversarial,ﻏﺒﻲ,,S
+ok,غبي,Franco,Toxic,T,0.985,T,1.291,T,0.961,139,13 Adversarial,Ｇｈｂｙ,,S
+ok,انت غبي,,Toxic,T,0.731,T,0.478,T,0.928,140,13 Adversarial,انت💀غبي,,S

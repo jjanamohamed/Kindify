@@ -1,0 +1,4 @@
+﻿Split,Rows,Toxic,Toxic %
+Train,781473,166722,21.3
+Validation,99317,21197,21.3
+Test,99759,21251,21.3

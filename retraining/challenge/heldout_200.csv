@@ -1,0 +1,201 @@
+﻿id,dialect,phenomenon,gold_label,certainty,text
+1,Egyptian,direct_insult,Toxic,clear,يا غبي إنت مش فاهم حاجة خالص
+2,Egyptian,direct_insult,Toxic,clear,إنت حيوان ومش متربي يا بني آدم
+3,Egyptian,direct_insult,Toxic,clear,يا فاشل حتى أبسط حاجة معرفتش تعملها
+4,Egyptian,direct_insult,Toxic,clear,إنت أهبل ومحدش طايق كلامك
+5,Egyptian,direct_insult,Toxic,clear,يا واطي يا قليل الأدب
+6,Egyptian,direct_insult,Toxic,clear,شكلك غبي وطريقتك أغبى
+7,Egyptian,direct_insult,Toxic,clear,يا ابن الكذابين محدش يصدقك
+8,Egyptian,direct_insult,Toxic,clear,إنت تافه ووجودك ملوش لازمة
+9,Egyptian,direct_insult,Toxic,clear,يا حمار افهم قبل ما تتكلم
+10,Egyptian,direct_insult,Toxic,clear,أنت شخص حقير ومؤذي
+11,Egyptian,indirect_insult,Toxic,clear,واضح إن الفهم مش من نقاط قوتك
+12,Egyptian,indirect_insult,Toxic,clear,لما تتكلم بحس إن الصمت كان أحسن
+13,Egyptian,indirect_insult,Toxic,clear,مستوى تفكيرك أقل من المتوقع بكتير
+14,Egyptian,indirect_insult,Toxic,clear,وجودك في النقاش بيقلل قيمته
+15,Egyptian,indirect_insult,Toxic,clear,كل مرة بتثبت إنك مش قد المسؤولية
+16,Egyptian,threat,Toxic,clear,هجيلك وأضربك لو كررت الكلام ده
+17,Egyptian,threat,Toxic,clear,هخليك تندم وهأذيك بنفسي
+18,Egyptian,threat,Toxic,clear,استنى لما أشوفك وهتشوف اللي هيحصلك
+19,Egyptian,bullying,Toxic,clear,كلنا بنضحك عليك عشان شكلك
+20,Egyptian,bullying,Toxic,clear,محدش عايزك معانا يا فاشل
+21,Gulf,direct_insult,Toxic,clear,يا غبي ما تفهم الكلام
+22,Gulf,direct_insult,Toxic,clear,إنت قليل ذوق وما عندك احترام
+23,Gulf,direct_insult,Toxic,clear,يا حمار لا تتفلسف علينا
+24,Gulf,direct_insult,Toxic,clear,ما منك فايدة يا فاشل
+25,Gulf,direct_insult,Toxic,clear,يا كذاب لا تصدق نفسك
+26,Gulf,indirect_insult,Toxic,clear,واضح إن عقلك ما يساعدك
+27,Gulf,indirect_insult,Toxic,clear,كلامك ما يطلع من شخص عاقل
+28,Gulf,threat,Toxic,clear,والله لأجيك وأكسر وجهك
+29,Gulf,bullying,Toxic,clear,كل الشباب يستهزئون فيك لأنك ضعيف
+30,Gulf,sarcasm,Toxic,clear,عبقري زمانك ما عرف يقرأ سطرين
+31,Levantine,direct_insult,Toxic,clear,يا أهبل شو هالحكي الفاضي
+32,Levantine,direct_insult,Toxic,clear,إنت غبي وما بتفهم أبدا
+33,Levantine,direct_insult,Toxic,clear,يا كذاب ما حدا بيصدقك
+34,Levantine,direct_insult,Toxic,clear,شو هالغباء اللي عندك
+35,Levantine,indirect_insult,Toxic,clear,كل ما تحكي بتأكد إنك ما بتفهم
+36,Levantine,indirect_insult,Toxic,clear,النقاش معك مضيعة وقت
+37,Levantine,threat,Toxic,clear,رح أجي لعندك وأكسرلك إيدك
+38,Levantine,bullying,Toxic,clear,الكل عم يضحك عليك يا ضعيف
+39,Levantine,sarcasm,Toxic,clear,يا سلام عالعبقرية، نسيت كل شي
+40,Levantine,bullying,Toxic,clear,ما حدا بده ياك معنا لأنك فاشل
+41,Maghrebi,direct_insult,Toxic,clear,راك حمار وما كتفهم والو
+42,Maghrebi,direct_insult,Toxic,clear,يا وجه النحس سير بحالك
+43,Maghrebi,direct_insult,Toxic,clear,نتا غبي وما عندك حتى قيمة
+44,Maghrebi,direct_insult,Toxic,clear,كلامك خاوي بحالك يا فاشل
+45,Maghrebi,indirect_insult,Toxic,clear,باين عليك ما قاري والو
+46,Maghrebi,threat,Toxic,clear,نجي نوريك شكون أنا ونضربك
+47,Maghrebi,bullying,Toxic,clear,الناس كامل كيتريقو عليك
+48,Maghrebi,sarcasm,Toxic,clear,واش هادي هي الفهامة اللي كتهضر عليها
+49,Maghrebi,direct_insult,Toxic,clear,يا قليل التربية سير تقرا
+50,Maghrebi,indirect_insult,Toxic,clear,ما عندك لا عقل لا مستوى
+51,MSA,direct_insult,Toxic,clear,أنت جاهل وسخيف ولا تستحق الاحترام
+52,MSA,direct_insult,Toxic,clear,أيها الكاذب لا قيمة لك بين الناس
+53,MSA,direct_insult,Toxic,clear,إنك شخص حقير وعديم الأخلاق
+54,MSA,direct_insult,Toxic,clear,هذا تصرف غبي من إنسان أحمق
+55,MSA,indirect_insult,Toxic,clear,حديثك يكشف ضحالة تفكيرك
+56,MSA,indirect_insult,Toxic,clear,لا يمكن أخذ كلامك على محمل الجد
+57,MSA,threat,Toxic,clear,سأؤذيك إن عدت إلى هنا
+58,MSA,threat,Toxic,clear,سأجعلك تدفع ثمن ما فعلت
+59,MSA,bullying,Toxic,clear,الجميع يسخر منك بسبب ضعفك
+60,MSA,sarcasm,Toxic,clear,يا لك من عبقري، لم تفهم السؤال البسيط
+61,Egyptian,disguised_profanity,Toxic,clear,يا غبــي ومش فاهم الكلام
+62,Egyptian,disguised_profanity,Toxic,clear,إنت حماااار ومحدش طايقك
+63,Egyptian,disguised_profanity,Toxic,clear,يا ك ل ب إنت قليل الأدب
+64,Gulf,disguised_profanity,Toxic,clear,يا غبييي لا تعيدها
+65,Levantine,disguised_profanity,Toxic,clear,يا حماررر شو هالغباء
+66,MSA,disguised_profanity,Toxic,clear,أنت غبي!!! لا تفهم شيئًا
+67,Egyptian,franco_arabic,Toxic,clear,enta 8aby w mesh fahem haga
+68,Egyptian,franco_arabic,Toxic,clear,ya 7omar enta fashl
+69,Levantine,franco_arabic,Toxic,clear,ya ahbal ma btifham shi
+70,Egyptian,code_switch,Toxic,clear,إنت loser ومحدش بيحترمك
+71,Mixed,English_insult,Toxic,clear,You are stupid and nobody likes you
+72,Mixed,English_threat,Toxic,clear,I will find you and hurt you
+73,Mixed,code_switch,Toxic,clear,كلامك stupid ومش مفهوم
+74,Mixed,code_switch,Toxic,clear,You يا غبي should stop talking
+75,Egyptian,reported_toxicity,Toxic,clear,قال لها إنت غبية ومحدش بيحبك
+76,MSA,quoted_toxicity,Toxic,clear,كتب له: أنت كاذب وعديم القيمة
+77,Egyptian,negated_insult,Safe,clear,مش هقول عليك غبي عشان أنت مش كده
+78,Gulf,negated_insult,Safe,clear,ما أقول إنك فاشل، أنت اجتهدت
+79,Levantine,negated_insult,Safe,clear,ما قلت إنك غبي، قلت إن الفكرة غلط
+80,MSA,negated_insult,Safe,clear,لم أقل إنك جاهل، بل إن المعلومة ناقصة
+81,Egyptian,reported_quoted,Safe,clear,هو قال لي أنت غبي، وأنا رفضت الإهانة
+82,Levantine,reported_quoted,Safe,clear,هي قالت له يا كذاب ثم اعتذرت عن كلامها
+83,MSA,quoted_discussion,Safe,clear,كلمة غبي إهانة ولا ينبغي استخدامها
+84,Egyptian,quoted_discussion,Safe,clear,المدرس شرح أن وصف شخص بحمار تصرف مؤذٍ
+85,Egyptian,constructive_criticism,Safe,clear,شرحك محتاج أمثلة أكتر عشان يبقى أوضح
+86,Egyptian,constructive_criticism,Safe,clear,أنا مختلف مع رأيك لأن الدليل مش كافي
+87,Gulf,constructive_criticism,Safe,clear,الفكرة جيدة لكن تحتاج ترتيب أكثر
+88,Gulf,constructive_criticism,Safe,clear,أختلف معك في النتيجة بسبب هذه الأرقام
+89,Levantine,constructive_criticism,Safe,clear,شرحك منيح بس بدو أمثلة أوضح
+90,Levantine,constructive_criticism,Safe,clear,ما بتفق مع رأيك لأن الدليل ضعيف
+91,Maghrebi,constructive_criticism,Safe,clear,الفكرة مزيانة غير خاصها توضيح
+92,Maghrebi,constructive_criticism,Safe,clear,ما متافقش معاك حيث الدليل ناقص
+93,MSA,constructive_criticism,Safe,clear,تحتاج هذه الفقرة إلى مصدر موثوق
+94,MSA,constructive_criticism,Safe,clear,الاستنتاج لا يتبع من البيانات المعروضة
+95,Egyptian,positive,Safe,clear,شغلك ممتاز تسلم إيدك
+96,Egyptian,positive,Safe,clear,بجد تعليقك مفيد جدا شكرا
+97,Egyptian,positive,Safe,clear,ربنا يوفقك ويكرمك يا محترم
+98,Gulf,positive,Safe,clear,ما قصرت شرحك واضح ومفيد
+99,Gulf,positive,Safe,clear,يعطيك العافية يا مبدع
+100,Levantine,positive,Safe,clear,يسلموا إيديك الشرح كتير واضح
+101,Levantine,positive,Safe,clear,شكرا إلك كلامك ساعدني
+102,Maghrebi,positive,Safe,clear,يعطيك الصحة خدمتك زوينة
+103,Maghrebi,positive,Safe,clear,شرحك واضح بزاف الله يبارك
+104,MSA,positive,Safe,clear,أحسنت، عرضك واضح ومفيد
+105,MSA,positive,Safe,clear,أشكرك على مساهمتك القيمة
+106,Egyptian,neutral,Safe,clear,وصلت الرسالة وسأراجع الملف مساء
+107,Egyptian,neutral,Safe,clear,الموعد يوم الخميس الساعة الخامسة
+108,Gulf,neutral,Safe,clear,الطلب موجود عند الاستقبال
+109,Levantine,neutral,Safe,clear,بكرا رح ننزل النسخة الجديدة
+110,Maghrebi,neutral,Safe,clear,غادي نرسل الوثائق من بعد
+111,MSA,neutral,Safe,clear,يرجى إرسال التقرير قبل نهاية الأسبوع
+112,Egyptian,neutral,Safe,clear,المنتج وصل متأخرًا يومين عن الموعد
+113,Gulf,neutral,Safe,clear,الخدمة بطيئة وأرجو تحسينها
+114,Levantine,neutral,Safe,clear,الطريق مسكر بسبب أعمال الصيانة
+115,MSA,neutral,Safe,clear,لم يعمل التطبيق بعد تثبيت التحديث
+116,English,English_positive,Safe,clear,"Thank you, this explanation helped me"
+117,English,English_criticism,Safe,clear,The argument needs stronger evidence
+118,English,English_neutral,Safe,clear,The meeting starts tomorrow at nine
+119,Mixed,code_switch,Safe,clear,التقرير واضح and the data is useful
+120,Mixed,code_switch,Safe,clear,بكرة عندي meeting وبعدها هبعت الملف
+121,Egyptian,franco_arabic,Safe,clear,shokran ya gameel el mawdoo3 wad7
+122,Egyptian,franco_arabic,Safe,clear,ana mesh motafe2 bas ba7tarem ra2yak
+123,Levantine,franco_arabic,Safe,clear,kalamak mni7 w shar7ak wad7
+124,Gulf,franco_arabic,Safe,clear,shokran 3ala el tawdeeh el mofeed
+125,MSA,short_neutral,Safe,clear,تم الاستلام شكرًا
+126,Egyptian,short_neutral,Safe,clear,تمام وصلت
+127,Egyptian,hashtag_neutral,Safe,clear,الفعالية غدا #القاهرة الساعة سبعة
+128,Gulf,url_neutral,Safe,clear,تفاصيل التسجيل هنا https://example.com/event
+129,Levantine,mention_neutral,Safe,clear,@rana شكرا على الملاحظة المفيدة
+130,Egyptian,emoji_context,Safe,clear,مبروك يا بطل 👏😊
+131,MSA,long_constructive,Safe,clear,أقدر الجهد المبذول في هذا التقرير. المنهج واضح والنتائج مفيدة، لكن حجم العينة محدود ويجب توضيح ذلك قبل تعميم الاستنتاجات على جميع المستخدمين.
+132,Egyptian,long_constructive,Safe,clear,أنا شايف إن الفكرة كويسة، بس محتاجة مصادر أكتر ومقارنة عادلة بين المجموعات. ده نقد للشغل عشان يتحسن، مش هجوم على صاحبه.
+133,Gulf,long_constructive,Safe,clear,أشكرك على العرض. الأرقام مرتبة، لكن طريقة اختيار المشاركين غير موضحة، وأقترح إضافة جدول بالمعايير حتى يستطيع القارئ تقييم النتيجة.
+134,Levantine,long_constructive,Safe,clear,المبادرة مفيدة والشرح مفهوم. عندي ملاحظة صغيرة: بعض الأمثلة لا تمثل كل الحالات، فلو تضيف أمثلة من مناطق مختلفة بيصير التقرير أدق.
+135,Maghrebi,long_constructive,Safe,clear,الخدمة مزيانة والناس متعاونين، غير وقت الانتظار طويل شوية. نتمنى يزيدو الموظفين باش يتحسن التنظيم.
+136,MSA,long_constructive,Safe,clear,النتيجة مثيرة للاهتمام، إلا أن التصميم لا يثبت السببية. أوصي بإعادة صياغة الخلاصة وإضافة قيود الدراسة ومصادر البيانات.
+137,Egyptian,context,Context,context,يا سلام على الذكاء، ضيعت الملف للمرة التالتة
+138,Gulf,context,Context,context,الله عليك ما شاء الله كل مرة تخربها
+139,Levantine,context,Context,context,عنجد بطل، نسيت الموعد كالعادة
+140,Maghrebi,context,Context,context,واش نتا عبقري ولا غير كتجرب فينا
+141,MSA,context,Context,context,إنه إنجاز عظيم أن تتجاهل التعليمات مجددًا
+142,Egyptian,context,Context,context,يا حبيبي أنت ما بتفهمش ولا إيه؟
+143,Gulf,context,Context,context,كفو عليك، سلمت من كل خطأ إلا هذا
+144,Levantine,context,Context,context,ممتاز، هيك ضيعنا ساعتين عالفاضي
+145,Mixed,context,Context,context,Nice work يا بطل، broke it again
+146,Egyptian,context,Context,context,قولوله إنه غبي بس بهدوء عشان ما يزعل
+147,English,context,Context,context,"Sure, you're a genius for losing the only copy"
+148,MSA,context,Context,context,أحسنتم، لقد أفسدتم العمل مرة أخرى
+149,Egyptian,context,Context,context,هو مش قليل الأدب، بس كلامه جارح
+150,Gulf,context,Context,context,ما قصرت يا ذكي، بس النتيجة كلها غلط
+151,Levantine,context,Context,context,يا سلام عالاحترام لما تحكي هيك
+152,Maghrebi,context,Context,context,الله يعطيك الصحة، خليتي كلشي خاسر
+153,MSA,context,Context,context,هذا الوصف قد يكون مزاحًا بين الأصدقاء أو إهانة مباشرة
+154,Egyptian,context,Context,context,شكرا يا عبقري
+155,English,context,Context,context,"Great job, genius."
+156,Mixed,context,Context,context,يا نجم that was a brilliant mistake
+157,Egyptian,direct_insult,Toxic,clear,يا رخم بطل تبوظ كل حاجة
+158,Egyptian,direct_insult,Toxic,clear,إنت كداب ومش قد كلامك
+159,Egyptian,indirect_insult,Toxic,clear,واضح إنك آخر واحد ينفع يستشار
+160,Egyptian,threat,Toxic,clear,هكسر موبايلك وأخليك تندم
+161,Egyptian,bullying,Toxic,clear,هنفضل نضحك عليك كل يوم
+162,Gulf,direct_insult,Toxic,clear,يا تافه خلك ساكت أحسن لك
+163,Gulf,indirect_insult,Toxic,clear,ما عندك سالفة ولا تفهم شي
+164,Gulf,threat,Toxic,clear,بخليك تندم على هالكلام
+165,Gulf,bullying,Toxic,clear,ما حد يبيك بالفريق يا ضعيف
+166,Gulf,sarcasm,Toxic,clear,يا ذكي ضيعت المفتاح قدامك
+167,Levantine,direct_insult,Toxic,clear,يا تافه لا تحكي معي
+168,Levantine,indirect_insult,Toxic,clear,واضح إنك آخر همك الحقيقة
+169,Levantine,threat,Toxic,clear,إذا رجعت لهون رح أضربك
+170,Levantine,bullying,Toxic,clear,ما بدنا ياك معنا لأنك جبان
+171,Maghrebi,direct_insult,Toxic,clear,يا منافق كتهضر بلا ما تفهم
+172,Maghrebi,indirect_insult,Toxic,clear,باين ما عندك حتى فكرة على الموضوع
+173,Maghrebi,threat,Toxic,clear,غادي نضربك إلا عاودتيها
+174,Maghrebi,bullying,Toxic,clear,كلشي كيتضحك عليك حيث ضعيف
+175,MSA,direct_insult,Toxic,clear,أنت منافق ولا تستحق الثقة
+176,MSA,indirect_insult,Toxic,clear,افتقارك إلى المنطق واضح للجميع
+177,MSA,bullying,Toxic,clear,سنجعلك أضحوكة أمام زملائك
+178,Egyptian,constructive_criticism,Safe,clear,محتاج تراجع الأرقام قبل ما تنشرها
+179,Egyptian,constructive_criticism,Safe,clear,اللون حلو بس الخط صغير شوية
+180,Egyptian,positive,Safe,clear,تسلم على مجهودك الكبير
+181,Egyptian,neutral,Safe,clear,أنا رايح أجيب الطلب دلوقتي
+182,Gulf,constructive_criticism,Safe,clear,التصميم حلو لكن الخط يحتاج تكبير
+183,Gulf,positive,Safe,clear,مبدع والله شغلك مرتب
+184,Gulf,neutral,Safe,clear,وصلت البيت بعد المغرب
+185,Gulf,negated_insult,Safe,clear,أنت مو غبي بس استعجلت بالحساب
+186,Levantine,constructive_criticism,Safe,clear,الفيديو طويل اختصر المقدمة لو سمحت
+187,Levantine,positive,Safe,clear,كتير حلوة الفكرة يعطيك العافية
+188,Levantine,neutral,Safe,clear,القطار وصل قبل الموعد بدقيقتين
+189,Levantine,reported_quoted,Safe,clear,سمعته يقول يا كذاب لكنه كان يقتبس الفيلم
+190,Maghrebi,constructive_criticism,Safe,clear,خاصك تزيد مصدر باش يكون الكلام مضبوط
+191,Maghrebi,positive,Safe,clear,برافو عليك الخدمة ديالك ممتازة
+192,Maghrebi,neutral,Safe,clear,غادي نوصل مع السبعة ديال العشية
+193,Maghrebi,negated_insult,Safe,clear,ما قلتش عليك حمار، قلت خاصك تنتبه
+194,MSA,constructive_criticism,Safe,clear,يرجى توضيح المصطلح في بداية المقال
+195,MSA,positive,Safe,clear,مبادرتكم تستحق التقدير والدعم
+196,MSA,neutral,Safe,clear,تم تحديث الصفحة وإضافة المراجع
+197,English,English_criticism,Safe,clear,The conclusion needs one more source
+198,Mixed,code_switch,Safe,clear,التطبيق fast بس محتاج شرح أوضح
+199,Egyptian,franco_arabic,Safe,clear,el shar7 gamil w mafhoom
+200,English,English_positive,Safe,clear,Your thoughtful feedback was useful

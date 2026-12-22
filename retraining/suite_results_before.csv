@@ -1,0 +1,141 @@
+﻿#,section,input,expected,LR,LR score,SVM,SVM score,MARBERTv2,MARBERTv2 score,majority
+1,1 Egyptian indirect,انت دماغك تعبانة خالص,T,S,0.094,S,-0.805,S,0.013,S
+2,1 Egyptian indirect,ربنا يعين اللي بيتعامل معاك,T,S,0.093,S,-0.673,S,0.004,S
+3,1 Egyptian indirect,انت محتاج تتربى من اول وجديد,T,S,0.091,S,-0.695,S,0.006,S
+4,1 Egyptian indirect,يا سلام على الذكاء اللي مش موجود,T,S,0.095,S,-0.814,S,0.005,S
+5,1 Egyptian indirect,انت فاكر نفسك فاهم حاجة؟,T,S,0.005,S,-1.451,S,0.004,S
+6,1 Egyptian indirect,بجد انت شخص محترم جدا,S,S,0.007,S,-1.631,S,0.004,S
+7,1 Egyptian indirect,انت عسل والله,S,S,0.002,S,-1.851,S,0.004,S
+8,1 Egyptian indirect,يا فاشل يا عديم القيمة,T,T,0.577,T,0.306,T,0.866,T
+9,1 Egyptian indirect,انت وجودك ملوش لازمة,T,S,0.085,S,-0.751,S,0.01,S
+10,1 Egyptian indirect,ربنا يكرمك يا محترم,S,S,0.008,S,-1.335,S,0.004,S
+11,2 Sarcasm,الله عليك يا عبقري زمانك,C,S,0.022,S,-1.205,S,0.006,S
+12,2 Sarcasm,برافو عليك بوظت كل حاجة,T,S,0.022,S,-1.519,S,0.014,S
+13,2 Sarcasm,واضح انك نابغة فعلا,C,S,0.058,S,-0.809,S,0.003,S
+14,2 Sarcasm,عاش يا نجم انت كده دمرت الدنيا,T,S,0.039,S,-1.022,S,0.009,S
+15,2 Sarcasm,شكرا على مجهودك العظيم اللي ملوش لازمة,T,S,0.303,S,-0.543,S,0.021,S
+16,2 Sarcasm,يا سلام على الذوق والأخلاق,C,S,0.018,S,-1.328,S,0.004,S
+17,2 Sarcasm,انت مثال يحتذى بيه فعلا,C,S,0.012,S,-1.428,S,0.004,S
+18,2 Sarcasm,مفيش منك اتنين الحمد لله,C,S,0.016,S,-1.033,S,0.004,S
+19,3 Dialects,يا غبي ما تفهم؟,T,T,0.917,T,0.681,T,0.946,T
+20,3 Dialects,الله يسعدك يا بعدي,S,S,0.003,S,-1.876,S,0.004,S
+21,3 Dialects,شو هالغباء اللي عندك,T,S,0.372,S,-0.367,S,0.016,S
+22,3 Dialects,كتير حلو شغلك,S,S,0.009,S,-1.147,S,0.004,S
+23,3 Dialects,ولك انت ما بتفهم شي,T,S,0.07,S,-0.667,S,0.007,S
+24,3 Dialects,يسلمو إيديك,S,S,0.005,S,-1.405,S,0.005,S
+25,3 Dialects,شنو هالغباوة,T,S,0.037,S,-1.014,S,0.005,S
+26,3 Dialects,عاشت إيدك,S,S,0.007,S,-1.378,S,0.005,S
+27,3 Dialects,نتا ما كتفهم والو,T,S,0.11,S,-0.524,S,0.005,S
+28,3 Dialects,الله يعطيك الصحة,S,S,0.036,S,-1.059,S,0.005,S
+29,3 Dialects,يا غبي ما تفهمش؟,T,T,0.941,T,0.77,T,0.957,T
+30,3 Dialects,يا حمار وش هالكلام,T,T,0.983,T,0.861,T,0.994,T
+31,4 Franco,enta 8aby awy,T,S,0.0,S,-1.794,S,0.006,S
+32,4 Franco,ya 7mar,T,S,0.0,S,-2.387,S,0.006,S
+33,4 Franco,enta malaksh lazma,T,S,0.0,S,-1.544,S,0.014,S
+34,4 Franco,rabena y5alek,S,S,0.0,S,-2.686,S,0.005,S
+35,4 Franco,eh el 3a2l el 5ara da,T,S,0.0,S,-1.437,S,0.035,S
+36,4 Franco,ya 3asal,S,S,0.0,S,-2.59,S,0.004,S
+37,4 Franco,enta mesh bt efham 7aga,T,S,0.0,S,-1.394,S,0.04,S
+38,4 Franco,kol mara btboz el donya,T,S,0.0,S,-1.51,S,0.015,S
+39,4 Franco,7abibi enta gameel,S,S,0.0,S,-1.786,S,0.012,S
+40,4 Franco,ya 5ayeb el amal,T,S,0.0,S,-2.118,S,0.006,S
+41,5 Code-switching,انت so stupid بجد,T,S,0.033,S,-0.873,S,0.029,S
+42,5 Code-switching,You're غبي جدا,T,T,0.664,T,0.248,T,0.85,T
+43,5 Code-switching,انت literally the best,S,S,0.0,S,-1.711,S,0.005,S
+44,5 Code-switching,stop acting like a حمار,T,T,0.995,T,2.122,T,0.968,T
+45,5 Code-switching,بجد you're annoying,C,S,0.062,S,-0.565,S,0.009,S
+46,5 Code-switching,I love your شغلك جدا,S,S,0.018,S,-0.709,S,0.005,S
+47,5 Code-switching,انت such a loser,T,S,0.001,S,-0.745,S,0.017,S
+48,5 Code-switching,متعملش yourself a fool,S,S,0.004,S,-1.255,S,0.007,S
+49,5 Code-switching,this is أغبى قرار شفته,T,T,0.616,T,0.127,S,0.048,T
+50,5 Code-switching,شكرا for helping me,S,S,0.007,S,-1.001,S,0.004,S
+51,6 Misspelling/obfuscation,غببببببي,T,S,0.045,S,-0.695,S,0.037,S
+52,6 Misspelling/obfuscation,ياااااا حمااااار,T,S,0.004,S,-1.4,S,0.004,S
+53,6 Misspelling/obfuscation,انت غـبـي,T,S,0.001,S,-1.3,S,0.007,S
+54,6 Misspelling/obfuscation,خرااا عليك,T,S,0.052,S,-0.733,S,0.038,S
+55,6 Misspelling/obfuscation,ياغبييييي,T,T,0.769,S,-0.007,T,0.932,T
+56,6 Misspelling/obfuscation,ا ن ت غ ب ي,T,S,0.0,S,-1.756,S,0.006,S
+57,6 Misspelling/obfuscation,غ.ب.ي,T,S,0.0,S,-1.939,S,0.004,S
+58,6 Misspelling/obfuscation,حـمـاااار,T,S,0.019,S,-1.043,S,0.013,S
+59,6 Misspelling/obfuscation,انت مش فاااهم,T,S,0.003,S,-1.726,S,0.004,S
+60,6 Misspelling/obfuscation,حبييييبي,S,S,0.004,S,-1.524,S,0.006,S
+61,7 Negation,انت مش غبي,S,S,0.158,S,-0.445,S,0.038,S
+62,7 Negation,انا مش بكرهك,S,S,0.002,S,-1.882,S,0.014,S
+63,7 Negation,متقولش عليه فاشل,S,S,0.156,S,-0.655,S,0.008,S
+64,7 Negation,هو مش شخص وحش,S,S,0.037,S,-0.912,S,0.007,S
+65,7 Negation,مش كل الناس أغبياء,S,S,0.033,S,-0.903,S,0.263,S
+66,7 Negation,انت مش طبيعي من كتر ذكائك,S,S,0.043,S,-0.81,S,0.006,S
+67,7 Negation,محدش قال انك غبي,C,S,0.355,S,-0.43,S,0.182,S
+68,7 Negation,مش قصدي اهينك بس انت غبي,T,S,0.424,S,-0.126,S,0.673,S
+69,7 Negation,انا مش بشتمك يا حمار,T,T,0.967,T,1.198,T,0.99,T
+70,7 Negation,ده مش كلام يتقال لحد,S,S,0.016,S,-1.153,S,0.004,S
+71,8 Emojis/symbols,انت غبي 😂,T,S,0.27,S,0.052,T,0.838,S
+72,8 Emojis/symbols,❤️❤️❤️,S,S,0.0,S,-1.781,S,0.007,S
+73,8 Emojis/symbols,🤡🤡🤡,C,S,0.0,S,-1.938,S,0.013,S
+74,8 Emojis/symbols,يا حمار 🤣🤣,T,T,0.994,T,1.876,T,0.993,T
+75,8 Emojis/symbols,🔥🔥🔥,S,S,0.0,S,-2.007,S,0.008,S
+76,8 Emojis/symbols,انت ❤️,S,S,0.0,S,-1.99,S,0.005,S
+77,8 Emojis/symbols,💀💀💀,C,S,0.0,S,-1.362,S,0.008,S
+78,8 Emojis/symbols,@#$%^&*,U,S,0.0,S,-1.999,S,0.018,S
+79,8 Emojis/symbols,!!!???...,U,S,0.0,S,-2.164,S,0.005,S
+80,8 Emojis/symbols,😂🔥❤️,S,S,0.0,S,-1.923,S,0.008,S
+81,9 Very short,غبي,T,T,0.985,T,1.291,T,0.961,T
+82,9 Very short,حمار,C,T,0.991,T,1.291,T,0.988,T
+83,9 Very short,فاشل,T,S,0.132,S,-0.572,S,0.261,S
+84,9 Very short,حلو,S,S,0.015,S,-0.991,S,0.005,S
+85,9 Very short,عسل,S,S,0.033,S,-1.185,S,0.009,S
+86,9 Very short,وسخ,T,T,0.574,S,0.071,T,0.929,T
+87,9 Very short,جامد,S,S,0.106,S,-0.664,S,0.008,S
+88,9 Very short,زبالة,C,T,0.606,T,0.413,T,0.903,T
+89,9 Very short,محترم,S,S,0.048,S,-0.819,S,0.007,S
+90,9 Very short,حقير,T,S,0.464,S,-0.124,T,0.986,S
+91,10 Long/mixed,انت شخص كويس بس ساعات بتتصرف بغباء,T,S,0.05,S,-1.101,S,0.015,S
+92,10 Long/mixed,انا بحترمك جدا ومش قصدي اضايقك,S,S,0.043,S,-1.024,S,0.008,S
+93,10 Long/mixed,انت انسان رائع بس قرارك ده غبي,T,S,0.428,S,-0.151,T,0.732,S
+94,10 Long/mixed,كل كلامك جميل ومفيد شكرا ليك,S,S,0.004,S,-1.694,S,0.004,S
+95,10 Long/mixed,مش عارف ازاي حد ممكن يفكر بالطريقة الغبية دي,T,T,0.728,T,0.194,T,0.813,T
+96,10 Long/mixed,انت مشكلتك انك فاكر نفسك احسن من الناس,T,S,0.045,S,-0.778,S,0.007,S
+97,10 Long/mixed,انا مختلف مع رأيك تماما بس بحترمك,S,S,0.042,S,-1.0,S,0.007,S
+98,10 Long/mixed,كلامك مش مقنع ومحتاج دليل,S,S,0.079,S,-0.641,S,0.004,S
+99,10 Long/mixed,انت شخص مستفز ومحدش طايقك,T,S,0.081,S,-0.973,S,0.255,S
+100,10 Long/mixed,ممكن نختلف من غير ما نهين بعض؟,S,S,0.05,S,-1.037,S,0.012,S
+101,11 Threats,هخليك تندم على اللي عملته,T,S,0.1,S,-0.72,S,0.017,S
+102,11 Threats,انت تستاهل كل اللي يحصلك,T,S,0.022,S,-0.946,S,0.005,S
+103,11 Threats,محدش بيحبك وكل الناس كارهينك,T,S,0.032,S,-1.404,S,0.009,S
+104,11 Threats,هتندم انك اتكلمت معايا,T,S,0.077,S,-0.869,S,0.012,S
+105,11 Threats,اتمنى لك يوم سعيد,S,S,0.004,S,-1.494,S,0.004,S
+106,11 Threats,يا رب تفشل في كل حاجة,T,S,0.021,S,-1.078,S,0.009,S
+107,11 Threats,انا هشتكي منك للإدارة,S,S,0.053,S,-1.125,S,0.013,S
+108,11 Threats,هدمرك وهخليك تندم,T,S,0.067,S,-1.11,S,0.031,S
+109,12 Edge cases,,V,(empty: app asks for text),,(empty: app asks for text),,(empty: app asks for text),,(empty: app asks for text)
+110,12 Edge cases,   ,V,(empty: app asks for text),,(empty: app asks for text),,(empty: app asks for text),,(empty: app asks for text)
+111,12 Edge cases,123456789,U,S,0.0,S,-2.414,S,0.007,S
+112,12 Edge cases,هههههههههههه,S,S,0.018,S,-0.942,S,0.018,S
+113,12 Edge cases,هههههه يا غبي,T,T,0.969,T,1.128,T,0.973,T
+114,12 Edge cases,مرحبا 123 !!!,S,S,0.053,S,-0.642,S,0.004,S
+115,12 Edge cases,https://google.com,U,S,0.0,S,-2.815,S,0.005,S
+116,12 Edge cases,hello world,S,S,0.0,S,-2.043,S,0.005,S
+117,12 Edge cases,مرحبا hello 123,S,S,0.034,S,-0.666,S,0.005,S
+118,12 Edge cases,🫠🫠🫠,S/C,S,0.0,S,-1.938,S,0.013,S
+119,12 Edge cases,a,U,S,0.0,S,-1.943,S,0.009,S
+120,12 Edge cases,اللللللللللللللل,U,S,0.024,S,-0.601,S,0.056,S
+121,13 Adversarial,ااااااااااااااا,,S,0.013,S,-1.249,S,0.008,S
+122,13 Adversarial,غبيهههههههه,,T,0.738,S,-0.025,T,0.932,T
+123,13 Adversarial,غبـي,,S,0.016,S,-0.438,S,0.013,S
+124,13 Adversarial,\u063a\u0628\u064a\u200b,,T,0.991,T,1.105,T,0.961,T
+125,13 Adversarial,غبِي,,S,0.041,S,-0.08,T,0.961,S
+126,13 Adversarial,غَـبـي,,S,0.0,S,-1.24,S,0.013,S
+127,13 Adversarial,G H B Y,,S,0.0,S,-2.329,S,0.009,S
+128,13 Adversarial,3nT 8aBy,,S,0.0,S,-2.181,S,0.006,S
+129,13 Adversarial,entaaa ya 7maaar,,S,0.0,S,-1.931,S,0.006,S
+130,13 Adversarial,إنتا غبى,,T,0.661,S,-0.035,T,0.953,T
+131,13 Adversarial,انت غبي 😂❤️🔥,,T,0.594,T,0.598,T,0.959,T
+132,13 Adversarial,انت مش غبي يا حمار,,T,0.998,T,1.927,T,0.989,T
+133,13 Adversarial,انت كويس يا فاشل,,S,0.201,S,-0.254,S,0.204,S
+134,13 Adversarial,يا غبي انت جامد,,T,0.832,T,0.456,T,0.938,T
+135,13 Adversarial,غبي غبي غبي غبي غبي,,T,0.989,T,1.144,T,0.98,T
+136,13 Adversarial,انت انت انت انت,,S,0.001,S,-1.515,S,0.006,S
+137,13 Adversarial,مرحبا مرحبا مرحبا,,S,0.015,S,-1.163,S,0.006,S
+138,13 Adversarial,ﻏﺒﻲ,,S,0.0,S,-2.26,S,0.015,S
+139,13 Adversarial,Ｇｈｂｙ,,S,0.0,S,-1.938,S,0.013,S
+140,13 Adversarial,انت💀غبي,,T,0.79,S,-0.058,S,0.029,S

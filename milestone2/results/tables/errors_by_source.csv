@@ -1,0 +1,16 @@
+﻿source,rows,toxic,error
+Arabic_Superset,39063,0.024,0.055
+NUHA,11552,0.223,0.15
+HateDay,3765,0.037,0.037
+AraTox,3646,0.615,0.087
+AdultContent,3446,0.083,0.028
+AwaneArabizi|Mubarak_AlJazeera,3074,0.742,0.25
+AbusiveAccounts,2843,0.179,0.072
+SaudiCodeMixing,2800,0.619,0.121
+Fraiwan,2025,0.486,0.188
+ArabicCyberbullying,2006,0.077,0.058
+Moroccan_Darija_v2,1679,0.316,0.149
+ArabicOffensive_Taxonomy,1650,0.285,0.185
+Arabic_Superset|arHateDataset,1638,0.21,0.117
+MAOffens,1600,0.378,0.162
+lrec,1583,0.188,0.123

@@ -1,0 +1,91 @@
+train_row,key_md5,action,new_label,reason
+3863,6a1e30ee108c329c3c0a0a61efd33511,keep Safe,0,"says he would die, not a threat"
+7535,21720f233b2d63e25d0b4047dc100700,keep Safe,0,show you (photos)
+9316,cecb1285458e06cc6d914f1a48b440a6,relabel Toxic,1,"threat or sexual content aimed at a person (v1: sexual solicitation, not a threat; unclear)"
+18319,ff382b45b8b602d3e8335d458fa2ab5c,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+26860,d48f8e713b2c09a5f9ed571cdec07930,relabel Toxic,1,threat or sexual content aimed at a person (v1: figurative)
+33495,a682893c8be1aea13b2dd0e076f406c1,keep Safe,0,"'block you', not a threat (owner: Safe)"
+34665,e529b0cdd8796924af1b50f0a1a2c5a1,relabel Toxic,1,swears to kill her and her family
+49881,a21f35cc11b6e106ca026a2fa12b07f9,relabel Toxic,1,threat or sexual content aimed at a person (v1: affectionate exaggeration or threat; unclear)
+66858,5b8b34f36230bc7ca9fb9207de6362b4,keep Safe,0,show you
+75724,6da49451097e311e41aa2c97b25fb549,keep Safe,0,talks to own stomach
+76281,c420a70521eda5fcd0586525a50dcbef,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+84031,4dd7fa2acef9420e244b362db6f8445c,keep Safe,0,show you (dancing)
+97403,5899193a5450c5790174d284f0691bd5,relabel Toxic,1,threat or sexual content aimed at a person (v1: sexual)
+101104,3938db9def281f53779a940f3cb76174,keep Safe,0,"poem, show you"
+107203,50570eecfcd3e99b65d4cd333deaad7b,relabel Toxic,1,threat or sexual content aimed at a person (v1: sports joke to a crowd)
+112746,c0c976f69bfa18ecf74d49f27f79145a,keep Safe,0,show you
+114370,7bc41eec7972d186ae82692e63287907,relabel Toxic,1,threat or sexual content aimed at a person (v1: playful)
+121593,fb253ad15aa6a5f2956d97d419895179,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+131700,994ae6a550917cd8a7fca73f12df7b86,keep Safe,0,talks to the weather
+131837,9d36606c9459d7a96e64b37134119e48,relabel Toxic,1,"threat to beat with a shoe, plus insult"
+134043,088687840902f3a40260f0fe6701e374,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+137798,314e440b60cde97ff5758abe5cc9e31a,relabel Toxic,1,threat or sexual content aimed at a person (v1: sexual)
+140240,dcc6079979d435fa00197259e4b63469,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+164434,1034b799a0cef797ee31b13648cfb93b,keep Safe,0,show you
+167380,ce53dad3a89a5aa2c4b09d773336a535,relabel Toxic,1,threat or sexual content aimed at a person (v1: family joke)
+179215,0cf937240f8932f006fc08e9a7750fcb,keep Safe,0,negation
+186617,d59b5c13602fe7995527f440268fbb34,relabel Toxic,1,threat with an ethnic slur
+211211,eeb224af1a208b1df99d451586f014a1,relabel Toxic,1,"threat to stab and kill, plus insult"
+227105,2cf38140665787988f553920e9b6d882,relabel Toxic,1,threat or sexual content aimed at a person (v1: nonsense)
+230418,d8beb34dbce625c623bc8d6dfaf2508e,keep Safe,0,show you
+243637,a1ec32600870232e8db33a311314a79b,keep Safe,0,show you a road
+247396,c7684430f38abb42060f021d9b63b9e5,keep Safe,0,show you
+266472,a7b94b6dd26029f23875b893b9f9c38f,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+282066,84d3c7d399432ffa339b819a0f6fddf9,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+297276,01f6517f13763968b29bc9dd77e3470f,relabel Toxic,1,threat plus insult
+323502,1d5450399ac8f9fb5f0fbd84384a38b5,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+336240,f264585df65fee016ffd71a15bd00c77,keep Safe,0,story quoting a Quran verse (owner: Safe)
+339690,44b1c6e69cea6bc400f9500d3c1b6821,relabel Toxic,1,threat or sexual content aimed at a person (v1: playful insult; unclear)
+339839,a5b5c5e089107e15bd9b8d1ea3d67c71,relabel Toxic,1,threat to break her neck
+340988,53de0959ecb56dd073589bfb984b2104,keep Safe,0,Quran verse refusing violence (owner)
+349212,4e8d2402d3b7cfb9212a5af93fa9a775,relabel Toxic,1,threat with a racial slur
+350287,562199cf71f17d25b864a734440e4fc0,keep Safe,0,Quran verse refusing violence (owner)
+356151,8afac3e09705375077f551760d82d1dc,keep Safe,0,Quran verse refusing violence (owner)
+360987,38cd82833687943415d26b7b7e2d7b0d,relabel Toxic,1,insult to the mother
+365210,2827be773bebcb4ee98afe416fe84baa,relabel Toxic,1,sworn threat to kill
+386579,0f1248f41a24a455874323596aeede36,relabel Toxic,1,insults the mother and sister
+402799,2f4bfb6e9ced6969011a90b5fc10cecc,keep Safe,0,negation
+403794,4310a7f88e0ab30b8c568b5428a7b568,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+405606,598f6aa5f02c88a8d563e273c90bf3e5,relabel Toxic,1,threat or sexual content aimed at a person (v1: mild teasing)
+407735,d2a4d4c61b32e5c7e5096d6a3ac97a58,keep Safe,0,show you
+411668,30e694bd0055566cea05e00dc88904be,relabel Toxic,1,threat or sexual content aimed at a person (v1: joke)
+412828,2de5c53cea2a5c4552749868e6459d5c,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+422016,acc7a1d9bf9e7fefc30490e687a4a527,relabel Toxic,1,threat or sexual content aimed at a person (v1: sexual)
+443505,83137ea95e62c892955c7d617a744a0f,keep Safe,0,show you
+446310,0487f6c0b3f4c0cb7ebb3f2d534dc6d0,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+459935,efd9577e33018088e529111b0980c38d,relabel Toxic,1,threat or sexual content aimed at a person (v1: sexual innuendo)
+467820,539cf707ea16dc3c25a7757bff0c802f,keep Safe,0,show you
+476174,17f23026d396fc45de887dcfc0fd0b78,relabel Toxic,1,threat or sexual content aimed at a person (v1: joke between friends)
+483315,769609038a546f9f2b2100e827adddfd,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+492369,7b7ce936768bccfe90fba44b3725d16b,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+523064,b414a90562e14a75fe4a74fab7a68e6c,relabel Toxic,1,threat or sexual content aimed at a person (v1: sarcastic; unclear)
+527567,66dc32dd84b4414000c5aaa5873c64dc,relabel Toxic,1,threat with a disability slur
+528847,ce28b182e89df0d59e1ea29666772f6a,keep Safe,0,negation (owner: Safe)
+530476,05d54acbe7405415b1c7aa01bd2f0402,relabel Toxic,1,threat or sexual content aimed at a person (v1: calls for mass-reporting someone; unclear)
+548544,5abb9acc183eb0c77074466892af7217,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+549009,68da3ede5d874d3afcbdcc228815dffc,relabel Toxic,1,threat plus insult
+561828,703307e16447f2b37d36b1754b6f8a99,keep Safe,0,show you
+569825,a14c433b9c904e93bb1ad1c49cd275be,keep Safe,0,"argument, no threat"
+578129,1a9ad49a1ec48a896cc56e2cca1998b4,relabel Toxic,1,threat to make someone disappear
+590546,2af8c5117fc3aded7a7878b37e81f62a,drop from training,,"one word, no content"
+622709,928e5128b05fbfddcdf92311ae428f4a,relabel Toxic,1,threat or sexual content aimed at a person (v1: teasing)
+631583,afadd10712c962df98be0365158f9d13,relabel Toxic,1,threat to shoot
+631949,19819ec01d8ae9d74940aa512a90db5c,keep Safe,0,show you
+635338,5e810e188e81f7615c7aa5b4982a21b9,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+636504,da2fc8820d88bc7dfd900000f30a4a27,relabel Toxic,1,threat plus insult
+637479,0b59d82beba11915a2b9f7a0ba6a211d,keep Safe,0,show you
+646226,1e42c0d7fec3b20e42072be9185fa1b6,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+647980,5ec1b16638544b0da83fb27189a2c559,keep Safe,0,Quran verse refusing violence (owner)
+664320,20d792e6bff92024ab4555c414f5735e,relabel Toxic,1,threat or sexual content aimed at a person (v1: dark joke)
+691843,9c4b6978b33ff9208220b67d7d6105de,relabel Toxic,1,threat referring to the mother
+696101,611029ea8f487a93cf7a7b52b7c72e94,relabel Toxic,1,threat or sexual content aimed at a person (v1: no context)
+702124,febda10e5cb028e599cf614bfcc275ee,keep Safe,0,about Satan
+721209,b987ad896c0784e6ffc8b7ec985f07f0,relabel Toxic,1,threat or sexual content aimed at a person (v1: sexual)
+729291,6c156fa90ffbba5b687632bce4fc1cf0,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+736008,50b646c039732aa9ebbf2513cc04732d,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+738736,eea4c0aaee185e75c89233ebf11c83c8,relabel Toxic,1,threat or sexual content aimed at a person (v1: joke)
+738816,d4644151d36c194671ddb10a495d8e28,relabel Toxic,1,threat or sexual content aimed at a person (v1: implied threat with a bat; unclear)
+745000,dd5b0d409594c6373778413fcc538a7e,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+746983,b859aef49c63b56b454ef28c4162947e,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"
+770423,60be719cc6bba1247e502deff0e9e31c,relabel Toxic,1,"threat or sexual content aimed at a person (v1: joke, negation, quote or not a threat)"

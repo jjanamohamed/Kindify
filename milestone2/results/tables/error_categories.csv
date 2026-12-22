@@ -1,0 +1,10 @@
+﻿category,False alarm,Missed Toxic,Total
+Total,15,15,30
+annotation error,6,7,13
+ambiguous language,3,1,4
+sarcasm,2,2,4
+dialect,2,0,2
+missing context,0,2,2
+domain terms,1,1,2
+negation,1,1,2
+unseen vocabulary,0,1,1

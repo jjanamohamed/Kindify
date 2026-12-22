@@ -1,0 +1,64 @@
+{
+  "suite": "synthetic manually authored held-out Arabic toxicity challenge",
+  "n_total": 200,
+  "n_binary_clear": 180,
+  "n_context_excluded": 20,
+  "translation_failures": [],
+  "models": {
+    "LR": {
+      "threshold": 0.5689772766811988,
+      "score_type": "probability",
+      "evaluated_n": 180,
+      "accuracy": 0.5888888888888889,
+      "precision_toxic": 0.8484848484848485,
+      "recall_toxic": 0.28865979381443296,
+      "f1_toxic": 0.4307692307692308,
+      "macro_f1": 0.554515050167224,
+      "false_positives": 5,
+      "false_negatives": 69,
+      "confusion_tn_fp_fn_tp": [
+        78,
+        5,
+        69,
+        28
+      ]
+    },
+    "SVM": {
+      "threshold": -0.2179666420108583,
+      "score_type": "margin",
+      "evaluated_n": 180,
+      "accuracy": 0.6277777777777778,
+      "precision_toxic": 0.8125,
+      "recall_toxic": 0.4020618556701031,
+      "f1_toxic": 0.5379310344827586,
+      "macro_f1": 0.6131515637530072,
+      "false_positives": 9,
+      "false_negatives": 58,
+      "confusion_tn_fp_fn_tp": [
+        74,
+        9,
+        58,
+        39
+      ]
+    },
+    "MARBERTv2": {
+      "threshold": 0.3100263237953182,
+      "score_type": "probability",
+      "evaluated_n": 180,
+      "accuracy": 0.65,
+      "precision_toxic": 0.8541666666666666,
+      "recall_toxic": 0.422680412371134,
+      "f1_toxic": 0.5655172413793104,
+      "macro_f1": 0.6362469927826784,
+      "false_positives": 7,
+      "false_negatives": 56,
+      "confusion_tn_fp_fn_tp": [
+        76,
+        7,
+        56,
+        41
+      ]
+    }
+  },
+  "unscored_rows": 0
+}

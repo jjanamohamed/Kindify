@@ -1,0 +1,28 @@
+{
+ "LR | AraVec": {
+  "C": 0.0033333333333333335,
+  "class_weight": null
+ },
+ "LR | MARBERTv2": {
+  "C": 0.01,
+  "class_weight": null
+ },
+ "LR | TF-IDF + MARBERTv2": {
+  "C": 1.0,
+  "class_weight": null,
+  "alpha": 1.0
+ },
+ "SVM | AraVec": {
+  "C": 0.0001,
+  "class_weight": null
+ },
+ "SVM | MARBERTv2": {
+  "C": 0.001,
+  "class_weight": null
+ },
+ "SVM | TF-IDF + MARBERTv2": {
+  "C": 0.09999999999999999,
+  "class_weight": null,
+  "alpha": 1.0
+ }
+}

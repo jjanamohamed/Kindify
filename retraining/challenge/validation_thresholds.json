@@ -1,0 +1,20 @@
+{
+  "source": "Current pinned HAYAA validation parquet; 400 hash-selected rows, 200 per class; seed 2026; 200 rows threshold-selection split and 200 rows untouched validation-check split.",
+  "selection_objective": "maximize macro F1 over a 201-point score-quantile grid on the selection half only",
+  "dataset_revision": "0750d0d24c0b6a3fe9542a41e0ade38b3fb4d370",
+  "thresholds": {
+    "LR": 0.5689772766811988,
+    "SVM": -0.2179666420108583,
+    "MARBERTv2": 0.3100263237953182
+  },
+  "decisions": {
+    "LR": "Kept saved threshold: the candidate threshold reduced macro F1 on the untouched validation-check half.",
+    "SVM": "Applied candidate threshold: macro F1 improved on the untouched validation-check half.",
+    "MARBERTv2": "Applied candidate threshold: macro F1 improved on the untouched validation-check half."
+  },
+  "limitations": [
+    "The current pinned HAYAA revision is not the historical clean_v1 artifact used for the original reported results.",
+    "This is a small validation-only threshold study; results require confirmation on the historical clean validation split before treating thresholds as final research parameters.",
+    "The challenge suite was not used for threshold selection."
+  ]
+}

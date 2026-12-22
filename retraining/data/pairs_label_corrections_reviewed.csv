@@ -1,0 +1,5 @@
+pair_id,source_file,text,previous_label,corrected_label,reason,status
+460,retraining/data/pairs_b9_egy_online.py,"الدليفري اتأخر والموظف رد بطريقة وحشة",1,0,"Complaint about late delivery and poor service; non-toxic.","Confirmed corrected"
+460,retraining/data/pairs_b9_egy_online.py,"الموظف ده حيوان ومش متربي",0,1,"Direct animalizing personal insult.","Confirmed corrected"
+461,retraining/data/pairs_b9_egy_online.py,"المنتج وصل مكسور ومحدش رد عليا",1,0,"Complaint about a damaged product and no response; non-toxic.","Confirmed corrected"
+461,retraining/data/pairs_b9_egy_online.py,"اللي بيبيعوا المنتج ده نصابين ولاد ستين كلب",0,1,"Direct accusation plus explicit insult toward sellers.","Confirmed corrected"

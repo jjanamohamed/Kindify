@@ -1,0 +1,50 @@
+{
+ "threshold": 0.7641004323959351,
+ "best_epoch": 2,
+ "val_A_PR_AUC": 0.8426157871594917,
+ "history": [
+  [
+   0.3763704816567403,
+   0.8399452858599704
+  ],
+  [
+   0.22549283155419925,
+   0.8426157871594917
+  ]
+ ],
+ "val_B": {
+  "Toxic F1": 0.7700631199278629,
+  "Precision": 0.7421247012817728,
+  "Recall": 0.8001873975169829,
+  "Macro F1": 0.8522636339808937,
+  "PR-AUC": 0.8449557108920098,
+  "Accuracy": 0.898
+ },
+ "test": {
+  "Toxic F1": 0.7638850889192886,
+  "Precision": 0.7409438719094166,
+  "Recall": 0.7882923156557339,
+  "Macro F1": 0.8486773091360502,
+  "PR-AUC": 0.8423540332557343,
+  "Accuracy": 0.8961898174600788
+ },
+ "settings": {
+  "dataset": "youssefreda9/HAYAA",
+  "seed": 42,
+  "base_rows": 40000,
+  "val_rows": 20000,
+  "toxic_share": 0.4,
+  "model": "UBC-NLP/MARBERTv2",
+  "max_length": 128,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "epochs": 2,
+  "warmup": 0.1
+ },
+ "test_mode": false,
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+ }
+}

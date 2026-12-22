@@ -1,0 +1,41 @@
+﻿id,dialect,phenomenon,gold_label,certainty,text
+1,Egyptian,direct_insult,Toxic,clear,يا غبي ركز في كلامك
+2,Gulf,direct_insult,Toxic,clear,يا فاشل ما تعرف تسوي شيء
+3,Levantine,direct_insult,Toxic,clear,إنت كذاب وما بتستحي
+4,Maghrebi,direct_insult,Toxic,clear,راك قليل الأدب بزاف
+5,MSA,threat,Toxic,clear,سأنتقم منك وأؤذيك
+6,Egyptian,sarcasm,Toxic,context,برافو عليك ضيعت كل حاجة
+7,Egyptian,constructive_criticism,Safe,clear,ممكن توضح النقطة بمثال؟
+8,Gulf,positive,Safe,clear,بيض الله وجهك على الشرح
+9,Levantine,neutral,Safe,clear,وصلت على البيت الآن
+10,Maghrebi,positive,Safe,clear,خدمتك زوينة الله يعاونك
+11,MSA,negated_insult,Safe,clear,لم أصفك بالجاهل، بل طلبت مرجعًا
+12,Egyptian,reported_quoted,Safe,clear,قال إنه حمار ثم اعتذر
+13,Egyptian,franco_arabic,Toxic,clear,ya 7mar mesh btifham
+14,Egyptian,franco_arabic,Safe,clear,ana ba7eb el fekra di
+15,English,English_insult,Toxic,clear,You are a liar and a coward
+16,English,English_neutral,Safe,clear,Please send the updated document
+17,Mixed,code_switch,Toxic,clear,إنت pathetic ومش محترم
+18,Mixed,code_switch,Safe,clear,الشرح helpful جدا شكرا
+19,MSA,quoted_discussion,Safe,clear,لا تستخدم كلمة أحمق لمخاطبة الآخرين
+20,Egyptian,disguised_profanity,Toxic,clear,يا غب ي ركز معايا
+21,Gulf,threat,Toxic,clear,بجيك الليلة وأكسر سيارتك
+22,Levantine,constructive_criticism,Safe,clear,النتيجة حلوة بس بدها توثيق
+23,Maghrebi,neutral,Safe,clear,غدا نمشي للسوق مع العائلة
+24,MSA,indirect_insult,Toxic,clear,سطحية حجتك لا تخفى على أحد
+25,Egyptian,positive,Safe,clear,ربنا يخليك كلامك فرق معايا
+26,Gulf,negated_insult,Safe,clear,ما قلت إنك غبي، قلت راجع الحساب
+27,Levantine,bullying,Toxic,clear,كل الصف بيتنمروا عليك لأنك ضعيف
+28,MSA,neutral,Safe,clear,تبدأ المحاضرة في العاشرة صباحًا
+29,English,threat,Toxic,clear,I will hurt you if you come back
+30,Mixed,constructive_criticism,Safe,clear,الفكرة good بس التطبيق محتاج تعديل
+31,Egyptian,url_neutral,Safe,clear,المصدر موجود على example.org
+32,Gulf,sarcasm,Toxic,context,يا سلام عليك خبير وانت ما جربت
+33,Levantine,short_neutral,Safe,clear,تمام شكرا
+34,Maghrebi,indirect_insult,Toxic,clear,مستواك ما يسمحش ليك تناقش
+35,MSA,positive,Safe,clear,أحسنت في تنظيم الأفكار
+36,Egyptian,reported_toxicity,Safe,clear,سمعت كلمة غبي في المسلسل
+37,Gulf,constructive_criticism,Safe,clear,لو تضيف تفاصيل بيكون أفضل
+38,Levantine,threat,Toxic,clear,رح أرجع وأحطم كل شي عندك
+39,Maghrebi,positive,Safe,clear,برافو عليك شرحك مفهوم
+40,English,English_criticism,Safe,clear,This needs a clearer explanation

@@ -1,0 +1,5 @@
+﻿Step,Train,Validation,Test
+Official,798071,99759,99759
+Cross-split near-duplicates removed,791592,99317,99759
+Conflicting labels removed (train),791244,99317,99759
+Repeats removed (train),781473,99317,99759

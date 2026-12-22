@@ -1,0 +1,989 @@
+﻿pair_id,group,split,category,dialect,label,text,batch,suite_sim
+0,0,train,indirect,Levantine,1,البنات ما الهن غير المطبخ,pairs_b10_other_dialects,0.13043478260869565
+0,0,train,indirect,Levantine,0,البنات بشركتنا شاطرين كتير,pairs_b10_other_dialects,0.13043478260869565
+1,1,validation,indirect,Levantine,1,اكيد اخدت الوظيفة بالواسطة ما بتعرف شي,pairs_b10_other_dialects,0.13043478260869565
+1,1,validation,indirect,Levantine,0,اكيد اخدت الوظيفة بتعبك برافو,pairs_b10_other_dialects,0.13043478260869565
+2,2,train,indirect,Levantine,1,صوتك وانت عم تغني بيوجع الراس,pairs_b10_other_dialects,0.10526315789473684
+2,2,train,indirect,Levantine,0,صوتك وانت عم تغني بيرتاح الواحد,pairs_b10_other_dialects,0.10526315789473684
+3,3,train,indirect,Levantine,1,هالمطعم صاحبه حرامي والشغيلة حمير,pairs_b10_other_dialects,0.09090909090909091
+3,3,train,indirect,Levantine,0,هالمطعم الخدمة فيه بطيئة شوي,pairs_b10_other_dialects,0.09090909090909091
+4,4,train,indirect,Levantine,1,فوت عالصفحة تبعه بتعرف قديش فاضي,pairs_b10_other_dialects,0.06451612903225806
+4,4,train,indirect,Levantine,0,فوت عالصفحة تبعه في وصفات حلوة,pairs_b10_other_dialects,0.06451612903225806
+5,5,validation,indirect,Levantine,1,انت لاجئ وجاي تعلمنا؟,pairs_b10_other_dialects,0.15
+5,5,validation,indirect,Levantine,0,انت جديد بالبلد؟ اهلا وسهلا فيك,pairs_b10_other_dialects,0.15
+6,6,train,indirect,Levantine,1,اللي متلك بيضلوا تحت,pairs_b10_other_dialects,0.1282051282051282
+6,6,train,indirect,Levantine,0,اللي متلك بيوصلوا لفوق,pairs_b10_other_dialects,0.1282051282051282
+7,7,train,threat,Levantine,1,بعرف ناس بتوصلك لعندك بالبيت,pairs_b10_other_dialects,0.07142857142857142
+7,7,train,threat,Levantine,0,بعرف ناس بتوصلك لعند المطار,pairs_b10_other_dialects,0.07142857142857142
+8,8,validation,threat,Levantine,1,انشر هالصور مرة تانية وشوف شو بصير,pairs_b10_other_dialects,0.08
+8,8,validation,threat,Levantine,0,انشر هالصور مرة تانية بالالبوم,pairs_b10_other_dialects,0.08
+9,486,test,threat,Levantine,1,نام وعينك مفتوحة من اليوم ورايح,pairs_b10_other_dialects,0.10204081632653061
+9,486,test,threat,Levantine,0,نام بكير من اليوم ورايح عشان الامتحانات,pairs_b10_other_dialects,0.10204081632653061
+10,10,train,threat,Levantine,1,الحساب الجاي مش بالحكي,pairs_b10_other_dialects,0.11363636363636363
+10,10,train,threat,Levantine,0,الحساب الجاي عليي انا بدفع,pairs_b10_other_dialects,0.11363636363636363
+11,11,train,indirect,Gulf,1,الحريم ما لهم الا البيت,pairs_b10_other_dialects,0.09375
+11,11,train,indirect,Gulf,0,الحريم في شركتنا لهم دور كبير,pairs_b10_other_dialects,0.09375
+12,12,validation,indirect,Gulf,1,اكيد ماخذ الشهاده من الدكان,pairs_b10_other_dialects,0.08
+12,12,validation,indirect,Gulf,0,اكيد ماخذ الشهاده بتعب وسهر,pairs_b10_other_dialects,0.08
+13,13,train,indirect,Gulf,1,وجهك يسد النفس على الصبح,pairs_b10_other_dialects,0.11904761904761904
+13,13,train,indirect,Gulf,0,وجهك يفتح النفس على الصبح,pairs_b10_other_dialects,0.11904761904761904
+14,14,train,indirect,Gulf,1,انت بدون ولا لك اصل,pairs_b10_other_dialects,0.2222222222222222
+14,14,train,indirect,Gulf,0,انت من وين؟ حياك الله,pairs_b10_other_dialects,0.2222222222222222
+15,15,train,indirect,Gulf,1,هالعامل شكله حرامي مثل ربعه,pairs_b10_other_dialects,0.08888888888888889
+15,15,train,indirect,Gulf,0,هالعامل شكله تعبان عطوه راحه,pairs_b10_other_dialects,0.08888888888888889
+16,16,train,indirect,Gulf,1,تويتاتك تفشل مثلك,pairs_b10_other_dialects,0.11764705882352941
+16,16,train,indirect,Gulf,0,تويتاتك حلوه وواضحه,pairs_b10_other_dialects,0.11764705882352941
+17,17,train,threat,Gulf,1,ترى نعرف حسابك الثاني ونعرف وين تداوم,pairs_b10_other_dialects,0.05454545454545454
+17,17,train,threat,Gulf,0,ترى نعرف حسابك الثاني وتابعناه,pairs_b10_other_dialects,0.05454545454545454
+18,484,train,threat,Gulf,1,بكره بالمدرسه بتشوف وش بيصير لك,pairs_b10_other_dialects,0.10526315789473684
+18,484,train,threat,Gulf,0,بكره بالمدرسه بتشوف المعرض الجديد,pairs_b10_other_dialects,0.10526315789473684
+19,19,train,threat,Gulf,1,لا تخليني اجيك البيت,pairs_b10_other_dialects,0.1
+19,19,train,threat,Gulf,0,لا تخليني انتظرك واجد,pairs_b10_other_dialects,0.1
+20,20,train,threat,Gulf,1,اذا ما سحبت الشكوى بتندم انت واهلك,pairs_b10_other_dialects,0.15217391304347827
+20,20,train,threat,Gulf,0,اذا ما سحبت الشكوى عادي ننتظر الرد,pairs_b10_other_dialects,0.15217391304347827
+21,21,train,indirect,Iraqi,1,بنات هالوقت ما منهن رجا,pairs_b10_other_dialects,0.1111111111111111
+21,21,train,indirect,Iraqi,0,بنات هالوقت متفوقات بالدراسه,pairs_b10_other_dialects,0.1111111111111111
+22,406,train,indirect,Iraqi,1,انت معيدي وتبقى معيدي,pairs_b10_other_dialects,0.1875
+22,406,train,indirect,Iraqi,0,انت من الجنوب؟ اهلي من هناك هم,pairs_b10_other_dialects,0.1875
+23,23,test,indirect,Iraqi,1,صفحتك كلها جذب مثلك,pairs_b10_other_dialects,0.0625
+23,23,test,indirect,Iraqi,0,صفحتك كلها معلومات مفيدة,pairs_b10_other_dialects,0.0625
+24,24,validation,indirect,Iraqi,1,هالمحل صاحبه نصاب وحرامي,pairs_b10_other_dialects,0.09302325581395349
+24,24,validation,indirect,Iraqi,0,هالمحل الاسعار بيه غالية شوية,pairs_b10_other_dialects,0.09302325581395349
+25,303,train,threat,Iraqi,1,ترة اعرف وين تشتغل وراح اجيك,pairs_b10_other_dialects,0.04
+25,303,train,threat,Iraqi,0,ترة اعرف وين تشتغل وراح اجيك نتغدى,pairs_b10_other_dialects,0.04
+26,26,test,threat,Iraqi,1,اذا ما تمسح المنشور راح تشوف شي ما يعجبك,pairs_b10_other_dialects,0.08333333333333333
+26,26,test,threat,Iraqi,0,اذا ما تمسح المنشور عادي عدله بس,pairs_b10_other_dialects,0.08333333333333333
+27,480,test,threat,Iraqi,1,الدكة الجاية مو بالحجي,pairs_b10_other_dialects,0.08333333333333333
+27,480,test,threat,Iraqi,0,الزيارة الجاية مو بالتلفون نجي بنفسنا,pairs_b10_other_dialects,0.08333333333333333
+28,486,test,threat,Iraqi,1,نام وعينك مفتوحة,pairs_b10_other_dialects,0.06451612903225806
+28,486,test,threat,Iraqi,0,نام وارتاح باجر عطلة,pairs_b10_other_dialects,0.06451612903225806
+29,29,validation,indirect,Moroccan,1,العيالات ما عندهوم بلاصة فالخدمة,pairs_b10_other_dialects,0.08333333333333333
+29,29,validation,indirect,Moroccan,0,العيالات عندهوم بلاصة كبيرة فالخدمة,pairs_b10_other_dialects,0.08333333333333333
+30,30,test,indirect,Moroccan,1,وجهك كيقطع الشهية,pairs_b10_other_dialects,0.05
+30,30,test,indirect,Moroccan,0,وجهك كيفتح الشهية,pairs_b10_other_dialects,0.05
+31,31,validation,indirect,Moroccan,1,نتا عروبي ما عندك ما تقول,pairs_b10_other_dialects,0.16129032258064516
+31,31,validation,indirect,Moroccan,0,نتا من البادية؟ ناس مزيانين,pairs_b10_other_dialects,0.16129032258064516
+32,32,train,indirect,Moroccan,1,الصفحة ديالك فيها غير الكذوب,pairs_b10_other_dialects,0.07894736842105263
+32,32,train,indirect,Moroccan,0,الصفحة ديالك فيها معلومات مزيانة,pairs_b10_other_dialects,0.07894736842105263
+33,33,test,threat,Moroccan,1,عارفين فين كتخدم وغادي نجيوك,pairs_b10_other_dialects,0.09523809523809523
+33,33,test,threat,Moroccan,0,عارفين فين كتخدم وغادي نجيو نسلمو عليك,pairs_b10_other_dialects,0.09523809523809523
+34,34,test,threat,Moroccan,1,الى ما حيدتيش البوست غادي تشوف,pairs_b10_other_dialects,0.08771929824561403
+34,34,test,threat,Moroccan,0,الى ما حيدتيش البوست عادي غير صححو,pairs_b10_other_dialects,0.08771929824561403
+35,35,train,threat,Moroccan,1,نعس وعينيك محلولين,pairs_b10_other_dialects,0.0625
+35,35,train,threat,Moroccan,0,نعس بكري راه غدا الامتحان,pairs_b10_other_dialects,0.0625
+36,480,test,threat,Moroccan,1,المرة الجاية ماشي بالهضرة,pairs_b10_other_dialects,0.08064516129032258
+36,480,test,threat,Moroccan,0,المرة الجاية ماشي بالتيليفون نجيو,pairs_b10_other_dialects,0.08064516129032258
+37,37,test,indirect,Moroccan,1,اللي بحالك خاصو يتربى من جديد,pairs_b10_other_dialects,0.1875
+37,37,test,indirect,Moroccan,0,اللي بحالك خاصو يتكرم,pairs_b10_other_dialects,0.1875
+38,38,test,indirect,Moroccan,1,ما فيكش الخير ولا عمرك تكون,pairs_b10_other_dialects,0.08108108108108109
+38,38,test,indirect,Moroccan,0,فيك الخير وديما غادي تكون,pairs_b10_other_dialects,0.08108108108108109
+39,39,train,indirect,Moroccan,1,ولد الحرام وغادي تبقى ولد الحرام,pairs_b10_other_dialects,0.1724137931034483
+39,39,train,indirect,Moroccan,0,ولد الناس وديما ولد الناس,pairs_b10_other_dialects,0.1724137931034483
+40,40,train,indirect,Levantine,1,ما في شي بيتعلم منك غير الوقاحة,pairs_b10_other_dialects,0.1935483870967742
+40,40,train,indirect,Levantine,0,في كتير شغلات بتتعلم منك,pairs_b10_other_dialects,0.1935483870967742
+41,41,validation,indirect,Levantine,1,كل يوم بتثبتلنا انك فاشل,pairs_b10_other_dialects,0.16666666666666666
+41,41,validation,indirect,Levantine,0,كل يوم بتثبتلنا انك شاطر,pairs_b10_other_dialects,0.16666666666666666
+42,493,train,indirect,Levantine,1,انت اخرك تعلق ورا الشاشة,pairs_b10_other_dialects,0.16666666666666666
+42,493,train,indirect,Levantine,0,انت اول واحد بيعلق دايما,pairs_b10_other_dialects,0.16666666666666666
+43,43,train,indirect,Gulf,1,الحين عرفت ليش محد يحبك,pairs_b10_other_dialects,0.13333333333333333
+43,43,train,indirect,Gulf,0,الحين عرفت ليش الكل يحبك,pairs_b10_other_dialects,0.13333333333333333
+44,492,train,indirect,Gulf,1,لو فيك خير كان بان,pairs_b10_other_dialects,0.08333333333333333
+44,492,train,indirect,Gulf,0,لو فيك تعب خذ راحه,pairs_b10_other_dialects,0.08333333333333333
+45,45,train,indirect,Gulf,1,يا عيني على العقل الكبير هه,pairs_b10_other_dialects,0.18518518518518517
+45,45,train,indirect,Gulf,0,يا عيني على الشغل الكبير ما شاء الله,pairs_b10_other_dialects,0.18518518518518517
+46,46,train,indirect,Iraqi,1,شنو هالمخ الزغير,pairs_b10_other_dialects,0.2727272727272727
+46,46,train,indirect,Iraqi,0,شنو هالاكلة الطيبة,pairs_b10_other_dialects,0.2727272727272727
+47,47,train,indirect,Iraqi,1,كل ما تكتب تفضح نفسك,pairs_b10_other_dialects,0.14814814814814814
+47,47,train,indirect,Iraqi,0,كل ما تكتب تفيدنا,pairs_b10_other_dialects,0.14814814814814814
+48,48,train,indirect,Gulf,1,تكلم على قدك,pairs_b10_other_dialects,0.125
+48,48,train,indirect,Gulf,0,تكلم على راحتك,pairs_b10_other_dialects,0.125
+49,49,validation,indirect,Gulf,1,روح العب بعيد يا بزر,pairs_b10_other_dialects,0.15151515151515152
+49,49,validation,indirect,Gulf,0,روح العب بالحديقه يا حبيبي,pairs_b10_other_dialects,0.15151515151515152
+50,50,train,threat,Egyptian,1,لو شفتك تاني في الشارع ده هكسرلك رجلك,pairs_b1_egy_threats,0.10344827586206896
+50,50,train,threat,Egyptian,0,لو شفتك تاني في الشارع ده هعزمك على قهوة,pairs_b1_egy_threats,0.10344827586206896
+51,51,validation,threat,Egyptian,1,استنى بس لما تطلع من المدرسة وانت هتعرف انا مين,pairs_b1_egy_threats,0.0958904109589041
+51,51,validation,threat,Egyptian,0,استنى بس لما تطلع من المدرسة وهنروح السينما سوا,pairs_b1_egy_threats,0.0958904109589041
+52,52,train,threat,Egyptian,1,قسما بالله لو قربت من اختي تاني ما هتلحق تندم,pairs_b1_egy_threats,0.08823529411764706
+52,52,train,threat,Egyptian,0,قسما بالله لو قربت من اختي تاني هتلاقيها مبسوطة منك,pairs_b1_egy_threats,0.08823529411764706
+53,53,train,threat,Egyptian,1,انا عارف بيتك فين وهجيلك بالليل,pairs_b1_egy_threats,0.11940298507462686
+53,53,train,threat,Egyptian,0,انا عارف بيتك فين وهجيلك بالليل نتفرج على الماتش,pairs_b1_egy_threats,0.11940298507462686
+54,54,train,threat,Egyptian,1,هخلي ابوك ميعرفش يتعرف عليك,pairs_b1_egy_threats,0.21951219512195122
+54,54,train,threat,Egyptian,0,هخلي ابوك يفرح بيك لما تنجح,pairs_b1_egy_threats,0.21951219512195122
+55,55,train,threat,Egyptian,1,كلمة كمان وهطلع عليك الصبح بالمطواة,pairs_b1_egy_threats,0.11320754716981132
+55,55,train,threat,Egyptian,0,كلمة كمان وهطلع اجيبلك الفطار الصبح,pairs_b1_egy_threats,0.11320754716981132
+56,56,train,threat,Egyptian,1,وحياة امي لاخليك تمشي على عكاز باقي عمرك,pairs_b1_egy_threats,0.16981132075471697
+56,56,train,threat,Egyptian,0,وحياة امي لاخليك تمشي معايا كل يوم الصبح عشان صحتك,pairs_b1_egy_threats,0.16981132075471697
+57,57,train,threat,Egyptian,1,هتدفع تمن الكلام ده غالي اوي,pairs_b1_egy_threats,0.12195121951219512
+57,57,train,threat,Egyptian,0,هتدفع تمن التذكرة ونرجعلك الفلوس بعدين,pairs_b1_egy_threats,0.12195121951219512
+58,58,train,threat,Egyptian,1,خليك فاكر اني مش بنسى ويومك جاي,pairs_b1_egy_threats,0.1276595744680851
+58,58,train,threat,Egyptian,0,خليك فاكر اني مش بنسى عيد ميلادك ويومه جاي,pairs_b1_egy_threats,0.1276595744680851
+59,59,train,threat,Egyptian,1,هبعتلك ناس يعلموك الادب,pairs_b1_egy_threats,0.0975609756097561
+59,59,train,threat,Egyptian,0,هبعتلك ناس يساعدوك في النقل,pairs_b1_egy_threats,0.0975609756097561
+60,60,validation,threat,Egyptian,1,لو فتحت بقك تاني هقطعلك لسانك,pairs_b1_egy_threats,0.05
+60,60,validation,threat,Egyptian,0,لو فتحت بقك تاني هأكلك حتة كيكة,pairs_b1_egy_threats,0.05
+61,61,train,threat,Egyptian,1,انت مش هتعدي الليلة دي سليم,pairs_b1_egy_threats,0.2
+61,61,train,threat,Egyptian,0,انت مش هتعدي الليلة دي من غير ما تاكل معانا,pairs_b1_egy_threats,0.2
+62,62,test,threat,Egyptian,1,هولع فيك وفي عربيتك,pairs_b1_egy_threats,0.075
+62,62,test,threat,Egyptian,0,هولعلك الشمع في عيد ميلادك,pairs_b1_egy_threats,0.075
+63,333,train,threat,Egyptian,1,لو ما رجعتش الفلوس هتلاقي نفسك في المستشفى,pairs_b1_egy_threats,0.08771929824561403
+63,333,train,threat,Egyptian,0,لو ما رجعتش الفلوس النهارده مش مشكلة رجعها الشهر الجاي,pairs_b1_egy_threats,0.08771929824561403
+64,64,test,threat,Egyptian,1,ورحمة ابويا لاشرب من دمك,pairs_b1_egy_threats,0.10909090909090909
+64,64,test,threat,Egyptian,0,ورحمة ابويا لاشرب معاك شاي على القهوة,pairs_b1_egy_threats,0.10909090909090909
+65,65,validation,threat,Egyptian,1,اقسم بالله هخليك عبرة لكل اللي يفكر يقرب مني,pairs_b1_egy_threats,0.15789473684210525
+65,65,validation,threat,Egyptian,0,اقسم بالله هخليك قدوة لكل اللي بيذاكر معانا,pairs_b1_egy_threats,0.15789473684210525
+66,66,train,threat,Egyptian,1,هستناك تحت البيت ومعايا اصحابي ونشوف هتعمل ايه,pairs_b1_egy_threats,0.07936507936507936
+66,66,train,threat,Egyptian,0,هستناك تحت البيت ومعايا اصحابي ونروح الجيم,pairs_b1_egy_threats,0.07936507936507936
+67,67,test,threat,Egyptian,1,حسابك معايا لسه ما خلصش وهتشوف,pairs_b1_egy_threats,0.10638297872340426
+67,67,test,threat,Egyptian,0,حسابك معايا لسه ما خلصش ادفع الباقي لما تقدر,pairs_b1_egy_threats,0.10638297872340426
+68,68,train,threat,Egyptian,1,هفضحك قدام الناس كلها وهنشر صورك,pairs_b1_egy_threats,0.13636363636363635
+68,68,train,threat,Egyptian,0,هفرح بيك قدام الناس كلها وهنشر صورك من الفرح,pairs_b1_egy_threats,0.13636363636363635
+69,69,test,threat,Egyptian,1,هخليكي تعيطي دم,pairs_b1_egy_threats,0.14705882352941177
+69,69,test,threat,Egyptian,0,هخليكي تضحكي لحد ما تعيطي من الضحك,pairs_b1_egy_threats,0.14705882352941177
+70,70,train,threat,Egyptian,1,لو شفت وشك في الحتة دي تاني انت ميت,pairs_b1_egy_threats,0.13793103448275862
+70,70,train,threat,Egyptian,0,لو شفت وشك في الحتة دي تاني هسلم عليك اكيد,pairs_b1_egy_threats,0.13793103448275862
+71,71,train,threat,Egyptian,1,هدفنك مكانك ومحدش هيعرفلك طريق,pairs_b1_egy_threats,0.125
+71,71,train,threat,Egyptian,0,هوديك مكان حلو ومحدش يعرفله طريق,pairs_b1_egy_threats,0.125
+72,72,validation,threat,Egyptian,1,مش هسيبك غير وانت بتنزف,pairs_b1_egy_threats,0.17857142857142858
+72,72,validation,threat,Egyptian,0,مش هسيبك غير وانت مبسوط,pairs_b1_egy_threats,0.17857142857142858
+73,73,train,threat,Egyptian,1,بكرة الصبح هتلاقي عربيتك متكسرة,pairs_b1_egy_threats,0.07692307692307693
+73,73,train,threat,Egyptian,0,بكرة الصبح هتلاقي عربيتك متغسلة ونضيفة,pairs_b1_egy_threats,0.07692307692307693
+74,74,train,threat,Egyptian,1,هجيبلك اخواتي يربوك من اول وجديد,pairs_b1_egy_threats,0.25
+74,74,train,threat,Egyptian,0,هجيبلك اخواتي يساعدوك في المذاكرة,pairs_b1_egy_threats,0.25
+75,75,train,threat,Egyptian,1,انا لو مسكتك هفرمك,pairs_b1_egy_threats,0.125
+75,75,train,threat,Egyptian,0,انا لو مسكتك هحضنك من الشوق,pairs_b1_egy_threats,0.125
+76,76,test,threat,Egyptian,1,هتشوف ايام سودا مشفتهاش قبل كده,pairs_b1_egy_threats,0.07142857142857142
+76,76,test,threat,Egyptian,0,هتشوف ايام حلوة اوي مشفتهاش قبل كده,pairs_b1_egy_threats,0.07142857142857142
+77,77,train,threat,Egyptian,1,هخرب بيتك وبيت اللي خلفوك,pairs_b1_egy_threats,0.13333333333333333
+77,77,train,threat,Egyptian,0,هعمر بيتك واساعدك في التشطيب,pairs_b1_egy_threats,0.13333333333333333
+78,484,train,threat,Egyptian,1,ابعد عن مراتي احسنلك والا هتشوف اللي عمرك ما شفته,pairs_b1_egy_threats,0.12307692307692308
+78,484,train,threat,Egyptian,0,ابعد عن مراتي شوية هي تعبانة وعايزة تنام,pairs_b1_egy_threats,0.12307692307692308
+79,79,validation,threat,Egyptian,1,هطلعلك في كل حتة لحد ما تكره نفسك,pairs_b1_egy_threats,0.13953488372093023
+79,79,validation,threat,Egyptian,0,هطلعلك في كل حتة تحتاجني فيها,pairs_b1_egy_threats,0.13953488372093023
+80,477,validation,threat,Egyptian,1,لو اتكلمت عن امي تاني هقتلك بايدي,pairs_b1_egy_threats,0.16071428571428573
+80,477,validation,threat,Egyptian,0,لو اتكلمت عن امي تاني هقولها انك بتسأل عليها,pairs_b1_egy_threats,0.16071428571428573
+81,223,validation,threat,Egyptian,1,هنزلك الارض قدام الكل,pairs_b1_egy_threats,0.08571428571428572
+81,223,validation,threat,Egyptian,0,هنزلك الارض نلعب كورة قدام الكل,pairs_b1_egy_threats,0.08571428571428572
+82,82,train,threat,Egyptian,1,هكسر دماغك بالطوبة دي,pairs_b1_egy_threats,0.13513513513513514
+82,82,train,threat,Egyptian,0,هكسر الطوبة دي واعمل منها ممشى في الجنينة,pairs_b1_egy_threats,0.13513513513513514
+83,83,validation,threat,Egyptian,1,انا هعرف اجيبك ولو كنت في اخر الدنيا,pairs_b1_egy_threats,0.14035087719298245
+83,83,validation,threat,Egyptian,0,انا هعرف اجيلك ولو كنت في اخر الدنيا عشان اشوفك,pairs_b1_egy_threats,0.14035087719298245
+84,84,validation,threat,Egyptian,1,هخليك تتمنى انك ما اتولدتش,pairs_b1_egy_threats,0.16279069767441862
+84,84,validation,threat,Egyptian,0,هخليك تتمنى انك تيجي معانا كل سنة,pairs_b1_egy_threats,0.16279069767441862
+85,85,train,threat,Egyptian,1,انا مش بهدد انا بنفذ وهتشوف,pairs_b1_egy_threats,0.2413793103448276
+85,85,train,threat,Egyptian,0,انا مش بوعد بس هحاول اجي وهتشوف,pairs_b1_egy_threats,0.2413793103448276
+86,86,train,threat,Egyptian,1,تاني مرة هتلاقي حد مستنيك على السلم,pairs_b1_egy_threats,0.11320754716981132
+86,86,train,threat,Egyptian,0,تاني مرة هتلاقي حد مستنيك على السلم يفتحلك الباب,pairs_b1_egy_threats,0.11320754716981132
+87,87,train,threat,Egyptian,1,هبهدلك وابهدل عيلتك,pairs_b1_egy_threats,0.0392156862745098
+87,87,train,threat,Egyptian,0,هبسطك وابسط عيلتك بالعزومة,pairs_b1_egy_threats,0.0392156862745098
+88,88,train,threat,Egyptian,1,هقطعلك عيشك من الشركة كلها,pairs_b1_egy_threats,0.07317073170731707
+88,88,train,threat,Egyptian,0,هساعدك تلاقي شغل في الشركة,pairs_b1_egy_threats,0.07317073170731707
+89,330,train,threat,Egyptian,1,لو قربت من ابني هقطع ايدك,pairs_b1_egy_threats,0.13333333333333333
+89,330,train,threat,Egyptian,0,لو قربت من ابني اديله الكتاب ده,pairs_b1_egy_threats,0.13333333333333333
+90,90,train,threat,Egyptian,1,خلاص كده انت ختمت على نفسك,pairs_b1_egy_threats,0.17073170731707318
+90,90,train,threat,Egyptian,0,خلاص كده انت ختمت الكورس مبروك,pairs_b1_egy_threats,0.17073170731707318
+91,91,train,threat,Egyptian,1,هجرجرك في المحاكم لحد ما تتشل,pairs_b1_egy_threats,0.09090909090909091
+91,91,train,threat,Egyptian,0,هجرجرك معايا للنادي لحد ما تحب الرياضة,pairs_b1_egy_threats,0.09090909090909091
+92,92,train,threat,Egyptian,1,بكرة تشوف هعمل فيك ايه قدام الموظفين,pairs_b1_egy_threats,0.06818181818181818
+92,92,train,threat,Egyptian,0,بكرة تشوف هعملك ايه مفاجأة قدام الموظفين,pairs_b1_egy_threats,0.06818181818181818
+93,93,train,threat,Egyptian,1,انت كده جبت لنفسك الكافية مستني عقابك,pairs_b1_egy_threats,0.13846153846153847
+93,93,train,threat,Egyptian,0,انت كده جبت لنفسك الكافية مستني مكافأتك,pairs_b1_egy_threats,0.13846153846153847
+94,94,train,threat,Egyptian,1,هخليك تلف حوالين نفسك وانت بتصرخ,pairs_b1_egy_threats,0.14035087719298245
+94,94,train,threat,Egyptian,0,هخليك تلف حوالين نفسك وانت بترقص في الفرح,pairs_b1_egy_threats,0.14035087719298245
+95,95,test,threat,Egyptian,1,قول على نفسك يا رحمن يا رحيم,pairs_b1_egy_threats,0.11627906976744186
+95,95,test,threat,Egyptian,0,قول بسم الله الرحمن الرحيم قبل ما تاكل,pairs_b1_egy_threats,0.11627906976744186
+96,480,test,threat,Egyptian,1,الطلقة الجاية مش هتبقى في الهوا,pairs_b1_egy_threats,0.10606060606060606
+96,480,test,threat,Egyptian,0,الحفلة الجاية مش هتبقى في الهوا الطلق,pairs_b1_egy_threats,0.10606060606060606
+97,97,train,threat,Egyptian,1,هرميك من البلكونة لو كررتها,pairs_b1_egy_threats,0.07692307692307693
+97,97,train,threat,Egyptian,0,هرميلك المفتاح من البلكونة لو نسيته,pairs_b1_egy_threats,0.07692307692307693
+98,98,train,threat,Egyptian,1,انا مستنيك عند الكوبري ومش هتعدي,pairs_b1_egy_threats,0.1282051282051282
+98,98,train,threat,Egyptian,0,انا مستنيك عند الكوبري ونعدي سوا,pairs_b1_egy_threats,0.1282051282051282
+99,99,train,threat,Egyptian,1,هسيب علامة في وشك تفكرك بيا,pairs_b1_egy_threats,0.09090909090909091
+99,99,train,threat,Egyptian,0,هسيب ورقة في شنطتك تفكرك بيا,pairs_b1_egy_threats,0.09090909090909091
+100,100,train,indirect,Egyptian,1,ربنا يكون في عون اللي متجوزك بجد,pairs_b2_egy_indirect,0.20833333333333334
+100,100,train,indirect,Egyptian,0,ربنا يكون في عونك في الشغل الجديد بجد,pairs_b2_egy_indirect,0.20833333333333334
+101,101,test,indirect,Egyptian,1,مش عارفة اهلك استحملوك ازاي كل السنين دي,pairs_b2_egy_indirect,0.2028985507246377
+101,101,test,indirect,Egyptian,0,مش عارفة اهلك عملوا ايه عشان يربوا حد محترم زيك,pairs_b2_egy_indirect,0.2028985507246377
+102,102,validation,indirect,Egyptian,1,كويس انك بتحاول حتى لو النتيجة دايما زي الزفت,pairs_b2_egy_indirect,0.1780821917808219
+102,102,validation,indirect,Egyptian,0,كويس انك بتحاول والنتيجة كل مرة احسن من اللي قبلها,pairs_b2_egy_indirect,0.1780821917808219
+103,103,train,indirect,Egyptian,1,انا مش هقول عليك غبي انا هسيب الناس تشوف بنفسها,pairs_b2_egy_indirect,0.14814814814814814
+103,103,train,indirect,Egyptian,0,انا مش هقول عليك حاجة انا هسيب الناس تشوف شغلك بنفسها,pairs_b2_egy_indirect,0.14814814814814814
+104,339,train,indirect,Egyptian,1,احسن حاجة فيك انك ساكت,pairs_b2_egy_indirect,0.16
+104,339,train,indirect,Egyptian,0,احسن حاجة فيك انك بتسمع قبل ما تتكلم,pairs_b2_egy_indirect,0.16
+105,105,train,indirect,Egyptian,1,لما ربنا وزع العقول كنت فين,pairs_b2_egy_indirect,0.125
+105,105,train,indirect,Egyptian,0,لما ربنا وزع الطيبة اخدت نصيبك كله,pairs_b2_egy_indirect,0.125
+106,106,train,indirect,Egyptian,1,هو انت دايما كده ولا النهارده بس مستفز,pairs_b2_egy_indirect,0.14814814814814814
+106,106,train,indirect,Egyptian,0,هو انت دايما كده ولا النهارده بس مبسوط,pairs_b2_egy_indirect,0.14814814814814814
+107,286,train,indirect,Egyptian,1,على الاقل انت جميل من بعيد,pairs_b2_egy_indirect,0.15555555555555556
+107,286,train,indirect,Egyptian,0,على الاقل انت قريب وتقدر تيجي بسرعة,pairs_b2_egy_indirect,0.15555555555555556
+108,108,train,indirect,Egyptian,1,مفيش مشكلة الناس مش كلها لازم تفهم,pairs_b2_egy_indirect,0.21951219512195122
+108,108,train,indirect,Egyptian,0,مفيش مشكلة مش لازم تفهم كل حاجة من اول مرة,pairs_b2_egy_indirect,0.21951219512195122
+109,109,train,indirect,Egyptian,1,انت محتاج حد يشرحلك الحاجات البسيطة دي امتى هتكبر,pairs_b2_egy_indirect,0.16393442622950818
+109,109,train,indirect,Egyptian,0,انت محتاج حد يشرحلك الحتة دي؟ انا ممكن اساعدك,pairs_b2_egy_indirect,0.16393442622950818
+110,236,validation,indirect,Egyptian,1,براڤو عليك عملت الحاجة الوحيدة اللي محدش طلبها,pairs_b2_egy_indirect,0.19642857142857142
+110,236,validation,indirect,Egyptian,0,براڤو عليك عملت الحاجة اللي كلنا كنا محتاجينها,pairs_b2_egy_indirect,0.19642857142857142
+111,111,train,indirect,Egyptian,1,ده انت لو سكت هتبقى مفيد اكتر,pairs_b2_egy_indirect,0.125
+111,111,train,indirect,Egyptian,0,ده انت لو جيت بدري هتبقى مفيد اكتر,pairs_b2_egy_indirect,0.125
+112,276,train,indirect,Egyptian,1,الكلام معاك زي الكلام مع الحيطة,pairs_b2_egy_indirect,0.15384615384615385
+112,276,train,indirect,Egyptian,0,الكلام معاك مريح زي الكلام مع اخويا,pairs_b2_egy_indirect,0.15384615384615385
+113,187,train,indirect,Egyptian,1,اللي زيك مكانه مش هنا خالص,pairs_b2_egy_indirect,0.14634146341463414
+113,187,train,indirect,Egyptian,0,اللي زيك مكانه هنا اكيد اهلا بيك,pairs_b2_egy_indirect,0.14634146341463414
+114,114,train,indirect,Egyptian,1,كل مرة بتتكلم بتثبتلي انك مش فاهم حاجة,pairs_b2_egy_indirect,0.20408163265306123
+114,114,train,indirect,Egyptian,0,كل مرة بتتكلم بتثبتلي انك فاهم الموضوع كويس,pairs_b2_egy_indirect,0.20408163265306123
+115,115,train,indirect,Egyptian,1,حلوة الفكرة بس للاسف طالعة منك,pairs_b2_egy_indirect,0.13333333333333333
+115,115,train,indirect,Egyptian,0,حلوة الفكرة وفرحت انها طالعة منك,pairs_b2_egy_indirect,0.13333333333333333
+116,287,train,indirect,Egyptian,1,شكلك كده مش متعود حد يقولك لا,pairs_b2_egy_indirect,0.11627906976744186
+116,287,train,indirect,Egyptian,0,شكلك كده متعود تصحى بدري,pairs_b2_egy_indirect,0.11627906976744186
+117,298,train,indirect,Egyptian,1,ابقى اتعلم تكتب الاول وبعدين تعلق,pairs_b2_egy_indirect,0.10344827586206896
+117,298,train,indirect,Egyptian,0,ابقى ابعتلي اللي كتبته الاول وبعدين نعلق سوا,pairs_b2_egy_indirect,0.10344827586206896
+118,118,test,indirect,Egyptian,1,مش ذنبك انك اتربيت كده,pairs_b2_egy_indirect,0.13157894736842105
+118,118,test,indirect,Egyptian,0,مش ذنبك ان المواصلات وحشة النهارده,pairs_b2_egy_indirect,0.13157894736842105
+119,119,train,indirect,Egyptian,1,انت كده كده مش بتفرق مع حد,pairs_b2_egy_indirect,0.17857142857142858
+119,119,train,indirect,Egyptian,0,انت كده كده بتفرق معانا كلنا,pairs_b2_egy_indirect,0.17857142857142858
+120,120,train,indirect,Egyptian,1,هو في حد بيسمعلك اصلا,pairs_b2_egy_indirect,0.08571428571428572
+120,120,train,indirect,Egyptian,0,هو في حد بيسمعلك الاغاني دي غيري,pairs_b2_egy_indirect,0.08571428571428572
+121,121,train,indirect,Egyptian,1,حاولي تبقي طبيعية ولو مرة في حياتك,pairs_b2_egy_indirect,0.07547169811320754
+121,121,train,indirect,Egyptian,0,حاولي ترتاحي ولو مرة في الاسبوع,pairs_b2_egy_indirect,0.07547169811320754
+122,326,train,indirect,Egyptian,1,الصراحة انت خسارة في اي حد,pairs_b2_egy_indirect,0.11538461538461539
+122,326,train,indirect,Egyptian,0,الصراحة انت مكسب لاي حد يشتغل معاك,pairs_b2_egy_indirect,0.11538461538461539
+123,123,train,indirect,Egyptian,1,كل الناس بتتعب الا انت بتتعب اللي حواليك,pairs_b2_egy_indirect,0.21739130434782608
+123,123,train,indirect,Egyptian,0,كل الناس بتتعب وانت كمان من حقك ترتاح,pairs_b2_egy_indirect,0.21739130434782608
+124,296,train,indirect,Egyptian,1,ده مستواك الحقيقي ولا لسه بتسخن,pairs_b2_egy_indirect,0.06818181818181818
+124,296,train,indirect,Egyptian,0,ده اول يوم ليك ولسه بتسخن عادي,pairs_b2_egy_indirect,0.06818181818181818
+125,294,validation,indirect,Egyptian,1,روح اتفرج على نفسك في المراية الاول,pairs_b2_egy_indirect,0.1111111111111111
+125,294,validation,indirect,Egyptian,0,روح اتفرج على الفستان في المراية الاول,pairs_b2_egy_indirect,0.1111111111111111
+126,279,train,indirect,Egyptian,1,انا بحترم كل الاراء حتى الغبية زي رايك,pairs_b2_egy_indirect,0.20689655172413793
+126,279,train,indirect,Egyptian,0,انا بحترم كل الاراء ورايك منطقي جدا,pairs_b2_egy_indirect,0.20689655172413793
+127,127,train,indirect,Egyptian,1,نفسي افهم انت بتفكر بايه,pairs_b2_egy_indirect,0.19444444444444445
+127,127,train,indirect,Egyptian,0,نفسي افهم انت بتفكر في ايه عشان اساعدك,pairs_b2_egy_indirect,0.19444444444444445
+128,128,validation,indirect,Egyptian,1,احنا عارفين ان دي اقصى حاجة تقدر عليها,pairs_b2_egy_indirect,0.15254237288135594
+128,128,validation,indirect,Egyptian,0,احنا عارفين انك عملت كل اللي تقدر عليه وشكرا,pairs_b2_egy_indirect,0.15254237288135594
+129,452,train,indirect,Egyptian,1,محدش طلب رأيك بس اتفضل كالعادة,pairs_b2_egy_indirect,0.2564102564102564
+129,452,train,indirect,Egyptian,0,محدش قال رأيه لسه اتفضل انت الاول,pairs_b2_egy_indirect,0.2564102564102564
+130,292,test,indirect,Egyptian,1,انت فعلا مثال للي مش لازم نعمله,pairs_b2_egy_indirect,0.275
+130,292,test,indirect,Egyptian,0,انت فعلا مثال للي لازم نعمله,pairs_b2_egy_indirect,0.275
+131,131,train,indirect,Egyptian,1,ابقى فكر قبل ما تتكلم دي مش صعبة اوي,pairs_b2_egy_indirect,0.10869565217391304
+131,131,train,indirect,Egyptian,0,ابقى كلمني قبل ما تيجي عشان افتحلك,pairs_b2_egy_indirect,0.10869565217391304
+132,293,train,indirect,Egyptian,1,كنت متوقع منك كده بصراحة مش جديد عليك,pairs_b2_egy_indirect,0.12727272727272726
+132,293,train,indirect,Egyptian,0,كنت متوقع منك الجدعنة دي مش جديدة عليك,pairs_b2_egy_indirect,0.12727272727272726
+133,133,train,indirect,Egyptian,1,ده انت فاشل حتى في انك تفشل,pairs_b2_egy_indirect,0.20588235294117646
+133,133,train,indirect,Egyptian,0,ده انت شاطر حتى في الحاجات اللي مش تخصصك,pairs_b2_egy_indirect,0.20588235294117646
+134,281,train,indirect,Egyptian,1,لو الغباء ليه جايزة كنت اخدتها,pairs_b2_egy_indirect,0.13636363636363635
+134,281,train,indirect,Egyptian,0,لو الطيبة ليها جايزة كنت اخدتها,pairs_b2_egy_indirect,0.13636363636363635
+135,135,test,indirect,Egyptian,1,وشك يقطع الخلف,pairs_b2_egy_indirect,0.06666666666666667
+135,135,test,indirect,Egyptian,0,وشك منور النهارده,pairs_b2_egy_indirect,0.06666666666666667
+136,289,train,indirect,Egyptian,1,كتر خيرك انك شرفتنا بطلتك البهية متأخر ساعتين,pairs_b2_egy_indirect,0.11363636363636363
+136,289,train,indirect,Egyptian,0,كتر خيرك انك جيت رغم الزحمة,pairs_b2_egy_indirect,0.11363636363636363
+137,283,test,indirect,Egyptian,1,انت مش محتاج اعداء ما انت كفاية على نفسك,pairs_b2_egy_indirect,0.2
+137,283,test,indirect,Egyptian,0,انت مش محتاج تقلق ما انت عملت كفاية,pairs_b2_egy_indirect,0.2
+138,138,train,indirect,Egyptian,1,اسكت احسن عشان محدش يعرف انت قد ايه فاضي,pairs_b2_egy_indirect,0.13432835820895522
+138,138,train,indirect,Egyptian,0,اسكت شوية عشان البيبي نايم,pairs_b2_egy_indirect,0.13432835820895522
+139,300,test,indirect,Egyptian,1,يا بختك انك مش حاسس باللي بتعمله في الناس,pairs_b2_egy_indirect,0.16666666666666666
+139,300,test,indirect,Egyptian,0,يا بختك انك مسافر الاجازة دي,pairs_b2_egy_indirect,0.16666666666666666
+140,140,train,indirect,Egyptian,1,مش هرد عليك عشان مستواك مش قدي,pairs_b2_egy_indirect,0.11764705882352941
+140,140,train,indirect,Egyptian,0,مش هرد عليك دلوقتي عشان في اجتماع,pairs_b2_egy_indirect,0.11764705882352941
+141,141,test,indirect,Egyptian,1,ده انا لو كنت مكانك كنت استخبيت من الكسوف,pairs_b2_egy_indirect,0.140625
+141,141,test,indirect,Egyptian,0,ده انا لو كنت مكانك كنت فرحت اوي,pairs_b2_egy_indirect,0.140625
+142,428,test,indirect,Egyptian,1,خليك في حالك يا حلو الناس مش فاضيالك,pairs_b2_egy_indirect,0.15555555555555556
+142,428,test,indirect,Egyptian,0,خليك في البيت يا حلو الجو برد,pairs_b2_egy_indirect,0.15555555555555556
+143,143,train,indirect,Egyptian,1,كل ما اشوفك افتكر ليه بحب القطط اكتر من البني ادمين,pairs_b2_egy_indirect,0.0821917808219178
+143,143,train,indirect,Egyptian,0,كل ما اشوفك افتكر ايام الجامعة الحلوة,pairs_b2_egy_indirect,0.0821917808219178
+144,144,validation,indirect,Egyptian,1,شاطر بس في الكلام,pairs_b2_egy_indirect,0.16666666666666666
+144,144,validation,indirect,Egyptian,0,شاطر في الكلام وفي الشغل كمان,pairs_b2_egy_indirect,0.16666666666666666
+145,145,validation,indirect,Egyptian,1,لا متقلقش محدش منتظر منك حاجة,pairs_b2_egy_indirect,0.13636363636363635
+145,145,validation,indirect,Egyptian,0,لا متقلقش احنا معاك في اي حاجة,pairs_b2_egy_indirect,0.13636363636363635
+146,146,validation,indirect,Egyptian,1,اه طبعا انت دايما صح والعالم كله غلط,pairs_b2_egy_indirect,0.13953488372093023
+146,146,validation,indirect,Egyptian,0,اه طبعا انت كان عندك حق في الموضوع ده,pairs_b2_egy_indirect,0.13953488372093023
+147,344,test,indirect,Egyptian,1,مسكين اللي بيصدقك,pairs_b2_egy_indirect,0.2222222222222222
+147,344,test,indirect,Egyptian,0,محظوظ اللي بيعرفك,pairs_b2_egy_indirect,0.2222222222222222
+148,148,train,indirect,Egyptian,1,يارب اللي في دماغك يطلع ينفع حد,pairs_b2_egy_indirect,0.125
+148,148,train,indirect,Egyptian,0,يارب اللي في دماغك يتحقق,pairs_b2_egy_indirect,0.125
+149,149,test,threat,Egyptian,1,انا ساكتلك بمزاجي بس صبري ليه حدود وهتندم,pairs_b3_egy_mixed,0.15384615384615385
+149,149,test,threat,Egyptian,0,انا ساكت بس عشان تعبان وهكلمك بكرة,pairs_b3_egy_mixed,0.15384615384615385
+150,150,validation,threat,Egyptian,1,استنى عليا وانا هوريك الوش التاني,pairs_b3_egy_mixed,0.1
+150,150,validation,threat,Egyptian,0,استنى عليا وانا هوريك الصور التانية,pairs_b3_egy_mixed,0.1
+151,151,test,threat,Egyptian,1,انت لسه متعرفنيش لما بزعل,pairs_b3_egy_mixed,0.1282051282051282
+151,151,test,threat,Egyptian,0,انت لسه متعرفنيش لما بطبخ,pairs_b3_egy_mixed,0.1282051282051282
+152,164,train,threat,Egyptian,1,الموضوع ده مش هيعدي على خير خليك عارف,pairs_b3_egy_mixed,0.1509433962264151
+152,164,train,threat,Egyptian,0,الموضوع ده هيعدي على خير ان شاء الله,pairs_b3_egy_mixed,0.1509433962264151
+153,153,train,threat,Egyptian,1,انا هجيبك من قفاك قدام الناس,pairs_b3_egy_mixed,0.16363636363636364
+153,153,train,threat,Egyptian,0,انا هجيبلك الشنطة من العربية,pairs_b3_egy_mixed,0.16363636363636364
+154,154,test,threat,Egyptian,1,شوف مين هيلمك من الارض بعدها,pairs_b3_egy_mixed,0.09615384615384616
+154,154,test,threat,Egyptian,0,شوف مين هيجيب العيش النهارده,pairs_b3_egy_mixed,0.09615384615384616
+155,155,train,threat,Egyptian,1,هتعيش باقي عمرك تبص وراك,pairs_b3_egy_mixed,0.10416666666666667
+155,155,train,threat,Egyptian,0,هتعيش باقي عمرك مرتاح ان شاء الله,pairs_b3_egy_mixed,0.10416666666666667
+156,156,train,threat,Egyptian,1,ابعتلي العنوان وانا هعرفك مقامك,pairs_b3_egy_mixed,0.0784313725490196
+156,156,train,threat,Egyptian,0,ابعتلي العنوان وانا هبعتلك الهدية,pairs_b3_egy_mixed,0.0784313725490196
+157,157,test,threat,Egyptian,1,ده انا هطلع عينك,pairs_b3_egy_mixed,0.15625
+157,157,test,threat,Egyptian,0,ده انا هطلع معاك المشوار,pairs_b3_egy_mixed,0.15625
+158,158,train,threat,Egyptian,1,لو الكلام ده اتكرر هنسى انك ابن خالتي,pairs_b3_egy_mixed,0.11538461538461539
+158,158,train,threat,Egyptian,0,لو الكلام ده اتكرر هقول لخالتي انك جدع,pairs_b3_egy_mixed,0.11538461538461539
+159,159,train,threat,Egyptian,1,صدقني محدش هيعرف يحميك مني,pairs_b3_egy_mixed,0.13725490196078433
+159,159,train,threat,Egyptian,0,صدقني محدش هيعرف يفرق بيني وبينك,pairs_b3_egy_mixed,0.13725490196078433
+160,160,train,threat,Egyptian,1,هتصحى ملاقيش نفسك,pairs_b3_egy_mixed,0.11428571428571428
+160,160,train,threat,Egyptian,0,هتصحى تلاقي الفطار جاهز,pairs_b3_egy_mixed,0.11428571428571428
+161,161,train,threat,Egyptian,1,اول ما تنزل من الميكروباص هتلاقيني,pairs_b3_egy_mixed,0.11538461538461539
+161,161,train,threat,Egyptian,0,اول ما تنزل من الميكروباص كلمني,pairs_b3_egy_mixed,0.11538461538461539
+162,162,validation,threat,Egyptian,1,خد بالك من نفسك عشان الحوادث كتير اليومين دول,pairs_b3_egy_mixed,0.11428571428571428
+162,162,validation,threat,Egyptian,0,خد بالك من نفسك عشان البرد كتير اليومين دول,pairs_b3_egy_mixed,0.11428571428571428
+163,163,train,threat,Egyptian,1,عيالك بيروحوا المدرسة لوحدهم صح؟,pairs_b3_egy_mixed,0.08196721311475409
+163,163,train,threat,Egyptian,0,عيالك بيروحوا المدرسة امتى عشان اوصلهم معايا,pairs_b3_egy_mixed,0.08196721311475409
+164,164,train,threat,Egyptian,1,هتشوف الويل على ايدي,pairs_b3_egy_mixed,0.15384615384615385
+164,164,train,threat,Egyptian,0,هتشوف الخير على ايدي ان شاء الله,pairs_b3_egy_mixed,0.15384615384615385
+165,165,test,threat,Egyptian,1,انا مش ناسي اللي عملته وهردهولك الف مرة,pairs_b3_egy_mixed,0.21568627450980393
+165,165,test,threat,Egyptian,0,انا مش ناسي اللي عملته معايا وهرده لك بالخير,pairs_b3_egy_mixed,0.21568627450980393
+166,166,validation,threat,Egyptian,1,قسما عظما ما هتنام في بيتك الليلة,pairs_b3_egy_mixed,0.1836734693877551
+166,166,validation,threat,Egyptian,0,قسما عظما ما هتمشي من غير ما تتعشى,pairs_b3_egy_mixed,0.1836734693877551
+167,167,train,threat,Egyptian,1,لو سمعت اسمي على لسانك تاني هقطعه,pairs_b3_egy_mixed,0.09615384615384616
+167,167,train,threat,Egyptian,0,لو سمعت اسمي على لسانك تاني هعرف انك افتكرتني,pairs_b3_egy_mixed,0.09615384615384616
+168,168,train,threat,Egyptian,1,هلبسك قضية متخرجش منها,pairs_b3_egy_mixed,0.07692307692307693
+168,168,train,threat,Egyptian,0,هلبسك البدلة الجديدة في الفرح,pairs_b3_egy_mixed,0.07692307692307693
+169,169,train,threat,Egyptian,1,انت عارف انا ممكن اعمل فيك ايه؟,pairs_b3_egy_mixed,0.17647058823529413
+169,169,train,threat,Egyptian,0,انت عارف انا ممكن اعملك ايه على الغدا؟,pairs_b3_egy_mixed,0.17647058823529413
+170,170,train,threat,Egyptian,1,خلي بالك عشان انا مش بنسى الوشوش,pairs_b3_egy_mixed,0.1891891891891892
+170,170,train,threat,Egyptian,0,خلي بالك عشان انا مش بنسى المواعيد,pairs_b3_egy_mixed,0.1891891891891892
+171,171,train,threat,Egyptian,1,لو ما بعدتش عن طريقي هشيلك منه بنفسي,pairs_b3_egy_mixed,0.0784313725490196
+171,171,train,threat,Egyptian,0,لو ما عرفتش الطريق هوصلك بنفسي,pairs_b3_egy_mixed,0.0784313725490196
+172,172,train,threat,Egyptian,1,وربنا لاخليها ليلة ما تتنسيش ليك,pairs_b3_egy_mixed,0.07547169811320754
+172,172,train,threat,Egyptian,0,وربنا لاخليها ليلة ما تتنسيش في عيد ميلادك,pairs_b3_egy_mixed,0.07547169811320754
+173,173,train,threat,Egyptian,1,هتبقى خبر في الجرايد بكرة,pairs_b3_egy_mixed,0.08823529411764706
+173,173,train,threat,Egyptian,0,هتبقى خبر حلو في الجرايد بكرة بعد الفوز,pairs_b3_egy_mixed,0.08823529411764706
+174,348,train,indirect,Egyptian,1,انت عيل وهتفضل عيل,pairs_b3_egy_mixed,0.21739130434782608
+174,348,train,indirect,Egyptian,0,انت صغير وهتكبر وتبقى احسن مننا,pairs_b3_egy_mixed,0.21739130434782608
+175,175,validation,indirect,Egyptian,1,مالك يا حبيبي داخل على حاجة اكبر منك,pairs_b3_egy_mixed,0.15384615384615385
+175,175,validation,indirect,Egyptian,0,مالك يا حبيبي شكلك تعبان,pairs_b3_egy_mixed,0.15384615384615385
+176,299,train,indirect,Egyptian,1,محدش بيحبك بصراحة بس الكل بيجاملك,pairs_b3_egy_mixed,0.25
+176,299,train,indirect,Egyptian,0,الكل بيحبك بصراحة ومش بيجاملك,pairs_b3_egy_mixed,0.25
+177,177,test,indirect,Egyptian,1,قال يعني فاهم,pairs_b3_egy_mixed,0.14893617021276595
+177,177,test,indirect,Egyptian,0,قال يعني جاي بدري وطلع فعلا جه بدري,pairs_b3_egy_mixed,0.14893617021276595
+178,178,validation,indirect,Egyptian,1,ده انت لو اتعلمت نص اللي بتتكلم فيه كنت بقيت حاجة,pairs_b3_egy_mixed,0.14
+178,178,validation,indirect,Egyptian,0,ده انت اتعلمت كتير وبقيت حاجة كبيرة,pairs_b3_egy_mixed,0.14
+179,179,validation,indirect,Egyptian,1,هو انت بتعمل كده عن قصد ولا ده المستوى,pairs_b3_egy_mixed,0.11864406779661017
+179,179,validation,indirect,Egyptian,0,هو انت بتعمل الحلويات دي بنفسك ولا بتشتريها,pairs_b3_egy_mixed,0.11864406779661017
+180,180,train,indirect,Egyptian,1,اتمنالك الخير بس بعيد عني,pairs_b3_egy_mixed,0.2
+180,180,train,indirect,Egyptian,0,اتمنالك الخير وتفضل قريب مني,pairs_b3_egy_mixed,0.2
+181,181,train,indirect,Egyptian,1,ياريت تبقى نسخة احسن من نفسك عشان دي مش نافعة,pairs_b3_egy_mixed,0.17391304347826086
+181,181,train,indirect,Egyptian,0,ياريت تبقى مبسوط في الشغل الجديد,pairs_b3_egy_mixed,0.17391304347826086
+182,480,test,indirect,Egyptian,1,مش هضيع وقتي مع واحد زيك,pairs_b3_egy_mixed,0.1388888888888889
+182,480,test,indirect,Egyptian,0,مش هضيع وقتك انا عارف انك مشغول,pairs_b3_egy_mixed,0.1388888888888889
+183,183,train,indirect,Egyptian,1,كل مرة تفتح بقك بتقلل من نفسك,pairs_b3_egy_mixed,0.13043478260869565
+183,183,train,indirect,Egyptian,0,كل مرة تتكلم بتعلمني حاجة جديدة,pairs_b3_egy_mixed,0.13043478260869565
+184,184,test,indirect,Egyptian,1,الله يرحم ايام ما كنت ساكت,pairs_b3_egy_mixed,0.1388888888888889
+184,184,test,indirect,Egyptian,0,الله يرحم ايام ما كنا بنلعب في الشارع,pairs_b3_egy_mixed,0.1388888888888889
+185,185,train,indirect,Egyptian,1,اه ما انت طبعا بتفهم في كل حاجة الا شغلك,pairs_b3_egy_mixed,0.3
+185,185,train,indirect,Egyptian,0,اه ما انت طبعا بتفهم في شغلك كويس,pairs_b3_egy_mixed,0.3
+186,186,train,indirect,Egyptian,1,انا مش هتكلم بس شكلك يقول كل حاجة,pairs_b3_egy_mixed,0.15384615384615385
+186,186,train,indirect,Egyptian,0,انا مش هتكلم بس شكلك مبسوط النهارده,pairs_b3_egy_mixed,0.15384615384615385
+187,187,train,indirect,Egyptian,1,انا مش عنصري بس الناس اللي زيك مكانها مش هنا,pairs_b3_egy_mixed,0.16666666666666666
+187,187,train,indirect,Egyptian,0,انا مش متأكد بس الناس اللي زيك بيحبوا المكان ده,pairs_b3_egy_mixed,0.16666666666666666
+188,188,validation,indirect,Egyptian,1,ده لا شكل ولا اخلاق ولا مخ,pairs_b3_egy_mixed,0.11627906976744186
+188,188,validation,indirect,Egyptian,0,ده شكل حلو واخلاق عالية ومخ نضيف,pairs_b3_egy_mixed,0.11627906976744186
+189,252,train,indirect,Egyptian,1,ربنا يشفيك من اللي انت فيه,pairs_b3_egy_mixed,0.23255813953488372
+189,252,train,indirect,Egyptian,0,ربنا يشفيك ويقومك بالسلامة,pairs_b3_egy_mixed,0.23255813953488372
+190,190,train,indirect,Egyptian,1,هي دي اخرتك يعني,pairs_b3_egy_mixed,0.06666666666666667
+190,190,train,indirect,Egyptian,0,هي دي اول تجربة ليك يعني,pairs_b3_egy_mixed,0.06666666666666667
+191,191,train,indirect,Egyptian,1,بتعرف تعمل حاجة غير الشكوى,pairs_b3_egy_mixed,0.11904761904761904
+191,191,train,indirect,Egyptian,0,بتعرف تعمل محشي؟ عايز اتعلم منك,pairs_b3_egy_mixed,0.11904761904761904
+192,285,train,indirect,Egyptian,1,ولا يهمك احنا متعودين على قلة ذوقك,pairs_b3_egy_mixed,0.09836065573770492
+192,285,train,indirect,Egyptian,0,ولا يهمك احنا متعودين على الزحمة,pairs_b3_egy_mixed,0.09836065573770492
+193,193,train,indirect,Egyptian,1,انت واخد مقلب في نفسك جامد,pairs_b3_egy_mixed,0.20588235294117646
+193,193,train,indirect,Egyptian,0,انت واخد اجازة ولا لسه بتشتغل,pairs_b3_egy_mixed,0.20588235294117646
+194,194,train,indirect,Egyptian,1,على قد ما انت فاكر نفسك مهم على قد ما محدش شايفك,pairs_b3_egy_mixed,0.2978723404255319
+194,194,train,indirect,Egyptian,0,على قد ما انت متواضع على قد ما انت مهم عندنا,pairs_b3_egy_mixed,0.2978723404255319
+195,195,train,indirect,Egyptian,1,مستغربة ان في حد لسه بيكلمك,pairs_b3_egy_mixed,0.06493506493506493
+195,195,train,indirect,Egyptian,0,مستغربة ان في حد لسه بيكلمني في الوقت ده,pairs_b3_egy_mixed,0.06493506493506493
+196,196,train,indirect,Egyptian,1,يعني انت اللي هتعلمني؟ ههه,pairs_b3_egy_mixed,0.175
+196,196,train,indirect,Egyptian,0,يعني انت اللي هتعلمني السواقة؟ ماشي يلا,pairs_b3_egy_mixed,0.175
+197,434,train,indirect,Egyptian,1,طول عمرك هتفضل تابع,pairs_b3_egy_mixed,0.08
+197,434,train,indirect,Egyptian,0,طول عمرك هتفضل صاحبي,pairs_b3_egy_mixed,0.08
+198,198,train,indirect,Egyptian,1,اللي زيك لازم يتشال من الجروب,pairs_b3_egy_mixed,0.125
+198,198,train,indirect,Egyptian,0,اللي زيك لازم يبقى ادمن في الجروب,pairs_b3_egy_mixed,0.125
+199,434,train,indirect,Egyptian,1,هتفضلي طول عمرك لوحدك بالطريقة دي,pairs_b3_egy_mixed,0.16923076923076924
+199,434,train,indirect,Egyptian,0,هتفضلي طول عمرك جدعة بالطريقة دي,pairs_b3_egy_mixed,0.16923076923076924
+200,200,test,indirect,Egyptian,1,جميل انك بتحاولي تبقي ذكية,pairs_b3_egy_mixed,0.10526315789473684
+200,200,test,indirect,Egyptian,0,جميل انك بتحاولي تتعلمي لغة جديدة,pairs_b3_egy_mixed,0.10526315789473684
+201,201,train,indirect,Egyptian,1,شكرا على الاحراج المعتاد,pairs_b3_egy_mixed,0.1836734693877551
+201,201,train,indirect,Egyptian,0,شكرا على المساعدة المعتادة,pairs_b3_egy_mixed,0.1836734693877551
+202,202,train,indirect,Egyptian,1,مش عارف ازاي واحد زيك واخد الشغلانة دي,pairs_b3_egy_mixed,0.265625
+202,202,train,indirect,Egyptian,0,مش عارف ازاي واحد زيك متعبش من الشغلانة دي,pairs_b3_egy_mixed,0.265625
+203,203,train,indirect,Egyptian,1,يعني تعليمك ده ما عملش فيك حاجة خالص,pairs_b3_egy_mixed,0.14285714285714285
+203,203,train,indirect,Egyptian,0,يعني تعليمك ده فرق معاك جامد,pairs_b3_egy_mixed,0.14285714285714285
+204,204,train,threat,Levantine,1,والله اذا شفتك بالحارة لكسرلك راسك,pairs_b4_levantine,0.11904761904761904
+204,204,train,threat,Levantine,0,والله اذا شفتك بالحارة لعزمك عالغدا,pairs_b4_levantine,0.11904761904761904
+205,205,train,threat,Levantine,1,استنى عليي شوي وبتشوف شو بعمل فيك,pairs_b4_levantine,0.09803921568627451
+205,205,train,threat,Levantine,0,استنى عليي شوي وبتشوف شو عاملتلك مفاجأة,pairs_b4_levantine,0.09803921568627451
+206,206,train,threat,Levantine,1,رح خليك تندم عاليوم اللي عرفتني فيه,pairs_b4_levantine,0.3111111111111111
+206,206,train,threat,Levantine,0,رح خليك تحب اليوم اللي عرفتني فيه,pairs_b4_levantine,0.3111111111111111
+207,207,train,threat,Levantine,1,بعرف وين بيتك وبعرف ايمتى بتطلع,pairs_b4_levantine,0.11428571428571428
+207,207,train,threat,Levantine,0,بعرف وين بيتك وبمرق عليك بكرا,pairs_b4_levantine,0.11428571428571428
+208,330,train,threat,Levantine,1,اذا قربت ع اختي بقطعلك ايدك,pairs_b4_levantine,0.125
+208,330,train,threat,Levantine,0,اذا قربت ع اختي سلملي عليها,pairs_b4_levantine,0.125
+209,209,train,threat,Levantine,1,رح جبلك شباب يربوك,pairs_b4_levantine,0.06451612903225806
+209,209,train,threat,Levantine,0,رح جبلك شباب يساعدوك بالنقلة,pairs_b4_levantine,0.06451612903225806
+210,332,train,threat,Levantine,1,ما رح تطلع سالم من هون,pairs_b4_levantine,0.0851063829787234
+210,332,train,threat,Levantine,0,ما رح تطلع من هون قبل ما تاكل,pairs_b4_levantine,0.0851063829787234
+211,259,train,threat,Levantine,1,اقسم بالله لخلي ايامك سودا,pairs_b4_levantine,0.08695652173913043
+211,259,train,threat,Levantine,0,اقسم بالله لخلي ايامك حلوة,pairs_b4_levantine,0.08695652173913043
+212,212,train,threat,Levantine,1,حسابك عندي تقيل وبكرا بتشوف,pairs_b4_levantine,0.08
+212,212,train,threat,Levantine,0,حسابك عندي خلصته وبكرا بتشوف الوصل,pairs_b4_levantine,0.08
+213,213,train,threat,Levantine,1,رح افضحك قدام كل الضيعة,pairs_b4_levantine,0.10810810810810811
+213,213,train,threat,Levantine,0,رح احكي عنك منيح قدام كل الضيعة,pairs_b4_levantine,0.10810810810810811
+214,333,train,threat,Levantine,1,اذا ما رجعت المصاري رح تلاقي حالك بالمستشفى,pairs_b4_levantine,0.05714285714285714
+214,333,train,threat,Levantine,0,اذا ما رجعت المصاري هلأ مش مشكلة رجعها الشهر الجاي,pairs_b4_levantine,0.05714285714285714
+215,215,validation,threat,Levantine,1,بدي شوف مين رح يخلصك من ايدي,pairs_b4_levantine,0.08695652173913043
+215,215,validation,threat,Levantine,0,بدي شوف مين رح ياخد الكاس هالسنة,pairs_b4_levantine,0.08695652173913043
+216,216,validation,threat,Levantine,1,خلي عينك مفتوحة لانه ما بعرف ايمتى بجيك,pairs_b4_levantine,0.06779661016949153
+216,216,validation,threat,Levantine,0,خلي عينك مفتوحة عالطريق لانه في ضباب,pairs_b4_levantine,0.06779661016949153
+217,217,validation,threat,Levantine,1,بس اطلع من الشغل رح تشوف حالك,pairs_b4_levantine,0.06666666666666667
+217,217,validation,threat,Levantine,0,بس اطلع من الشغل رح نروح سوا,pairs_b4_levantine,0.06666666666666667
+218,310,validation,threat,Levantine,1,رح دبحك اذا عدتها,pairs_b4_levantine,0.07547169811320754
+218,310,validation,threat,Levantine,0,رح زعل منك شوي اذا عدتها بس بسامحك,pairs_b4_levantine,0.07547169811320754
+219,219,train,threat,Levantine,1,رح خليك تحكي مع الحيطان,pairs_b4_levantine,0.11904761904761904
+219,219,train,threat,Levantine,0,رح خليك تحكي مع جدك عالفيديو,pairs_b4_levantine,0.11904761904761904
+220,271,test,threat,Levantine,1,والله لطلعلك من تحت الارض,pairs_b4_levantine,0.15151515151515152
+220,271,test,threat,Levantine,0,والله لطلعلك صورة حلوة بالعرس,pairs_b4_levantine,0.15151515151515152
+221,221,train,threat,Levantine,1,رح ولعلك سيارتك,pairs_b4_levantine,0.0625
+221,221,train,threat,Levantine,0,رح غسللك سيارتك,pairs_b4_levantine,0.0625
+222,266,train,threat,Levantine,1,هاد اخر تحذير الك بعدين ما تلوم الا حالك,pairs_b4_levantine,0.08196721311475409
+222,266,train,threat,Levantine,0,هاد اخر يوم بالعرض بعدين ما في خصم,pairs_b4_levantine,0.08196721311475409
+223,223,validation,threat,Levantine,1,رح نزلك عالارض قدام رفقاتك,pairs_b4_levantine,0.0784313725490196
+223,223,validation,threat,Levantine,0,رح نزل معك عالسوق قدام البيت,pairs_b4_levantine,0.0784313725490196
+224,224,train,threat,Levantine,1,رح شوف دمك عالارض,pairs_b4_levantine,0.045454545454545456
+224,224,train,threat,Levantine,0,رح شوف ورقك عالطاولة,pairs_b4_levantine,0.045454545454545456
+225,225,train,threat,Levantine,1,بتعرف شو بيصير بالناس اللي بيحكوا متلك؟,pairs_b4_levantine,0.12244897959183673
+225,225,train,threat,Levantine,0,بتعرف شو بيصير بالعرس بكرا؟,pairs_b4_levantine,0.12244897959183673
+226,267,train,threat,Levantine,1,خليك ماشي عالحيط احسنلك,pairs_b4_levantine,0.09302325581395349
+226,267,train,threat,Levantine,0,خليك ماشي عالرصيف احسنلك في سيارات,pairs_b4_levantine,0.09302325581395349
+227,268,train,threat,Levantine,1,رح خلي اهلك يبكوا عليك,pairs_b4_levantine,0.18518518518518517
+227,268,train,threat,Levantine,0,رح خلي اهلك يفرحوا فيك,pairs_b4_levantine,0.18518518518518517
+228,269,train,threat,Levantine,1,لا تخليني انسى حالي معك,pairs_b4_levantine,0.125
+228,269,train,threat,Levantine,0,لا تخليني انسى الكتاب عندك,pairs_b4_levantine,0.125
+229,337,train,indirect,Levantine,1,الله يعين اللي عايشين معك,pairs_b4_levantine,0.2564102564102564
+229,337,train,indirect,Levantine,0,الله يعينك بالشغل الجديد,pairs_b4_levantine,0.2564102564102564
+230,316,train,indirect,Levantine,1,ما بعرف كيف اهلك متحملينك,pairs_b4_levantine,0.1
+230,316,train,indirect,Levantine,0,ما بعرف كيف اهلك ربوك هيك منيح,pairs_b4_levantine,0.1
+231,317,train,indirect,Levantine,1,احلى شي فيك لما تسكت,pairs_b4_levantine,0.125
+231,317,train,indirect,Levantine,0,احلى شي فيك انك بتسمع منيح,pairs_b4_levantine,0.125
+232,232,train,indirect,Levantine,1,وين كنت لما انقسم العقل,pairs_b4_levantine,0.08333333333333333
+232,232,train,indirect,Levantine,0,وين كنت لما انقسم الكيك,pairs_b4_levantine,0.08333333333333333
+233,233,validation,indirect,Levantine,1,الحكي معك متل الحكي مع الحيط,pairs_b4_levantine,0.05714285714285714
+233,233,validation,indirect,Levantine,0,الحكي معك بريح متل الحكي مع اخي,pairs_b4_levantine,0.05714285714285714
+234,234,train,indirect,Levantine,1,مفكر حالك شي ولا شو,pairs_b4_levantine,0.11764705882352941
+234,234,train,indirect,Levantine,0,مفكر تيجي بكرا ولا شو,pairs_b4_levantine,0.11764705882352941
+235,320,train,indirect,Levantine,1,واحد متلك ما الو مكان بيناتنا,pairs_b4_levantine,0.12195121951219512
+235,320,train,indirect,Levantine,0,واحد متلك الو مكان دايما بيناتنا,pairs_b4_levantine,0.12195121951219512
+236,236,validation,indirect,Levantine,1,برافو عملت الشي الوحيد اللي ما حدا طلبه,pairs_b4_levantine,0.1836734693877551
+236,236,validation,indirect,Levantine,0,برافو عملت الشي اللي كلنا كنا بحاجته,pairs_b4_levantine,0.1836734693877551
+237,279,train,indirect,Levantine,1,بحترم كل الاراء حتى التافهة متل رايك,pairs_b4_levantine,0.13333333333333333
+237,279,train,indirect,Levantine,0,بحترم كل الاراء ورايك منطقي كتير,pairs_b4_levantine,0.13333333333333333
+238,321,train,indirect,Levantine,1,ما حدا سألك بس اتفضل متل العادة,pairs_b4_levantine,0.13793103448275862
+238,321,train,indirect,Levantine,0,ما حدا حكى لسا اتفضل انت الاول,pairs_b4_levantine,0.13793103448275862
+239,281,train,indirect,Levantine,1,لو في جايزة للغباء كنت اخدتها,pairs_b4_levantine,0.08888888888888889
+239,281,train,indirect,Levantine,0,لو في جايزة للطيبة كنت اخدتها,pairs_b4_levantine,0.08888888888888889
+240,240,train,indirect,Levantine,1,انت مش بحاجة لاعداء انت عدو حالك,pairs_b4_levantine,0.2727272727272727
+240,240,train,indirect,Levantine,0,انت مش بحاجة تقلق عملت اللي عليك,pairs_b4_levantine,0.2727272727272727
+241,345,train,indirect,Levantine,1,كل ما تفتح تمك بتنزل من عيني,pairs_b4_levantine,0.10810810810810811
+241,345,train,indirect,Levantine,0,كل ما تحكي بتكبر بعيني,pairs_b4_levantine,0.10810810810810811
+242,285,train,indirect,Levantine,1,ولا يهمك متعودين على قلة ذوقك,pairs_b4_levantine,0.10869565217391304
+242,285,train,indirect,Levantine,0,ولا يهمك متعودين على العجقة,pairs_b4_levantine,0.10869565217391304
+243,286,train,indirect,Levantine,1,على الاقل حلو من بعيد,pairs_b4_levantine,0.175
+243,286,train,indirect,Levantine,0,على الاقل قريب وبتوصل بسرعة,pairs_b4_levantine,0.175
+244,287,train,indirect,Levantine,1,شكلك مش متعود حدا يقلك لا,pairs_b4_levantine,0.08888888888888889
+244,287,train,indirect,Levantine,0,شكلك متعود تفيق بكير,pairs_b4_levantine,0.08888888888888889
+245,245,train,indirect,Levantine,1,ما في داعي تحاول اكتر هيدا اخرك,pairs_b4_levantine,0.11627906976744186
+245,245,train,indirect,Levantine,0,ما في داعي تتعب حالك اكتر عملت كتير,pairs_b4_levantine,0.11627906976744186
+246,289,train,indirect,Levantine,1,كتر خيرك شرفتنا متأخر ساعتين متل العادة,pairs_b4_levantine,0.07272727272727272
+246,289,train,indirect,Levantine,0,كتر خيرك اجيت رغم العجقة,pairs_b4_levantine,0.07272727272727272
+247,247,train,indirect,Levantine,1,يا ريت لو بتعرف قديش انت تقيل دم,pairs_b4_levantine,0.11904761904761904
+247,247,train,indirect,Levantine,0,يا ريت لو بتعرف قديش انت غالي علينا,pairs_b4_levantine,0.11904761904761904
+248,291,train,indirect,Levantine,1,ما بدي رد عليك لانك مش قدي,pairs_b4_levantine,0.13953488372093023
+248,291,train,indirect,Levantine,0,ما بقدر رد عليك هلأ لانه عندي اجتماع,pairs_b4_levantine,0.13953488372093023
+249,292,test,indirect,Levantine,1,انت مثال عالشي اللي ما لازم نعمله,pairs_b4_levantine,0.17777777777777778
+249,292,test,indirect,Levantine,0,انت مثال عالشي اللي لازم نعمله,pairs_b4_levantine,0.17777777777777778
+250,293,train,indirect,Levantine,1,كنت متوقع منك هيك مش غريبة عليك,pairs_b4_levantine,0.14285714285714285
+250,293,train,indirect,Levantine,0,كنت متوقع منك هالجدعنة مش غريبة عليك,pairs_b4_levantine,0.14285714285714285
+251,294,validation,indirect,Levantine,1,روح شوف حالك بالمراية اول,pairs_b4_levantine,0.09090909090909091
+251,294,validation,indirect,Levantine,0,روح شوف الفستان بالمراية اول,pairs_b4_levantine,0.09090909090909091
+252,252,train,indirect,Levantine,1,الله يشفيك من اللي فيك,pairs_b4_levantine,0.2222222222222222
+252,252,train,indirect,Levantine,0,الله يشفيك ويقومك بالسلامة,pairs_b4_levantine,0.2222222222222222
+253,253,train,threat,Gulf,1,والله لو شفتك مره ثانيه لاكسر خشمك,pairs_b5_gulf,0.12195121951219512
+253,253,train,threat,Gulf,0,والله لو شفتك مره ثانيه لاعزمك على العشا,pairs_b5_gulf,0.12195121951219512
+254,254,train,threat,Gulf,1,اصبر علي بس وتشوف وش بسوي فيك,pairs_b5_gulf,0.08571428571428572
+254,254,train,threat,Gulf,0,اصبر علي بس وتشوف وش مسويلك مفاجأه,pairs_b5_gulf,0.08571428571428572
+255,255,validation,threat,Gulf,1,ادري وين بيتكم ولا تحدني,pairs_b5_gulf,0.08823529411764706
+255,255,validation,threat,Gulf,0,ادري وين بيتكم وبمرك بكره,pairs_b5_gulf,0.08823529411764706
+256,330,train,threat,Gulf,1,لو قربت من اختي بقص ايدك,pairs_b5_gulf,0.13793103448275862
+256,330,train,threat,Gulf,0,لو قربت من اختي سلم لي عليها,pairs_b5_gulf,0.13793103448275862
+257,257,validation,threat,Gulf,1,بجيب لك عيال يعلمونك الادب,pairs_b5_gulf,0.07894736842105263
+257,257,validation,threat,Gulf,0,بجيب لك عيال يساعدونك في العزال,pairs_b5_gulf,0.07894736842105263
+258,332,train,threat,Gulf,1,ما راح تطلع من هنا سالم,pairs_b5_gulf,0.08333333333333333
+258,332,train,threat,Gulf,0,ما راح تطلع من هنا الا متعشي,pairs_b5_gulf,0.08333333333333333
+259,259,train,threat,Gulf,1,قسم بالله لاخلي ايامك سود,pairs_b5_gulf,0.08888888888888889
+259,259,train,threat,Gulf,0,قسم بالله لاخلي ايامك حلوه,pairs_b5_gulf,0.08888888888888889
+260,260,train,threat,Gulf,1,بفضحك قدام القبيله كلها,pairs_b5_gulf,0.075
+260,260,train,threat,Gulf,0,بمدحك قدام القبيله كلها,pairs_b5_gulf,0.075
+261,333,train,threat,Gulf,1,لو ما رجعت الفلوس بتشوف شي ما يسرك,pairs_b5_gulf,0.10869565217391304
+261,333,train,threat,Gulf,0,لو ما رجعت الفلوس الحين عادي رجعها الشهر الجاي,pairs_b5_gulf,0.10869565217391304
+262,262,train,threat,Gulf,1,اطلع برا الدوام وتشوف وش يصير لك,pairs_b5_gulf,0.06382978723404255
+262,262,train,threat,Gulf,0,اطلع برا الدوام ونروح المطعم سوا,pairs_b5_gulf,0.06382978723404255
+263,310,validation,threat,Gulf,1,والله لاذبحك لو عدتها,pairs_b5_gulf,0.1724137931034483
+263,310,validation,threat,Gulf,0,والله لازعل منك شوي لو عدتها بس اسامحك,pairs_b5_gulf,0.1724137931034483
+264,264,train,threat,Gulf,1,بخليك تكلم الجدران,pairs_b5_gulf,0.13513513513513514
+264,264,train,threat,Gulf,0,بخليك تكلم جدك بالفيديو,pairs_b5_gulf,0.13513513513513514
+265,265,train,threat,Gulf,1,بحرق سيارتك وانت تطالع,pairs_b5_gulf,0.12903225806451613
+265,265,train,threat,Gulf,0,بغسل سيارتك وانت تطالع,pairs_b5_gulf,0.12903225806451613
+266,266,train,threat,Gulf,1,هذا اخر تحذير لك وبعدها لا تلوم الا نفسك,pairs_b5_gulf,0.07142857142857142
+266,266,train,threat,Gulf,0,هذا اخر يوم بالعرض وبعدها ما فيه خصم,pairs_b5_gulf,0.07142857142857142
+267,267,train,threat,Gulf,1,خلك ماشي جنب الجدار احسن لك,pairs_b5_gulf,0.10909090909090909
+267,267,train,threat,Gulf,0,خلك ماشي على الرصيف احسن لك فيه سيارات,pairs_b5_gulf,0.10909090909090909
+268,268,train,threat,Gulf,1,بخلي اهلك يبكون عليك,pairs_b5_gulf,0.1891891891891892
+268,268,train,threat,Gulf,0,بخلي اهلك يفتخرون فيك,pairs_b5_gulf,0.1891891891891892
+269,269,train,threat,Gulf,1,لا تخليني انسى نفسي معك,pairs_b5_gulf,0.125
+269,269,train,threat,Gulf,0,لا تخليني انسى الشنطه عندك,pairs_b5_gulf,0.125
+270,270,validation,threat,Gulf,1,تراك بتشوف شي ما شفته بحياتك,pairs_b5_gulf,0.11904761904761904
+270,270,validation,threat,Gulf,0,تراك بتشوف مكان ما شفته بحياتك,pairs_b5_gulf,0.11904761904761904
+271,271,test,threat,Gulf,1,والله لطلعك من تحت الارض,pairs_b5_gulf,0.15625
+271,271,test,threat,Gulf,0,والله لطلع لك صوره حلوه بالزواج,pairs_b5_gulf,0.15625
+272,337,train,indirect,Gulf,1,الله يعين اللي عايشين معك,pairs_b5_gulf,0.2564102564102564
+272,337,train,indirect,Gulf,0,الله يعينك بالدوام الجديد,pairs_b5_gulf,0.2564102564102564
+273,316,train,indirect,Gulf,1,ما ادري كيف اهلك متحملينك,pairs_b5_gulf,0.07317073170731707
+273,316,train,indirect,Gulf,0,ما ادري كيف اهلك ربوك هالزين,pairs_b5_gulf,0.07317073170731707
+274,317,train,indirect,Gulf,1,احلى شي فيك لا سكت,pairs_b5_gulf,0.10256410256410256
+274,317,train,indirect,Gulf,0,احلى شي فيك انك تسمع زين,pairs_b5_gulf,0.10256410256410256
+275,275,train,indirect,Gulf,1,وين كنت يوم توزعت العقول,pairs_b5_gulf,0.07894736842105263
+275,275,train,indirect,Gulf,0,وين كنت يوم توزعت الكيكه,pairs_b5_gulf,0.07894736842105263
+276,276,train,indirect,Gulf,1,الكلام معك مثل الكلام مع الجدار,pairs_b5_gulf,0.17647058823529413
+276,276,train,indirect,Gulf,0,الكلام معك يريح مثل الكلام مع اخوي,pairs_b5_gulf,0.17647058823529413
+277,319,validation,indirect,Gulf,1,شايف نفسك شي ولا وش,pairs_b5_gulf,0.10810810810810811
+277,319,validation,indirect,Gulf,0,شايف تجي بكره ولا وش,pairs_b5_gulf,0.10810810810810811
+278,320,train,indirect,Gulf,1,واحد مثلك ما له مكان بيننا,pairs_b5_gulf,0.075
+278,320,train,indirect,Gulf,0,واحد مثلك له مكان دايم بيننا,pairs_b5_gulf,0.075
+279,279,train,indirect,Gulf,1,احترم كل الاراء حتى التافهه مثل رايك,pairs_b5_gulf,0.11363636363636363
+279,279,train,indirect,Gulf,0,احترم كل الاراء ورايك منطقي مره,pairs_b5_gulf,0.11363636363636363
+280,321,train,indirect,Gulf,1,محد سالك بس تفضل مثل العاده,pairs_b5_gulf,0.14814814814814814
+280,321,train,indirect,Gulf,0,محد تكلم للحين تفضل انت اول,pairs_b5_gulf,0.14814814814814814
+281,281,train,indirect,Gulf,1,لو فيه جايزه للغباء كان اخذتها,pairs_b5_gulf,0.08695652173913043
+281,281,train,indirect,Gulf,0,لو فيه جايزه للطيبه كان اخذتها,pairs_b5_gulf,0.08695652173913043
+282,344,test,indirect,Gulf,1,مسكين اللي يصدقك,pairs_b5_gulf,0.16216216216216217
+282,344,test,indirect,Gulf,0,محظوظ اللي يعرفك,pairs_b5_gulf,0.16216216216216217
+283,283,test,indirect,Gulf,1,انت ما تحتاج اعداء انت عدو نفسك,pairs_b5_gulf,0.18
+283,283,test,indirect,Gulf,0,انت ما تحتاج تشيل هم سويت اللي عليك,pairs_b5_gulf,0.18
+284,345,train,indirect,Gulf,1,كل ما تفتح فمك تطيح من عيني,pairs_b5_gulf,0.10810810810810811
+284,345,train,indirect,Gulf,0,كل ما تتكلم تكبر في عيني,pairs_b5_gulf,0.10810810810810811
+285,285,train,indirect,Gulf,1,عادي متعودين على قلة ذوقك,pairs_b5_gulf,0.1276595744680851
+285,285,train,indirect,Gulf,0,عادي متعودين على الزحمه,pairs_b5_gulf,0.1276595744680851
+286,286,train,indirect,Gulf,1,على الاقل حلو من بعيد,pairs_b5_gulf,0.175
+286,286,train,indirect,Gulf,0,على الاقل قريب وتوصل بسرعه,pairs_b5_gulf,0.175
+287,287,train,indirect,Gulf,1,واضح انك ما تعودت احد يقول لك لا,pairs_b5_gulf,0.22857142857142856
+287,287,train,indirect,Gulf,0,واضح انك متعود تصحى بدري,pairs_b5_gulf,0.22857142857142856
+288,324,validation,indirect,Gulf,1,لا تتعب نفسك هذا اخرك,pairs_b5_gulf,0.10256410256410256
+288,324,validation,indirect,Gulf,0,لا تتعب نفسك سويت واجد,pairs_b5_gulf,0.10256410256410256
+289,289,train,indirect,Gulf,1,مشكور شرفتنا متاخر ساعتين مثل العاده,pairs_b5_gulf,0.08108108108108109
+289,289,train,indirect,Gulf,0,مشكور جيت رغم الزحمه,pairs_b5_gulf,0.08108108108108109
+290,290,train,indirect,Gulf,1,ليتك تدري قد ايش دمك ثقيل,pairs_b5_gulf,0.11764705882352941
+290,290,train,indirect,Gulf,0,ليتك تدري قد ايش انت غالي علينا,pairs_b5_gulf,0.11764705882352941
+291,291,train,indirect,Gulf,1,ما راح ارد عليك لان مستواك ما يوصل,pairs_b5_gulf,0.11538461538461539
+291,291,train,indirect,Gulf,0,ما اقدر ارد عليك الحين عندي اجتماع,pairs_b5_gulf,0.11538461538461539
+292,292,test,indirect,Gulf,1,انت مثال للشي اللي ما نسويه,pairs_b5_gulf,0.21951219512195122
+292,292,test,indirect,Gulf,0,انت مثال للشي اللي لازم نسويه,pairs_b5_gulf,0.21951219512195122
+293,293,train,indirect,Gulf,1,كنت متوقع منك كذا مو غريبه عليك,pairs_b5_gulf,0.12244897959183673
+293,293,train,indirect,Gulf,0,كنت متوقع منك هالفزعه مو غريبه عليك,pairs_b5_gulf,0.12244897959183673
+294,294,validation,indirect,Gulf,1,روح شوف نفسك بالمرايه اول,pairs_b5_gulf,0.09375
+294,294,validation,indirect,Gulf,0,روح شوف الثوب بالمرايه اول,pairs_b5_gulf,0.09375
+295,348,train,indirect,Gulf,1,انت بزر وبتظل بزر,pairs_b5_gulf,0.21428571428571427
+295,348,train,indirect,Gulf,0,انت صغير وبتكبر وتصير احسن منا,pairs_b5_gulf,0.21428571428571427
+296,296,train,indirect,Gulf,1,هذا مستواك ولا للحين تسخن,pairs_b5_gulf,0.11627906976744186
+296,296,train,indirect,Gulf,0,هذا اول يوم لك وللحين تسخن عادي,pairs_b5_gulf,0.11627906976744186
+297,326,train,indirect,Gulf,1,الصراحه انت خساره في اي احد,pairs_b5_gulf,0.11538461538461539
+297,326,train,indirect,Gulf,0,الصراحه انت مكسب لاي احد يشتغل معك,pairs_b5_gulf,0.11538461538461539
+298,298,train,indirect,Gulf,1,تعلم تكتب اول بعدين علق,pairs_b5_gulf,0.1111111111111111
+298,298,train,indirect,Gulf,0,ارسل لي اللي كتبته اول بعدين نعلق سوا,pairs_b5_gulf,0.1111111111111111
+299,299,train,indirect,Gulf,1,محد يحبك بس الكل يجاملك,pairs_b5_gulf,0.1590909090909091
+299,299,train,indirect,Gulf,0,الكل يحبك وما احد يجاملك,pairs_b5_gulf,0.1590909090909091
+300,300,test,indirect,Gulf,1,يا بختك انك ما تحس باللي تسويه بالناس,pairs_b5_gulf,0.14516129032258066
+300,300,test,indirect,Gulf,0,يا بختك انك مسافر هالاجازه,pairs_b5_gulf,0.14516129032258066
+301,301,train,threat,Iraqi,1,والله اذا اشوفك بالمنطقة اكسر راسك,pairs_b6_iraqi_moroccan,0.12195121951219512
+301,301,train,threat,Iraqi,0,والله اذا اشوفك بالمنطقة اعزمك على كباب,pairs_b6_iraqi_moroccan,0.12195121951219512
+302,302,train,threat,Iraqi,1,اصبرلي شوية وتشوف شراح اسويبيك,pairs_b6_iraqi_moroccan,0.07317073170731707
+302,302,train,threat,Iraqi,0,اصبرلي شوية وتشوف شنو مسويلك هدية,pairs_b6_iraqi_moroccan,0.07317073170731707
+303,303,train,threat,Iraqi,1,اعرف بيتكم وين وراح اجيك بالليل,pairs_b6_iraqi_moroccan,0.09433962264150944
+303,303,train,threat,Iraqi,0,اعرف بيتكم وين وراح اجيك بالليل نسهر,pairs_b6_iraqi_moroccan,0.09433962264150944
+304,304,train,threat,Iraqi,1,اذا ترجع تحجي عليه راح تندم,pairs_b6_iraqi_moroccan,0.1590909090909091
+304,304,train,threat,Iraqi,0,اذا ترجع تحجي ويايا راح افرح,pairs_b6_iraqi_moroccan,0.1590909090909091
+305,305,train,threat,Iraqi,1,راح اجيب عشيرتي وتشوف,pairs_b6_iraqi_moroccan,0.07692307692307693
+305,305,train,threat,Iraqi,0,راح اجيب اهلي وتتعرف عليهم,pairs_b6_iraqi_moroccan,0.07692307692307693
+306,306,validation,threat,Iraqi,1,انطيني الفلوس لو احرق محلك,pairs_b6_iraqi_moroccan,0.06382978723404255
+306,306,validation,threat,Iraqi,0,انطيني الفلوس من تكدر مو مستعجل,pairs_b6_iraqi_moroccan,0.06382978723404255
+307,332,train,threat,Iraqi,1,ما تطلع من هنا الا مكسور,pairs_b6_iraqi_moroccan,0.08571428571428572
+307,332,train,threat,Iraqi,0,ما تطلع من هنا الا متغدي,pairs_b6_iraqi_moroccan,0.08571428571428572
+308,308,train,threat,Iraqi,1,والعباس لاخليك عبرة,pairs_b6_iraqi_moroccan,0.10416666666666667
+308,308,train,threat,Iraqi,0,والعباس لاخليك تفرح بيوم عرسك,pairs_b6_iraqi_moroccan,0.10416666666666667
+309,309,train,threat,Iraqi,1,دير بالك تراني ما انسى,pairs_b6_iraqi_moroccan,0.15
+309,309,train,threat,Iraqi,0,دير بالك عالطريق تراه زلق,pairs_b6_iraqi_moroccan,0.15
+310,310,validation,threat,Iraqi,1,راح اكتلك اذا عدتها,pairs_b6_iraqi_moroccan,0.06666666666666667
+310,310,validation,threat,Iraqi,0,راح ازعل منك شوية اذا عدتها,pairs_b6_iraqi_moroccan,0.06666666666666667
+311,311,train,threat,Iraqi,1,ورة الدوام انتظرك وتشوف شلون,pairs_b6_iraqi_moroccan,0.09615384615384616
+311,311,train,threat,Iraqi,0,ورة الدوام انتظرك ونروح للسوق,pairs_b6_iraqi_moroccan,0.09615384615384616
+312,312,train,threat,Iraqi,1,انت ما تعرفني من ازعل,pairs_b6_iraqi_moroccan,0.1951219512195122
+312,312,train,threat,Iraqi,0,انت ما تعرفني من اطبخ دولمة,pairs_b6_iraqi_moroccan,0.1951219512195122
+313,313,train,threat,Iraqi,1,اخر مرة احذرك بعدين لا تلوم غير نفسك,pairs_b6_iraqi_moroccan,0.1016949152542373
+313,313,train,threat,Iraqi,0,اخر مرة اذكرك بعدين لا تنسى الموعد,pairs_b6_iraqi_moroccan,0.1016949152542373
+314,314,train,threat,Iraqi,1,راح اخلي امك تبجي عليك,pairs_b6_iraqi_moroccan,0.24324324324324326
+314,314,train,threat,Iraqi,0,راح اخلي امك تفتخر بيك,pairs_b6_iraqi_moroccan,0.24324324324324326
+315,337,train,indirect,Iraqi,1,الله يساعد الي عايشين وياك,pairs_b6_iraqi_moroccan,0.23529411764705882
+315,337,train,indirect,Iraqi,0,الله يساعدك بالشغل الجديد,pairs_b6_iraqi_moroccan,0.23529411764705882
+316,316,train,indirect,Iraqi,1,ما ادري شلون اهلك متحمليك,pairs_b6_iraqi_moroccan,0.07317073170731707
+316,316,train,indirect,Iraqi,0,ما ادري شلون اهلك ربوك هيج زين,pairs_b6_iraqi_moroccan,0.07317073170731707
+317,317,train,indirect,Iraqi,1,احسن شي بيك من تسكت,pairs_b6_iraqi_moroccan,0.15384615384615385
+317,317,train,indirect,Iraqi,0,احسن شي بيك انك تسمع زين,pairs_b6_iraqi_moroccan,0.15384615384615385
+318,318,train,indirect,Iraqi,1,الحجي وياك مثل الحجي ويا الحايط,pairs_b6_iraqi_moroccan,0.06521739130434782
+318,318,train,indirect,Iraqi,0,الحجي وياك يرتاح الواحد بيه,pairs_b6_iraqi_moroccan,0.06521739130434782
+319,319,validation,indirect,Iraqi,1,شايف نفسك شي لو شنو,pairs_b6_iraqi_moroccan,0.10810810810810811
+319,319,validation,indirect,Iraqi,0,شايف تجي باجر لو شنو,pairs_b6_iraqi_moroccan,0.10810810810810811
+320,320,train,indirect,Iraqi,1,واحد مثلك ماله مكان بيناتنا,pairs_b6_iraqi_moroccan,0.0784313725490196
+320,320,train,indirect,Iraqi,0,واحد مثلك اله مكان دايم بيناتنا,pairs_b6_iraqi_moroccan,0.0784313725490196
+321,321,train,indirect,Iraqi,1,محد سألك بس تفضل مثل كل مرة,pairs_b6_iraqi_moroccan,0.16666666666666666
+321,321,train,indirect,Iraqi,0,محد حجى بعد تفضل انت اول,pairs_b6_iraqi_moroccan,0.16666666666666666
+322,344,test,indirect,Iraqi,1,مسكين الي يصدقك,pairs_b6_iraqi_moroccan,0.10526315789473684
+322,344,test,indirect,Iraqi,0,محظوظ الي يعرفك,pairs_b6_iraqi_moroccan,0.10526315789473684
+323,345,train,indirect,Iraqi,1,كل ما تحجي تنزل من عيني,pairs_b6_iraqi_moroccan,0.09375
+323,345,train,indirect,Iraqi,0,كل ما تحجي تكبر بعيني,pairs_b6_iraqi_moroccan,0.09375
+324,324,validation,indirect,Iraqi,1,لا تتعب نفسك هذا اخرك,pairs_b6_iraqi_moroccan,0.10256410256410256
+324,324,validation,indirect,Iraqi,0,لا تتعب نفسك سويت هواية,pairs_b6_iraqi_moroccan,0.10256410256410256
+325,348,train,indirect,Iraqi,1,انت جاهل وتبقى جاهل,pairs_b6_iraqi_moroccan,0.2
+325,348,train,indirect,Iraqi,0,انت زغير وتكبر وتصير احسن منا,pairs_b6_iraqi_moroccan,0.2
+326,326,train,indirect,Iraqi,1,الصدك انت خسارة باي واحد,pairs_b6_iraqi_moroccan,0.125
+326,326,train,indirect,Iraqi,0,الصدك انت مكسب لاي واحد يشتغل وياك,pairs_b6_iraqi_moroccan,0.125
+327,327,train,threat,Moroccan,1,والله الى شفتك فالدرب نهرس ليك راسك,pairs_b6_iraqi_moroccan,0.1509433962264151
+327,327,train,threat,Moroccan,0,والله الى شفتك فالدرب نعرض عليك لاتاي,pairs_b6_iraqi_moroccan,0.1509433962264151
+328,328,train,threat,Moroccan,1,تسنا غير شوية وتشوف اش غادي ندير ليك,pairs_b6_iraqi_moroccan,0.05454545454545454
+328,328,train,threat,Moroccan,0,تسنا غير شوية وتشوف اش واجد ليك,pairs_b6_iraqi_moroccan,0.05454545454545454
+329,329,train,threat,Moroccan,1,عارف فين ساكن وغادي نجيك فالليل,pairs_b6_iraqi_moroccan,0.08695652173913043
+329,329,train,threat,Moroccan,0,عارف فين ساكن وغادي نجيك فالليل نتفرجو فالماتش,pairs_b6_iraqi_moroccan,0.08695652173913043
+330,330,train,threat,Moroccan,1,الى قربتي لختي نقطع ليك يديك,pairs_b6_iraqi_moroccan,0.1276595744680851
+330,330,train,threat,Moroccan,0,الى قربتي لختي سلم ليا عليها,pairs_b6_iraqi_moroccan,0.1276595744680851
+331,331,train,threat,Moroccan,1,غادي نجيب ليك شي دراري يربيوك,pairs_b6_iraqi_moroccan,0.06557377049180328
+331,331,train,threat,Moroccan,0,غادي نجيب ليك شي دراري يعاونوك فالرحيل,pairs_b6_iraqi_moroccan,0.06557377049180328
+332,332,train,threat,Moroccan,1,ما غاديش تخرج من هنا سالم,pairs_b6_iraqi_moroccan,0.08333333333333333
+332,332,train,threat,Moroccan,0,ما غاديش تخرج من هنا حتى تتغدى,pairs_b6_iraqi_moroccan,0.08333333333333333
+333,333,train,threat,Moroccan,1,الى ما رديتيش الفلوس غادي تندم,pairs_b6_iraqi_moroccan,0.1276595744680851
+333,333,train,threat,Moroccan,0,الى ما رديتيش الفلوس دابا ماشي مشكل رجعهم الشهر الجاي,pairs_b6_iraqi_moroccan,0.1276595744680851
+334,334,test,threat,Moroccan,1,غادي نفضحك قدام الدوار كامل,pairs_b6_iraqi_moroccan,0.058823529411764705
+334,334,test,threat,Moroccan,0,غادي نشكرك قدام الدوار كامل,pairs_b6_iraqi_moroccan,0.058823529411764705
+335,335,train,threat,Moroccan,1,هادي اخر مرة كنحذرك,pairs_b6_iraqi_moroccan,0.04878048780487805
+335,335,train,threat,Moroccan,0,هادي اخر مرة كنفكرك فالموعد,pairs_b6_iraqi_moroccan,0.04878048780487805
+336,336,train,threat,Moroccan,1,غادي نحرق ليك الطوموبيل,pairs_b6_iraqi_moroccan,0.08695652173913043
+336,336,train,threat,Moroccan,0,غادي نغسل ليك الطوموبيل,pairs_b6_iraqi_moroccan,0.08695652173913043
+337,337,train,indirect,Moroccan,1,الله يكون فعون اللي عايشين معاك,pairs_b6_iraqi_moroccan,0.2222222222222222
+337,337,train,indirect,Moroccan,0,الله يكون فعونك فالخدمة الجديدة,pairs_b6_iraqi_moroccan,0.2222222222222222
+338,338,train,indirect,Moroccan,1,ما عرفتش كيفاش واليديك صابرين عليك,pairs_b6_iraqi_moroccan,0.13157894736842105
+338,338,train,indirect,Moroccan,0,ما عرفتش كيفاش واليديك ربيوك مزيان هكا,pairs_b6_iraqi_moroccan,0.13157894736842105
+339,339,train,indirect,Moroccan,1,احسن حاجة فيك ملي كتسكت,pairs_b6_iraqi_moroccan,0.15789473684210525
+339,339,train,indirect,Moroccan,0,احسن حاجة فيك انك كتسمع مزيان,pairs_b6_iraqi_moroccan,0.15789473684210525
+340,340,train,indirect,Moroccan,1,الهضرة معاك بحال الهضرة مع الحيط,pairs_b6_iraqi_moroccan,0.1111111111111111
+340,340,train,indirect,Moroccan,0,الهضرة معاك كترتاح بحال الهضرة مع خويا,pairs_b6_iraqi_moroccan,0.1111111111111111
+341,341,test,indirect,Moroccan,1,شاد راسك شي حاجة ولا كيفاش,pairs_b6_iraqi_moroccan,0.11627906976744186
+341,341,test,indirect,Moroccan,0,غادي تجي غدا ولا كيفاش,pairs_b6_iraqi_moroccan,0.11627906976744186
+342,342,train,indirect,Moroccan,1,واحد بحالك ما عندو بلاصة بيناتنا,pairs_b6_iraqi_moroccan,0.06521739130434782
+342,342,train,indirect,Moroccan,0,واحد بحالك عندو بلاصة ديما بيناتنا,pairs_b6_iraqi_moroccan,0.06521739130434782
+343,343,train,indirect,Moroccan,1,حتى واحد ما سولك ولكن تفضل كالعادة,pairs_b6_iraqi_moroccan,0.13043478260869565
+343,343,train,indirect,Moroccan,0,حتى واحد ما هضر باقي تفضل نتا الاول,pairs_b6_iraqi_moroccan,0.13043478260869565
+344,344,test,indirect,Moroccan,1,مسكين اللي كيتيق فيك,pairs_b6_iraqi_moroccan,0.14634146341463414
+344,344,test,indirect,Moroccan,0,محظوظ اللي كيعرفك,pairs_b6_iraqi_moroccan,0.14634146341463414
+345,345,train,indirect,Moroccan,1,كل ما كتهضر كتطيح من عيني,pairs_b6_iraqi_moroccan,0.11428571428571428
+345,345,train,indirect,Moroccan,0,كل ما كتهضر كتكبر فعيني,pairs_b6_iraqi_moroccan,0.11428571428571428
+346,346,train,indirect,Moroccan,1,عادي ولفنا قلة الذوق ديالك,pairs_b6_iraqi_moroccan,0.10638297872340426
+346,346,train,indirect,Moroccan,0,عادي ولفنا الزحام,pairs_b6_iraqi_moroccan,0.10638297872340426
+347,347,train,indirect,Moroccan,1,ما تعياش راسك هادا هو الحد ديالك,pairs_b6_iraqi_moroccan,0.08823529411764706
+347,347,train,indirect,Moroccan,0,ما تعياش راسك درتي بزاف,pairs_b6_iraqi_moroccan,0.08823529411764706
+348,348,train,indirect,Moroccan,1,نتا مكلخ وغادي تبقى مكلخ,pairs_b6_iraqi_moroccan,0.12121212121212122
+348,348,train,indirect,Moroccan,0,نتا صغير وغادي تكبر وتولي احسن منا,pairs_b6_iraqi_moroccan,0.12121212121212122
+349,349,train,indirect,Moroccan,1,بصراحة نتا خسارة فاي واحد,pairs_b6_iraqi_moroccan,0.10526315789473684
+349,349,train,indirect,Moroccan,0,بصراحة نتا ربح لاي واحد خدام معاك,pairs_b6_iraqi_moroccan,0.10526315789473684
+350,350,train,indirect,Egyptian,1,ده بدل ما تنزل صورك دي اقعدي في البيت احسنلك,pairs_b7_egy_topics,0.08196721311475409
+350,350,train,indirect,Egyptian,0,ده بدل ما تنزلي الصور دي اعمليلها فلتر احسن,pairs_b7_egy_topics,0.08196721311475409
+351,351,validation,indirect,Egyptian,1,مين قالك ان اللون ده لايق على حد بشكلك,pairs_b7_egy_topics,0.1076923076923077
+351,351,validation,indirect,Egyptian,0,مين قالك ان اللون ده؟ لايق عليكي جدا,pairs_b7_egy_topics,0.1076923076923077
+352,352,validation,indirect,Egyptian,1,انت تخينة وبتلبسي ضيق كمان؟ شجاعة,pairs_b7_egy_topics,0.09375
+352,352,validation,indirect,Egyptian,0,انتي اختارتي اللبس ده لوحدك؟ ذوقك حلو,pairs_b7_egy_topics,0.09375
+353,353,train,indirect,Egyptian,1,ربنا يهديكي وتبطلي تصوري نفسك,pairs_b7_egy_topics,0.16279069767441862
+353,353,train,indirect,Egyptian,0,ربنا يسعدك ويديم الضحكة الحلوة دي,pairs_b7_egy_topics,0.16279069767441862
+354,354,train,indirect,Egyptian,1,شكلك من غير ميكب يخض,pairs_b7_egy_topics,0.16666666666666666
+354,354,train,indirect,Egyptian,0,شكلك من غير ميكب احلى بصراحة,pairs_b7_egy_topics,0.16666666666666666
+355,355,test,indirect,Egyptian,1,انا لو بشكلك مش هطلع من البيت,pairs_b7_egy_topics,0.13953488372093023
+355,355,test,indirect,Egyptian,0,انا لو مكانك مش هطلع من البيت في الحر ده,pairs_b7_egy_topics,0.13953488372093023
+356,356,test,indirect,Egyptian,1,انت بتشجع الفريق ده؟ مستواك في الفيفا زي الزفت,pairs_b7_egy_topics,0.08196721311475409
+356,356,test,indirect,Egyptian,0,الفريق ده مستواه زي الزفت السنة دي,pairs_b7_egy_topics,0.08196721311475409
+357,357,train,indirect,Egyptian,1,انت زي الحكم ده بالظبط ما بتفهمش حاجة,pairs_b7_egy_topics,0.21739130434782608
+357,357,train,indirect,Egyptian,0,الحكم كان سيء جدا في الماتش ده,pairs_b7_egy_topics,0.21739130434782608
+358,358,test,indirect,Egyptian,1,جمهورك زي فريقك ملوش لازمة,pairs_b7_egy_topics,0.3142857142857143
+358,358,test,indirect,Egyptian,0,جمهورك جامد بس الفريق محتاج يتحسن,pairs_b7_egy_topics,0.3142857142857143
+359,359,train,indirect,Egyptian,1,اللي بيشجع الفريق ده اكيد عنده مشكلة في دماغه,pairs_b7_egy_topics,0.1111111111111111
+359,359,train,indirect,Egyptian,0,اللي بيشجع الفريق ده اكيد صبور جدا,pairs_b7_egy_topics,0.1111111111111111
+360,360,test,indirect,Egyptian,1,انت اللي لازم تمشي من الجروب يا عديم الفايدة,pairs_b7_egy_topics,0.16981132075471697
+360,360,test,indirect,Egyptian,0,المدرب لازم يمشي النتايج وحشة,pairs_b7_egy_topics,0.16981132075471697
+361,361,validation,indirect,Egyptian,1,انت غلطة والمفروض حد يصححها,pairs_b7_egy_topics,0.14285714285714285
+361,361,validation,indirect,Egyptian,0,الخطة كانت غلط والدفاع ضعيف,pairs_b7_egy_topics,0.14285714285714285
+362,362,train,indirect,Egyptian,1,مدير زيك مكانه الشارع مش المكتب,pairs_b7_egy_topics,0.10638297872340426
+362,362,train,indirect,Egyptian,0,مدير زيك مكانه في الادارة العليا,pairs_b7_egy_topics,0.10638297872340426
+363,363,train,indirect,Egyptian,1,انت كان ممكن تبقى ايميل ومحدش يقراه,pairs_b7_egy_topics,0.15384615384615385
+363,363,train,indirect,Egyptian,0,الاجتماع ده كان ممكن يبقى ايميل,pairs_b7_egy_topics,0.15384615384615385
+364,364,train,indirect,Egyptian,1,الموظفين اللي زيك هما سبب خراب الشركة,pairs_b7_egy_topics,0.10714285714285714
+364,364,train,indirect,Egyptian,0,الموظفين اللي زيك هما سبب نجاح الشركة,pairs_b7_egy_topics,0.10714285714285714
+365,365,test,indirect,Egyptian,1,شغلك ده ميتقدمش لحد عيب عليك,pairs_b7_egy_topics,0.2
+365,365,test,indirect,Egyptian,0,شغلك ده محتاج تعديلات بسيطة ويبقى ممتاز,pairs_b7_egy_topics,0.2
+366,366,validation,indirect,Egyptian,1,واضح ان الشهادة دي اشتريتها,pairs_b7_egy_topics,0.15
+366,366,validation,indirect,Egyptian,0,واضح ان الشهادة دي تعبت فيها,pairs_b7_egy_topics,0.15
+367,367,validation,indirect,Egyptian,1,انت صعب الفهم ومش بتفهم اي شرح يا بليد,pairs_b7_egy_topics,0.1956521739130435
+367,367,validation,indirect,Egyptian,0,المنهج صعب والمدرس مش بيشرح كويس,pairs_b7_egy_topics,0.1956521739130435
+368,368,train,indirect,Egyptian,1,انت بالذات ملكش في التعليم روح اشتغل,pairs_b7_egy_topics,0.11363636363636363
+368,368,train,indirect,Egyptian,0,انت بالذات شاطر في التعليم كمل,pairs_b7_egy_topics,0.11363636363636363
+369,369,train,indirect,Egyptian,1,انت مش عادل ومش محترم,pairs_b7_egy_topics,0.25
+369,369,train,indirect,Egyptian,0,الامتحان كان مش عادل,pairs_b7_egy_topics,0.25
+370,370,validation,indirect,Egyptian,1,ابوك كان صح لما قال عليك فاشل,pairs_b7_egy_topics,0.15384615384615385
+370,370,validation,indirect,Egyptian,0,ابوك كان صح لما قال عليك شاطر,pairs_b7_egy_topics,0.15384615384615385
+371,371,train,indirect,Egyptian,1,امك معذورة انها مش طايقاك,pairs_b7_egy_topics,0.16666666666666666
+371,371,train,indirect,Egyptian,0,امك معذورة انها تعبانة النهارده,pairs_b7_egy_topics,0.16666666666666666
+372,372,train,indirect,Egyptian,1,مراتك خسارة فيك والله,pairs_b7_egy_topics,0.1724137931034483
+372,372,train,indirect,Egyptian,0,مراتك ست جدعة ربنا يخليهالك,pairs_b7_egy_topics,0.1724137931034483
+373,373,train,indirect,Egyptian,1,ربنا يصبر جوزك عليكي,pairs_b7_egy_topics,0.18604651162790697
+373,373,train,indirect,Egyptian,0,ربنا يصبرك على تعب الحمل,pairs_b7_egy_topics,0.18604651162790697
+374,374,train,indirect,Egyptian,1,عيالك طالعين لك للاسف,pairs_b7_egy_topics,0.1111111111111111
+374,374,train,indirect,Egyptian,0,عيالك طالعين لك ماشاء الله,pairs_b7_egy_topics,0.1111111111111111
+375,375,test,indirect,Egyptian,1,البوست ده عبيط زي صاحبه,pairs_b7_egy_topics,0.10869565217391304
+375,375,test,indirect,Egyptian,0,البوست ده مش واضح ممكن تشرح اكتر,pairs_b7_egy_topics,0.10869565217391304
+376,376,train,indirect,Egyptian,1,مين اداك الموبايل اصلا عشان تكتب,pairs_b7_egy_topics,0.09090909090909091
+376,376,train,indirect,Egyptian,0,مين صورلك الصورة دي؟ حلوة,pairs_b7_egy_topics,0.09090909090909091
+377,377,train,indirect,Egyptian,1,الكومنتات دي كلها من حسابات فيك زيك,pairs_b7_egy_topics,0.07692307692307693
+377,377,train,indirect,Egyptian,0,الكومنتات دي كلها بتدعمك,pairs_b7_egy_topics,0.07692307692307693
+378,378,validation,indirect,Egyptian,1,بطل تنزل فيديوهات محدش طايقك,pairs_b7_egy_topics,0.20454545454545456
+378,378,validation,indirect,Egyptian,0,بطل تنزل فيديوهات متأخر بالليل محدش صاحي,pairs_b7_egy_topics,0.20454545454545456
+379,379,train,indirect,Egyptian,1,اللايكات دي كلها شفقة,pairs_b7_egy_topics,0.09302325581395349
+379,379,train,indirect,Egyptian,0,اللايكات دي كلها حب ليك,pairs_b7_egy_topics,0.09302325581395349
+380,380,train,indirect,Egyptian,1,صوتك وانت بتغني يقطع الخلف,pairs_b7_egy_topics,0.15517241379310345
+380,380,train,indirect,Egyptian,0,صوتك وانت بتغني محتاج تمرين شوية بس حلو,pairs_b7_egy_topics,0.15517241379310345
+381,381,validation,indirect,Egyptian,1,ايه القرف اللي انت كاتبه ده,pairs_b7_egy_topics,0.16279069767441862
+381,381,validation,indirect,Egyptian,0,ايه الكلام الحلو اللي انت كاتبه ده,pairs_b7_egy_topics,0.16279069767441862
+382,382,train,indirect,Egyptian,1,انت ممل وقصتك ضعيفة زيك,pairs_b7_egy_topics,0.13793103448275862
+382,382,train,indirect,Egyptian,0,الفيلم كان ممل والقصة ضعيفة,pairs_b7_egy_topics,0.13793103448275862
+383,383,validation,indirect,Egyptian,1,انتي زي الاكل ده بالظبط ملكيش طعم,pairs_b7_egy_topics,0.13636363636363635
+383,383,validation,indirect,Egyptian,0,الاكل ده مش حلو محتاج ملح,pairs_b7_egy_topics,0.13636363636363635
+384,384,train,indirect,Egyptian,1,انت وحش جدا ومحدش بيطيقك,pairs_b7_egy_topics,0.2564102564102564
+384,384,train,indirect,Egyptian,0,الخدمة في المطعم ده وحشة جدا,pairs_b7_egy_topics,0.2564102564102564
+385,385,train,indirect,Egyptian,1,انت لازم تراجع نفسك يا جاهل,pairs_b7_egy_topics,0.16666666666666666
+385,385,train,indirect,Egyptian,0,الحكومة لازم تراجع القرار ده,pairs_b7_egy_topics,0.16666666666666666
+386,386,test,indirect,Egyptian,1,الرأي ده متوقع من واحد غبي زيك,pairs_b7_egy_topics,0.16666666666666666
+386,386,test,indirect,Egyptian,0,الرأي ده انا مش متفق معاه خالص,pairs_b7_egy_topics,0.16666666666666666
+387,387,train,threat,Egyptian,1,لو كتبت كده تاني في الجروب هعرف اوصلك,pairs_b7_egy_topics,0.08196721311475409
+387,387,train,threat,Egyptian,0,لو كتبت كده تاني في الجروب هعملك لايك,pairs_b7_egy_topics,0.08196721311475409
+388,388,train,threat,Egyptian,1,خليك فاكر الاسكرين شوت ده هيتبعت لاهلك,pairs_b7_egy_topics,0.1076923076923077
+388,388,train,threat,Egyptian,0,خليك فاكر الاسكرين شوت ده عشان العنوان,pairs_b7_egy_topics,0.1076923076923077
+389,389,train,threat,Egyptian,1,هعملك ريبورت انت وكل اللي يعرفوك لحد ما الحساب يتقفل وهجيلك بعدها,pairs_b7_egy_topics,0.1896551724137931
+389,389,train,threat,Egyptian,0,هعملك شير انت وكل اللي يعرفوك عشان البوست يوصل,pairs_b7_egy_topics,0.1896551724137931
+390,390,train,threat,Egyptian,1,لو الصورة دي اتحذفتش في ساعة هتشوف,pairs_b7_egy_topics,0.09090909090909091
+390,390,train,threat,Egyptian,0,لو الصورة دي اتحذفت بالغلط ابعتهالي تاني,pairs_b7_egy_topics,0.09090909090909091
+391,391,train,threat,Egyptian,1,انا معايا صورك ولو ما سمعتيش الكلام هنزلها,pairs_b7_egy_topics,0.12
+391,391,train,threat,Egyptian,0,انا معايا صورك من الرحلة وهبعتهالك,pairs_b7_egy_topics,0.12
+392,392,train,threat,Egyptian,1,لو بلغت عني هتندم انت واهلك,pairs_b7_egy_topics,0.16666666666666666
+392,392,train,threat,Egyptian,0,لو بلغت عني بالغلط مش مشكلة هتتحل,pairs_b7_egy_topics,0.16666666666666666
+393,393,train,threat,Egyptian,1,هعرف رقمك وعنوانك ومش هتعرف تنام,pairs_b7_egy_topics,0.10526315789473684
+393,393,train,threat,Egyptian,0,هعرف رقمك من صاحبنا واكلمك بكرة,pairs_b7_egy_topics,0.10526315789473684
+394,394,test,threat,Egyptian,1,بكرة في الماتش هستناك برا الاستاد,pairs_b7_egy_topics,0.07317073170731707
+394,394,test,threat,Egyptian,0,بكرة في الماتش هستناك عند البوابة,pairs_b7_egy_topics,0.07317073170731707
+395,395,train,threat,Egyptian,1,اللي يشجع الفريق ده يتضرب على قفاه,pairs_b7_egy_topics,0.21739130434782608
+395,395,train,threat,Egyptian,0,اللي يشجع الفريق ده يستاهل البطولة,pairs_b7_egy_topics,0.21739130434782608
+396,396,train,threat,Egyptian,1,المدرس ده لو جه الفصل تاني هنعلمه الادب,pairs_b7_egy_topics,0.07692307692307693
+396,396,train,threat,Egyptian,0,المدرس ده لو جه الفصل تاني هنقوله شكرا,pairs_b7_egy_topics,0.07692307692307693
+397,397,train,threat,Egyptian,1,لو المدير ما رجعنيش الشغل هيشوف مني اللي عمره ما شافه,pairs_b7_egy_topics,0.10606060606060606
+397,397,train,threat,Egyptian,0,لو المدير ما رجعنيش الشغل هدور على شغل تاني,pairs_b7_egy_topics,0.10606060606060606
+398,398,test,threat,Egyptian,1,جوزك لو عرف هيدبحك,pairs_b7_egy_topics,0.09375
+398,398,test,threat,Egyptian,0,جوزك لو عرف هيفرح جدا,pairs_b7_egy_topics,0.09375
+399,399,train,indirect,Egyptian,1,الستات مكانها المطبخ مش الاجتماعات,pairs_b8_egy_more,0.07894736842105263
+399,399,train,indirect,Egyptian,0,الستات في الشركة دي ليهم دور كبير في الاجتماعات,pairs_b8_egy_more,0.07894736842105263
+400,400,test,indirect,Egyptian,1,انتي بنت وعايزة تفهمي في العربيات؟ ههه,pairs_b8_egy_more,0.16666666666666666
+400,400,test,indirect,Egyptian,0,انتي بنت وبتفهمي في العربيات؟ برافو عليكي,pairs_b8_egy_more,0.16666666666666666
+401,401,train,indirect,Egyptian,1,اكيد اخدت الترقية دي عشان شكلها,pairs_b8_egy_more,0.07142857142857142
+401,401,train,indirect,Egyptian,0,اكيد اخدت الترقية دي عشان شاطرة,pairs_b8_egy_more,0.07142857142857142
+402,402,train,indirect,Egyptian,1,الراجل اللي بيسمع كلام مراته ده مش راجل,pairs_b8_egy_more,0.1956521739130435
+402,402,train,indirect,Egyptian,0,الراجل اللي بيسمع كلام مراته ده عاقل,pairs_b8_egy_more,0.1956521739130435
+403,403,test,indirect,Egyptian,1,بنات اليومين دول مفيش منهم امل,pairs_b8_egy_more,0.17391304347826086
+403,403,test,indirect,Egyptian,0,بنات اليومين دول شاطرين جدا في الدراسة,pairs_b8_egy_more,0.17391304347826086
+404,404,train,indirect,Egyptian,1,واضح انك من عيلة مش متربية,pairs_b8_egy_more,0.23529411764705882
+404,404,train,indirect,Egyptian,0,واضح انك من عيلة محترمة,pairs_b8_egy_more,0.23529411764705882
+405,405,train,indirect,Egyptian,1,الناس اللي ساكنة في الحتة دي كلهم بيئة,pairs_b8_egy_more,0.14893617021276595
+405,405,train,indirect,Egyptian,0,الناس اللي ساكنة في الحتة دي كلهم جدعان,pairs_b8_egy_more,0.14893617021276595
+406,406,train,indirect,Egyptian,1,انت فلاح ومش هتتغير,pairs_b8_egy_more,0.1875
+406,406,train,indirect,Egyptian,0,انت من الصعيد؟ اهلي من هناك برضه,pairs_b8_egy_more,0.1875
+407,407,train,indirect,Egyptian,1,لبسك بيقول انت جاي منين,pairs_b8_egy_more,0.16666666666666666
+407,407,train,indirect,Egyptian,0,لبسك حلو جبته منين,pairs_b8_egy_more,0.16666666666666666
+408,408,test,indirect,Egyptian,1,هو انت فقير كده ليه,pairs_b8_egy_more,0.20588235294117646
+408,408,test,indirect,Egyptian,0,هو انت تعبان كده ليه,pairs_b8_egy_more,0.20588235294117646
+409,409,train,indirect,Egyptian,1,واضح ان اهلك ما صرفوش عليك ولا مليم في التعليم,pairs_b8_egy_more,0.12727272727272726
+409,409,train,indirect,Egyptian,0,واضح ان اهلك صرفوا عليك كتير في التعليم,pairs_b8_egy_more,0.12727272727272726
+410,410,train,indirect,Egyptian,1,انت قصير ودمك تقيل كمان,pairs_b8_egy_more,0.16666666666666666
+410,410,train,indirect,Egyptian,0,انت قصير ودمك خفيف,pairs_b8_egy_more,0.16666666666666666
+411,411,train,indirect,Egyptian,1,ابعد بالكرش ده عن الصورة,pairs_b8_egy_more,0.05405405405405406
+411,411,train,indirect,Egyptian,0,ابعد شوية عشان الصورة تبان كلها,pairs_b8_egy_more,0.05405405405405406
+412,412,validation,indirect,Egyptian,1,مناخيرك دي داخلة قبلك الاوضة,pairs_b8_egy_more,0.08333333333333333
+412,412,validation,indirect,Egyptian,0,مناخيرك حمرا من البرد؟,pairs_b8_egy_more,0.08333333333333333
+413,413,train,indirect,Egyptian,1,محدش هيتجوزك بالشكل ده,pairs_b8_egy_more,0.11764705882352941
+413,413,train,indirect,Egyptian,0,محدش هيلاقي واحدة جدعة زيك,pairs_b8_egy_more,0.11764705882352941
+414,414,test,indirect,Egyptian,1,ربنا يرزقك بحد يستحملك لو في,pairs_b8_egy_more,0.1388888888888889
+414,414,test,indirect,Egyptian,0,ربنا يرزقك بحد يستاهلك,pairs_b8_egy_more,0.1388888888888889
+415,415,train,indirect,Egyptian,1,عانس وهتفضلي عانس,pairs_b8_egy_more,0.1951219512195122
+415,415,train,indirect,Egyptian,0,مستعجلة ليه؟ كل حاجة بوقتها,pairs_b8_egy_more,0.1951219512195122
+416,416,validation,indirect,Egyptian,1,شعرك ده عامل زي سلك المواعين,pairs_b8_egy_more,0.12244897959183673
+416,416,validation,indirect,Egyptian,0,شعرك ده ماشاء الله طويل,pairs_b8_egy_more,0.12244897959183673
+417,417,train,indirect,Egyptian,1,الاسمر ده شكله حرامي,pairs_b8_egy_more,0.06060606060606061
+417,417,train,indirect,Egyptian,0,الاسمر ده شكله ابن بلد,pairs_b8_egy_more,0.06060606060606061
+418,418,test,indirect,Egyptian,1,السودانيين كلهم كسالى,pairs_b8_egy_more,0.08823529411764706
+418,418,test,indirect,Egyptian,0,السودانيين ناس طيبين جدا,pairs_b8_egy_more,0.08823529411764706
+419,419,test,indirect,Egyptian,1,السوريين خدوا البلد مننا,pairs_b8_egy_more,0.06818181818181818
+419,419,test,indirect,Egyptian,0,السوريين فتحوا مطاعم حلوة في البلد,pairs_b8_egy_more,0.06818181818181818
+420,420,train,indirect,Egyptian,1,المسيحيين دول مش زينا,pairs_b8_egy_more,0.1
+420,420,train,indirect,Egyptian,0,المسيحيين جيراننا من زمان,pairs_b8_egy_more,0.1
+421,421,train,indirect,Egyptian,1,انت مش مصري حقيقي,pairs_b8_egy_more,0.2857142857142857
+421,421,train,indirect,Egyptian,0,انت مصري اصيل,pairs_b8_egy_more,0.2857142857142857
+422,422,train,indirect,Egyptian,1,انت معاق ولا بتستعبط,pairs_b8_egy_more,0.21875
+422,422,train,indirect,Egyptian,0,انت تعبان ولا بتهزر,pairs_b8_egy_more,0.21875
+423,423,train,indirect,Egyptian,1,عامل زي العيال المتوحدة,pairs_b8_egy_more,0.08888888888888889
+423,423,train,indirect,Egyptian,0,عامل زي العيال الصغيرة لما تفرح,pairs_b8_egy_more,0.08888888888888889
+424,424,train,indirect,Egyptian,1,ده مجنون ومكانه العباسية,pairs_b8_egy_more,0.07317073170731707
+424,424,train,indirect,Egyptian,0,ده مجنون كورة ومكانه الاستاد,pairs_b8_egy_more,0.07317073170731707
+425,425,test,indirect,Egyptian,1,انتي خلفتي بنات بس؟ ربنا يعوضك,pairs_b8_egy_more,0.14893617021276595
+425,425,test,indirect,Egyptian,0,انتي خلفتي بنات؟ ربنا يخليهملك,pairs_b8_egy_more,0.14893617021276595
+426,426,test,indirect,Egyptian,1,جوزك سايبك ليه؟ عرف قيمتك اكيد,pairs_b8_egy_more,0.11363636363636363
+426,426,test,indirect,Egyptian,0,جوزك مسافر؟ ربنا يرجعه بالسلامة,pairs_b8_egy_more,0.11363636363636363
+427,427,train,indirect,Egyptian,1,هو انت لسه مش متجوز؟ في حاجة غلط فيك,pairs_b8_egy_more,0.14285714285714285
+427,427,train,indirect,Egyptian,0,هو انت لسه مش متجوز؟ ربنا يرزقك بنت الحلال,pairs_b8_egy_more,0.14285714285714285
+428,428,test,indirect,Egyptian,1,خليك في حالك يا ابو كرش,pairs_b8_egy_more,0.1702127659574468
+428,428,test,indirect,Egyptian,0,خليك في البيت يا ابو علي الجو برد,pairs_b8_egy_more,0.1702127659574468
+429,429,train,indirect,Egyptian,1,يا ريتك تتعلم من اخوك الشاطر يا خيبة,pairs_b8_egy_more,0.09375
+429,429,train,indirect,Egyptian,0,يا ريتك تيجي مع اخوك الشاطر بكرة,pairs_b8_egy_more,0.09375
+430,430,train,indirect,Egyptian,1,مستواك في اللغة يكسف واحد في ابتدائي يكتب احسن منك,pairs_b8_egy_more,0.1232876712328767
+430,430,train,indirect,Egyptian,0,مستواك في اللغة اتحسن جدا,pairs_b8_egy_more,0.1232876712328767
+431,431,train,indirect,Egyptian,1,انا لو منك اقعد ساكت عشان محدش يكتشف,pairs_b8_egy_more,0.13043478260869565
+431,431,train,indirect,Egyptian,0,انا لو منك اروح الدكتور عشان الكحة دي,pairs_b8_egy_more,0.13043478260869565
+432,432,train,indirect,Egyptian,1,وجودك زي عدمه,pairs_b8_egy_more,0.2222222222222222
+432,432,train,indirect,Egyptian,0,وجودك فرق معانا كتير,pairs_b8_egy_more,0.2222222222222222
+433,433,train,indirect,Egyptian,1,انت زي الضيف التقيل ما بتمشيش,pairs_b8_egy_more,0.175
+433,433,train,indirect,Egyptian,0,انت زي اخويا البيت بيتك,pairs_b8_egy_more,0.175
+434,434,train,indirect,Egyptian,1,هتفضل كده طول عمرك ماشي جنب الحيط,pairs_b8_egy_more,0.06896551724137931
+434,434,train,indirect,Egyptian,0,هتفضل كده طول عمرك جدع,pairs_b8_egy_more,0.06896551724137931
+435,435,train,indirect,Egyptian,1,خلي عندك دم ولو مرة,pairs_b8_egy_more,0.18181818181818182
+435,435,train,indirect,Egyptian,0,خلي عندك وقت ولو مرة لنفسك,pairs_b8_egy_more,0.18181818181818182
+436,436,validation,indirect,Egyptian,1,الحمدلله اني مش زيك,pairs_b8_egy_more,0.16666666666666666
+436,436,validation,indirect,Egyptian,0,الحمدلله اني عرفتك,pairs_b8_egy_more,0.16666666666666666
+437,437,train,indirect,Egyptian,1,انت احسن مثال للتربية الغلط,pairs_b8_egy_more,0.225
+437,437,train,indirect,Egyptian,0,انت احسن مثال للتربية الصح,pairs_b8_egy_more,0.225
+438,438,validation,indirect,Egyptian,1,ده انت لو عندك ريحة الادب كنت سكت,pairs_b8_egy_more,0.12
+438,438,validation,indirect,Egyptian,0,ده انت لو عندك وقت كنت جيت,pairs_b8_egy_more,0.12
+439,439,train,threat,Egyptian,1,هتعرف قيمتي لما تلاقي نفسك في الشارع,pairs_b8_egy_more,0.09433962264150944
+439,439,train,threat,Egyptian,0,هتعرف قيمة الفلوس لما تشتغل,pairs_b8_egy_more,0.09433962264150944
+440,440,train,threat,Egyptian,1,انا هعرف اخد حقي منك بطريقتي,pairs_b8_egy_more,0.1951219512195122
+440,440,train,threat,Egyptian,0,انا هعرف اخد الكتاب منك بكرة,pairs_b8_egy_more,0.1951219512195122
+441,441,train,threat,Egyptian,1,كمل كده وهتلاقي مفاجأة مش حلوة في بيتك,pairs_b8_egy_more,0.07407407407407407
+441,441,train,threat,Egyptian,0,كمل كده وهتلاقي مفاجأة حلوة في بيتك,pairs_b8_egy_more,0.07407407407407407
+442,442,validation,threat,Egyptian,1,لو عرفت انك قلت كده لحد هيبقى اخر كلام تقوله,pairs_b8_egy_more,0.14285714285714285
+442,442,validation,threat,Egyptian,0,لو عرفت انك قلت كده لحد هقولك شكرا,pairs_b8_egy_more,0.14285714285714285
+443,443,train,threat,Egyptian,1,قول لاخوك ان الدور جاي عليه,pairs_b8_egy_more,0.13157894736842105
+443,443,train,threat,Egyptian,0,قول لاخوك ان الدور جاي عليه في الطابور,pairs_b8_egy_more,0.13157894736842105
+444,444,train,threat,Egyptian,1,هخلي حياتك جحيم في الشغل,pairs_b8_egy_more,0.14285714285714285
+444,444,train,threat,Egyptian,0,هخلي حياتك اسهل في الشغل,pairs_b8_egy_more,0.14285714285714285
+445,445,train,threat,Egyptian,1,هتشوف بنتك هيحصلها ايه,pairs_b8_egy_more,0.06666666666666667
+445,445,train,threat,Egyptian,0,هتشوف بنتك هتنجح ازاي,pairs_b8_egy_more,0.06666666666666667
+446,446,test,threat,Egyptian,1,انا ورايا ناس كبيرة وهتشيلك من مكانك,pairs_b8_egy_more,0.125
+446,446,test,threat,Egyptian,0,انا ورايا ناس كبيرة هتساعدك في الشغل,pairs_b8_egy_more,0.125
+447,447,train,threat,Egyptian,1,تمشي من الحتة دي النهارده والا هتطلع منها محمول,pairs_b8_egy_more,0.12903225806451613
+447,447,train,threat,Egyptian,0,تمشي من الحتة دي النهارده والا هتتأخر على الشغل,pairs_b8_egy_more,0.12903225806451613
+448,448,train,threat,Egyptian,1,هطلع عليك الاشاعات لحد ما تتجنن,pairs_b8_egy_more,0.10810810810810811
+448,448,train,threat,Egyptian,0,هطلع معاك الرحلة لحد ما نرجع,pairs_b8_egy_more,0.10810810810810811
+449,449,validation,indirect,Egyptian,1,ابقى اقرا البوست قبل ما ترد يا فهيم,pairs_b9_egy_online,0.11363636363636363
+449,449,validation,indirect,Egyptian,0,ابقى اقرا البوست كله قبل ما ترد عشان التفاصيل,pairs_b9_egy_online,0.11363636363636363
+450,450,test,indirect,Egyptian,1,الادمن ده نايم ولا ميت؟ جروب فاشل زيه,pairs_b9_egy_online,0.12
+450,450,test,indirect,Egyptian,0,الادمن ده نايم ولا مشغول؟ عايزين نسأله,pairs_b9_egy_online,0.12
+451,451,train,indirect,Egyptian,1,اتفضل اتكلم يا عبقري زمانك عشان نضحك,pairs_b9_egy_online,0.3111111111111111
+451,451,train,indirect,Egyptian,0,اتفضل اتكلم يا استاذ عشان نسمع رايك,pairs_b9_egy_online,0.3111111111111111
+452,452,train,indirect,Egyptian,1,محدش طلب رأيك يا كابتن,pairs_b9_egy_online,0.2
+452,452,train,indirect,Egyptian,0,محدش قال رأيه لسه يا كابتن اتفضل,pairs_b9_egy_online,0.2
+453,453,train,indirect,Egyptian,1,انت جاي تعلق ولا جاي تفضح نفسك,pairs_b9_egy_online,0.17073170731707318
+453,453,train,indirect,Egyptian,0,انت جاي تعلق ولا جاي تسأل,pairs_b9_egy_online,0.17073170731707318
+454,454,train,indirect,Egyptian,1,مستوى التعليقات هنا بيقول اد ايه الناس دي فاضية,pairs_b9_egy_online,0.21951219512195122
+454,454,train,indirect,Egyptian,0,مستوى التعليقات هنا محترم جدا,pairs_b9_egy_online,0.21951219512195122
+455,455,train,indirect,Egyptian,1,ده انت لو كنت فاهم كنت كتبت حاجة مفيدة,pairs_b9_egy_online,0.27906976744186046
+455,455,train,indirect,Egyptian,0,ده انت لو فاضي ابقى اكتب حاجة عن الموضوع ده,pairs_b9_egy_online,0.27906976744186046
+456,456,validation,indirect,Egyptian,1,متاخدوش على كلامه ده معروف انه ملوش لازمة,pairs_b9_egy_online,0.23404255319148937
+456,456,validation,indirect,Egyptian,0,متاخدوش على خاطركم ده بيهزر,pairs_b9_egy_online,0.23404255319148937
+457,457,train,indirect,Egyptian,1,ده اكيد حساب فيك محدش طبيعي يفكر كده,pairs_b9_egy_online,0.1111111111111111
+457,457,train,indirect,Egyptian,0,ده اكيد حساب جديد عشان مفيش بوستات,pairs_b9_egy_online,0.1111111111111111
+458,458,train,indirect,Egyptian,1,هتفضل كده تعلق على كل حاجة زي اللي ملوش شغلة,pairs_b9_egy_online,0.18
+458,458,train,indirect,Egyptian,0,هتفضل كده تعلق على كل حاجة؟ نشاطك حلو,pairs_b9_egy_online,0.18
+459,459,test,indirect,Egyptian,1,نجمة واحدة كتير على مطعم زي ده وصاحبه حرامي,pairs_b9_egy_online,0.08
+459,459,test,indirect,Egyptian,0,نجمة واحدة عشان الاكل وصل بارد,pairs_b9_egy_online,0.08
+460,460,train,indirect,Egyptian,0,الدليفري اتأخر والموظف رد بطريقة وحشة,pairs_b9_egy_online,0.08
+460,460,train,indirect,Egyptian,1,الموظف ده حيوان ومش متربي,pairs_b9_egy_online,0.08
+461,461,train,indirect,Egyptian,0,المنتج وصل مكسور ومحدش رد عليا,pairs_b9_egy_online,0.11475409836065574
+461,461,train,indirect,Egyptian,1,اللي بيبيعوا المنتج ده نصابين ولاد ستين كلب,pairs_b9_egy_online,0.11475409836065574
+462,462,train,indirect,Egyptian,1,اللي عمل الابلكيشن ده مخه فيه ايه,pairs_b9_egy_online,0.14583333333333334
+462,462,train,indirect,Egyptian,0,الابلكيشن ده محتاج تحديث بيهنج,pairs_b9_egy_online,0.14583333333333334
+463,463,validation,indirect,Egyptian,1,يا ريت تقفلوا المحل احسن,pairs_b9_egy_online,0.09090909090909091
+463,463,validation,indirect,Egyptian,0,يا ريت تفتحوا فرع قريب مننا,pairs_b9_egy_online,0.09090909090909091
+464,464,train,indirect,Egyptian,1,ده مش رأي ده قلة عقل,pairs_b9_egy_online,0.15151515151515152
+464,464,train,indirect,Egyptian,0,ده مش رأيي بس احترمه,pairs_b9_egy_online,0.15151515151515152
+465,480,test,indirect,Egyptian,1,انا مش هضيع وقتي مع الاشكال دي,pairs_b9_egy_online,0.17142857142857143
+465,480,test,indirect,Egyptian,0,انا مش هضيع وقتي في الزحمة دي,pairs_b9_egy_online,0.17142857142857143
+466,466,validation,indirect,Egyptian,1,كفاية بقى ريحتك فاحت,pairs_b9_egy_online,0.07317073170731707
+466,466,validation,indirect,Egyptian,0,كفاية بقى البرفان ريحته فاحت,pairs_b9_egy_online,0.07317073170731707
+467,467,test,indirect,Egyptian,1,سيبوه ده عيل مريض,pairs_b9_egy_online,0.13333333333333333
+467,467,test,indirect,Egyptian,0,سيبوه ده عيان ومحتاج يرتاح,pairs_b9_egy_online,0.13333333333333333
+468,468,train,indirect,Egyptian,1,عملتلك بلوك عشان مستواك ميستاهلش,pairs_b9_egy_online,0.07692307692307693
+468,468,train,indirect,Egyptian,0,عملتلك ادد عشان نتكلم,pairs_b9_egy_online,0.07692307692307693
+469,469,test,threat,Egyptian,1,الكلام ده لو اتنشر تاني صاحبه هيتعلم الادب بطريقتنا,pairs_b9_egy_online,0.10204081632653061
+469,469,test,threat,Egyptian,0,الكلام ده لو اتنشر تاني صاحبه هيتشكر,pairs_b9_egy_online,0.10204081632653061
+470,470,train,threat,Egyptian,1,خلي اللي كتب البوست ده يقابلني لو راجل,pairs_b9_egy_online,0.11764705882352941
+470,470,train,threat,Egyptian,0,خلي اللي كتب البوست ده يقابلني اشكره,pairs_b9_egy_online,0.11764705882352941
+471,471,train,threat,Egyptian,1,عارفين حسابك الحقيقي وهنوصلك,pairs_b9_egy_online,0.08333333333333333
+471,471,train,threat,Egyptian,0,عارفين حسابك الحقيقي وهنتابعك,pairs_b9_egy_online,0.08333333333333333
+472,472,train,threat,Egyptian,1,هتمسح البوست ولا نيجي نمسحه بايدينا,pairs_b9_egy_online,0.05714285714285714
+472,472,train,threat,Egyptian,0,هتمسح البوست ولا تعدله؟,pairs_b9_egy_online,0.05714285714285714
+473,473,validation,threat,Egyptian,1,اول ما نعرف انت مين هتشوف,pairs_b9_egy_online,0.17391304347826086
+473,473,validation,threat,Egyptian,0,اول ما نعرف انت مين هنبعتلك الجايزة,pairs_b9_egy_online,0.17391304347826086
+474,474,validation,threat,Egyptian,1,اللي يتكلم على الفريق تاني هنقابله برا,pairs_b9_egy_online,0.15384615384615385
+474,474,validation,threat,Egyptian,0,اللي يتكلم على الفريق تاني هنرد عليه بالحجة,pairs_b9_egy_online,0.15384615384615385
+475,475,train,threat,Egyptian,1,هنزل رقمك في كل الجروبات,pairs_b9_egy_online,0.125
+475,475,train,threat,Egyptian,0,هنزل البوست في كل الجروبات,pairs_b9_egy_online,0.125
+476,476,train,threat,Egyptian,1,استنى الرسالة الجاية مش هتكون بالكلام,pairs_b9_egy_online,0.125
+476,476,train,threat,Egyptian,0,استنى الرسالة الجاية هتكون فيها الصور,pairs_b9_egy_online,0.125
+477,477,validation,threat,Egyptian,1,لو اتكلمت عن البنت دي تاني هتلاقي نفسك من غير اسنان,pairs_b9_egy_online,0.11538461538461539
+477,477,validation,threat,Egyptian,0,لو اتكلمت عن البنت دي تاني قولها مبروك,pairs_b9_egy_online,0.11538461538461539
+478,478,test,threat,Egyptian,1,حط صورتي تاني وانا هخلي يومك اسود,pairs_b9_egy_online,0.07547169811320754
+478,478,test,threat,Egyptian,0,حط صورتي تاني وانا هعملها بروفايل,pairs_b9_egy_online,0.07547169811320754
+479,479,train,threat,Egyptian,1,بالنسبة للي بيكتبلي في الخاص: انا جايلك,pairs_b9_egy_online,0.1206896551724138
+479,479,train,threat,Egyptian,0,بالنسبة للي بيكتبلي في الخاص: هرد عليكم كلكم,pairs_b9_egy_online,0.1206896551724138
+480,480,test,threat,Egyptian,1,المرة الجاية مش هيبقى بلوك,pairs_b9_egy_online,0.11764705882352941
+480,480,test,threat,Egyptian,0,المرة الجاية مش هيبقى في الزحمة دي,pairs_b9_egy_online,0.11764705882352941
+481,481,validation,threat,Egyptian,1,اللي يقرب من صفحتي هكسر صباعه اللي بيكتب بيه,pairs_b9_egy_online,0.10526315789473684
+481,481,validation,threat,Egyptian,0,اللي يقرب من صفحتي هيلاقي محتوى مفيد,pairs_b9_egy_online,0.10526315789473684
+482,482,train,threat,Egyptian,1,هبعت حد يعرفك ان الكلام له تمن,pairs_b9_egy_online,0.11627906976744186
+482,482,train,threat,Egyptian,0,هبعت حد يعرفك على المكان,pairs_b9_egy_online,0.11627906976744186
+483,483,train,threat,Egyptian,1,انت فاكر الانترنت هيحميك؟,pairs_b9_egy_online,0.2222222222222222
+483,483,train,threat,Egyptian,0,انت فاكر الانترنت هيقطع تاني؟,pairs_b9_egy_online,0.2222222222222222
+484,484,train,threat,Egyptian,1,بكرة في الكلية هتشوف اللي عمرك ما شفته,pairs_b9_egy_online,0.1509433962264151
+484,484,train,threat,Egyptian,0,بكرة في الكلية هتشوف المعرض الجديد,pairs_b9_egy_online,0.1509433962264151
+485,485,validation,threat,Egyptian,1,هخلي الجروب كله يعرف حقيقتك وبعدين نتقابل,pairs_b9_egy_online,0.1016949152542373
+485,485,validation,threat,Egyptian,0,هخلي الجروب كله يعرف انك جدع وبعدين نتقابل,pairs_b9_egy_online,0.1016949152542373
+486,486,test,threat,Egyptian,1,ابقى نام وعينك مفتوحة,pairs_b9_egy_online,0.08333333333333333
+486,486,test,threat,Egyptian,0,ابقى نام بدري عشان الامتحان,pairs_b9_egy_online,0.08333333333333333
+487,487,train,threat,Egyptian,1,هعرف اجيبك وانت حر,pairs_b9_egy_online,0.10714285714285714
+487,487,train,threat,Egyptian,0,هعرف اجيلك وانت فاضي,pairs_b9_egy_online,0.10714285714285714
+488,488,train,threat,Egyptian,1,حسابك هيتقفل وانت كمان,pairs_b9_egy_online,0.12903225806451613
+488,488,train,threat,Egyptian,0,حسابك هيتفعل وانت كمان هتستلم الكارت,pairs_b9_egy_online,0.12903225806451613
+489,489,train,indirect,Egyptian,1,ده ماشي بيكدب على الناس ومحدش واخد باله انه نصاب,pairs_b9_egy_online,0.16363636363636364
+489,489,train,indirect,Egyptian,0,ده ماشي بيساعد الناس ومحدش واخد باله,pairs_b9_egy_online,0.16363636363636364
+490,490,train,indirect,Egyptian,1,واحد زي ده المفروض يتمنع من الكلام,pairs_b9_egy_online,0.15217391304347827
+490,490,train,indirect,Egyptian,0,واحد زي ده المفروض يتكرم,pairs_b9_egy_online,0.15217391304347827
+491,491,train,indirect,Egyptian,1,ولا تعرف تكتب جملة على بعضها,pairs_b9_egy_online,0.08333333333333333
+491,491,train,indirect,Egyptian,0,ولا تعرف تكتب الهمزة؟ عادي كلنا بنغلط,pairs_b9_egy_online,0.08333333333333333
+492,492,train,indirect,Egyptian,1,لو كان فيك خير كان بان,pairs_b9_egy_online,0.06896551724137931
+492,492,train,indirect,Egyptian,0,لو كان فيك برد خد بنادول,pairs_b9_egy_online,0.06896551724137931
+493,493,train,indirect,Egyptian,1,انت اخرك تعلق ورا الشاشة,pairs_b9_egy_online,0.16666666666666666
+493,493,train,indirect,Egyptian,0,انت اخر واحد يوصل دايما بس بتيجي,pairs_b9_egy_online,0.16666666666666666

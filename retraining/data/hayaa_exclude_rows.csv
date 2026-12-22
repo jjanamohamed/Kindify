@@ -1,0 +1,2 @@
+train_row,key_md5,reason
+32752,72c72f46abc71f84533537a1242b4726,same text as a Toxic sentence in the pairs test split (pair 157); excluded so the held-out test has no opposite-label copy in training

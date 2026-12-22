@@ -1,0 +1,10 @@
+﻿Character,Name,Unified by prep(),Train rows,Train %,Validation rows,Validation %,Test rows,Test %
+أ,alef + hamza above,yes,0,0.0,0,0.0,0,0.0
+إ,alef + hamza below,yes,0,0.0,0,0.0,0,0.0
+آ,alef + madda,yes,0,0.0,0,0.0,0,0.0
+ٱ,alef wasla,yes,0,0.0,0,0.0,0,0.0
+ى,alef maqsura,yes,198834,24.914,24730,24.79,25057,25.118
+ء,hamza alone,no,108221,13.56,13597,13.63,13451,13.483
+ؤ,waw + hamza,no,0,0.0,0,0.0,0,0.0
+ئ,ya + hamza,no,0,0.0,0,0.0,0,0.0
+ة,ta marbuta,no,349519,43.795,43569,43.674,43514,43.619

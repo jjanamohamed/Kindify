@@ -1,0 +1,14 @@
+{
+ "LR": {
+  "C": 3.0,
+  "penalty": "l1",
+  "loss": null,
+  "class_weight": null
+ },
+ "SVM": {
+  "C": 0.3,
+  "penalty": "l2",
+  "loss": "squared_hinge",
+  "class_weight": null
+ }
+}
