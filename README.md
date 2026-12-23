@@ -4,7 +4,7 @@ Watch the Demo Video: [cick here](https://drive.google.com/file/d/11uIBRLWF5_oYH
 
 ## 📑 Project Presentation
 
-[View Kindify Presentation on Canva](https://canva.link/qw8gx5qsjsxnxlq)
+[View Kindify Presentation: ](https://canva.link/qw8gx5qsjsxnxlq)
 
 ## 🎥 Project Demo
 
