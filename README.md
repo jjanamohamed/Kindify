@@ -2,6 +2,14 @@
 
 Watch the Demo Video: [cick here](https://drive.google.com/file/d/11uIBRLWF5_oYHfK45oXORmdryv3BqS4j/view?usp=drive_link)
 
+## 📑 Project Presentation
+
+[View Kindify Presentation on Canva](https://canva.link/qw8gx5qsjsxnxlq)
+
+## 🎥 Project Demo
+
+[Watch Kindify Demo](YOUR_VIDEO_LINK)
+
 # KINDIFY | Local application
 
 Run from the directory containing this README with Python 3.12 and the dependencies in requirements.txt. On this Windows installation, activate the existing environment with .\.venv\Scripts\Activate.ps1 in PowerShell. Then run
