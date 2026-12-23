@@ -262,7 +262,7 @@ Run the software checks with `python -m unittest discover -s tests -v`. These ch
 
 ## Author and references
 
-**Author:** Icel Tamer Hassan
+**Author:** Icel Tamer Hassan | Jana Mohamed Abdelhafeez
 
 **References**
 - HAYAA dataset: `youssefreda9/HAYAA`, Hugging Face Hub. See the dataset card for its licence and the original sources.
