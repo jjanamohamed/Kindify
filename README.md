@@ -1,6 +1,6 @@
 ## 🎥 Project Demo
 
-[Watch the Demo Video][cick here](https://drive.google.com/file/d/11uIBRLWF5_oYHfK45oXORmdryv3BqS4j/view?usp=drive_link)
+Watch the Demo Video: [cick here](https://drive.google.com/file/d/11uIBRLWF5_oYHfK45oXORmdryv3BqS4j/view?usp=drive_link)
 
 # KINDIFY | Local application
 
