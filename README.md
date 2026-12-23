@@ -1,3 +1,7 @@
+## 🎥 Project Demo
+
+[Watch the Demo Video]([YOUR_GOOGLE_DRIVE_LINK](https://drive.google.com/file/d/11uIBRLWF5_oYHfK45oXORmdryv3BqS4j/view?usp=drive_link))
+
 # KINDIFY | Local application
 
 Run from the directory containing this README with Python 3.12 and the dependencies in requirements.txt. On this Windows installation, activate the existing environment with .\.venv\Scripts\Activate.ps1 in PowerShell. Then run
